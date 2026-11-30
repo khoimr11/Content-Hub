@@ -439,9 +439,9 @@ function amCamp(c) {
     <div class="am-assets">${spAsset({ path: c.assets.hero, title: 'Hero trang Deals · 3000×600', where: 'Our best offers → Header' }, '5/1')}
       <div class="am-assets2">${spAsset({ path: c.assets.tile, title: 'Ô Large · 1500×1500', where: 'Trang Deals, ô trái' }, '1/1')}${spAsset({ path: c.assets.l7, title: 'Listing #7 theo mùa · 2000×2000', where: 'Thay ảnh vị trí 7 (không chữ)' }, '1/1')}${spAsset({ path: c.assets.sb, title: 'Sponsored Brands · 1200×628', where: 'Ảnh custom (không chữ, không logo)' }, '1200/628')}</div></div>
     <details><summary>Checklist triển khai</summary><ul>${c.checklist.map(m => `<li>${esc(m)}</li>`).join('')}</ul></details>
-    <details><summary>Nội dung (Sponsored Brands, Amazon Posts)</summary>
+    <details><summary>Nội dung (Sponsored Brands, social)</summary>
       <div class="sp-copy"><div class="row"><b>Headline Sponsored Brands (≤50 ký tự)</b><button class="btn sm" data-act="amcopy" data-id="${esc(c.id)}" data-k="sb">Copy</button></div><pre>${esc(c.sb)}</pre></div>
-      <div class="sp-copy"><div class="row"><b>Caption Amazon Posts</b><button class="btn sm" data-act="amcopy" data-id="${esc(c.id)}" data-k="post">Copy</button></div><pre>${esc(c.post)}</pre></div></details></div>`;
+      <div class="sp-copy"><div class="row"><b>Caption social (IG · Pinterest · TikTok)</b><button class="btn sm" data-act="amcopy" data-id="${esc(c.id)}" data-k="post">Copy</button></div><pre>${esc(c.post)}</pre></div></details></div>`;
 }
 function viewAmz() {
   const D = S.amz; if (!D) { getJSON('data/amazon.json').then(x => { S.amz = x; render(); }).catch(() => toast('Chưa tải được data/amazon.json')); return `<div class="card glass"><p class="sub">Đang tải…</p></div>`; }
