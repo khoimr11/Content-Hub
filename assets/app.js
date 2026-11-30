@@ -460,7 +460,7 @@ function viewAmz() {
       <div class="sp-copy"><div class="row"><b>5+1 bullet points</b><button class="btn sm" data-act="amcopy" data-k="bullets">Copy</button></div><pre>${esc(D.copy.bullets.join('\n'))}</pre></div>
       <div class="sp-copy"><div class="row"><b>Search terms (backend)</b><button class="btn sm" data-act="amcopy" data-k="backend">Copy</button></div><pre>${esc(D.copy.backend)}</pre></div></div>
     <p class="sub" style="margin:14px 4px">9 ảnh listing đúng thứ tự vị trí. Ảnh 7 đổi theo mùa (xem tab Campaign).</p><div class="sp-grid sq">${D.listing.map(a => spAsset(a, '1/1')).join('')}</div>`;
-  if (sec === 'aplus') return head + `<p class="sub" style="margin:0 4px 12px">A+ Content (Standard) theo thứ tự module đề xuất + Brand Story. Seller Central → Advertising → A+ Content Manager.</p><div class="sp-grid">${D.aplus.map(a => spAsset(a, a.path.includes('four') ? '1/1' : a.path.includes('card') ? '362/453' : a.path.includes('logo') ? '315/145' : a.path.includes('background') ? '1464/625' : '970/600')).join('')}</div>`;
+  if (sec === 'aplus') return head + `<p class="sub" style="margin:0 4px 12px">Premium A+ (A++) theo thứ tự module đề xuất + Brand Story. Seller Central → Advertising → A+ Content Manager → Premium A+.</p><div class="sp-grid">${D.aplus.map(a => spAsset(a, a.path.includes('four') ? '4/3' : a.path.includes('dual') ? '650/350' : a.path.includes('card') ? '362/453' : a.path.includes('logo') ? '315/145' : a.path.includes('background') ? '1464/625' : '1464/600')).join('')}</div>${D.aplus_qa ? `<div class="card glass" style="margin-top:14px"><div class="row" style="justify-content:space-between"><h3>Premium Q&A (module chữ)</h3><button class="btn sm" data-act="amcopy" data-k="qa">Copy</button></div><ul>${D.aplus_qa.map(([q, a]) => `<li><b>${esc(q)}</b><br>${esc(a)}</li>`).join('')}</ul></div>` : ''}`;
   if (sec === 'video') return head + `<div class="grid g2">${D.videos.map(v => `<div class="card glass"><video src="${esc(v.path)}" poster="${esc(v.poster)}" controls playsinline preload="none" style="width:100%;border-radius:14px;aspect-ratio:${v.ratio};background:#000;max-height:640px"></video><h3 style="margin-top:10px">${esc(v.title)}</h3><p class="sub">${esc(v.use)}</p><div class="actions"><a class="btn sm" href="${esc(v.path)}" download>Tải video</a></div></div>`).join('')}</div>`;
   const B = D.brand;
   return head + `<div class="grid g2"><div class="card glass"><h3>Quy định Amazon cần nhớ</h3><ul>${D.rules.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
@@ -542,7 +542,7 @@ document.addEventListener('click', async e => {
   const a = e.target.closest('[data-act]'); if (!a) return;
   const id = a.dataset.id, p = S.hub.posts.find(x => x.id === id);
   if (/^(sp|am)/.test(a.dataset.act)) {
-    if (a.dataset.act === 'amcopy') { const k = a.dataset.k, c = id && S.amz.campaigns.find(x => x.id === id); const v = c ? c[k] : S.amz.copy[k]; copy(Array.isArray(v) ? v.join('\n') : v); return; }
+    if (a.dataset.act === 'amcopy') { const k = a.dataset.k, c = id && S.amz.campaigns.find(x => x.id === id); const v = c ? c[k] : k === 'qa' ? S.amz.aplus_qa.map(x => x.join('\n')).join('\n\n') : S.amz.copy[k]; copy(Array.isArray(v) ? v.join('\n') : v); return; }
     if (a.dataset.act === 'spvcap') { copy(S.shop.videos.find(v => v.id === id).caption); return; }
     const c = S.shop.campaigns.find(x => x.id === id);
     if (a.dataset.act === 'spcopy') { const v = c.copy[a.dataset.k]; copy(Array.isArray(v) ? v.join('\n') : v); return; }
