@@ -188,3 +188,14 @@ a.btn{text-decoration:none;display:inline-block}
 .sp-camp details{margin-top:8px}.sp-camp summary{cursor:pointer;font-weight:700;font-size:14px}
 .sp-pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--ink);color:#fff}
 @media (max-width:700px){.sp-assets{grid-template-columns:1fr 1fr}.sp-assets .sp-a:first-child{grid-column:1/-1}}
+/* Amazon store mockup */
+.am-page{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.am-bar{display:flex;align-items:center;gap:22px;padding:12px 18px;border-bottom:1px solid #e7e7e7;background:#fff;overflow-x:auto}
+.am-bar nav{display:flex;gap:18px;font-size:13px;white-space:nowrap}.am-bar nav span{color:#555;padding:4px 0}.am-bar nav span.on{color:#111;font-weight:700;border-bottom:2px solid #C97C5D}
+.am-mod{padding:10px 14px 14px;border-bottom:1px dashed #eee}.am-cap{font-size:12px;margin:2px 0 8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.am-img img{width:100%;display:block;border-radius:8px;object-fit:cover}.am-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.am-row.scroll{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.am-row.scroll>a{flex:0 0 88%;scroll-snap-align:start}
+.am-text{font-family:Georgia,serif;font-size:17px;line-height:1.55;color:#2E2421;text-align:center;padding:14px 8%}
+.am-widget{border:2px dashed #C97C5D;border-radius:10px;padding:18px;font-size:13px;color:#664139;background:#fbf6f0}
+.am-assets{display:grid;gap:10px;margin:12px 0}.am-assets2{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:10px;align-items:start}
+@media (max-width:700px){.am-assets2{grid-template-columns:1fr 1fr}.am-row{grid-template-columns:1fr}}

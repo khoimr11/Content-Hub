@@ -40,7 +40,7 @@ const SKUN = { VESTRA: 'Vestra', ZENA: 'Zena', CALIX: 'Calix', 'CALIX-FLOAT': 'C
 
 /* ---------------- state ---------------- */
 const S = { tab: store.get('ch-tab') || 'coo', ch: store.get('ch-ch') || 'all', postFilter: 'ready', sku: 'all', calMonth: todayISO().slice(0, 7), user: store.get('ch-user') || '', keys: {}, G: null, L: null, hub: null, st: { posts: {}, studio: {}, uploads: [], approvals: {} }, sha: null, open: {} };
-const TABS = [['coo', 'Tổng quan', '◎'], ['posts', 'Bài đăng', '▤'], ['cal', 'Lịch', '▦'], ['studio', 'Studio', '◐'], ['seed', 'Seeding', '⌖'], ['lib', 'Thư viện', '▣'], ['agents', 'Agents', '✦'], ['shop', 'Shopee Store', '⌂']];
+const TABS = [['coo', 'Tổng quan', '◎'], ['posts', 'Bài đăng', '▤'], ['cal', 'Lịch', '▦'], ['studio', 'Studio', '◐'], ['seed', 'Seeding', '⌖'], ['lib', 'Thư viện', '▣'], ['agents', 'Agents', '✦'], ['shop', 'Shopee Store', '⌂'], ['amz', 'Amazon Store', 'a']];
 
 /* ---------------- crypto: open the two dashboards ---------------- */
 async function pbkdf(user, pass, salt, iter = 250000) {
@@ -408,6 +408,66 @@ function viewShop() {
   return head + `<div class="card glass"><h3>Chiến lược giải tồn</h3><ul>${D.strategy.map(([a, b]) => `<li style="margin:8px 0"><b>${esc(a)}:</b> ${esc(b)}</li>`).join('')}</ul></div>`;
 }
 
+
+/* ---------------- Amazon Store (Vestra) ---------------- */
+const AMSEC = [['vestra', 'Trang Vestra'], ['deals', 'Trang Deals'], ['camp', 'Campaign'], ['listing', 'Listing'], ['aplus', 'A+ & Brand Story'], ['video', 'Video'], ['rules', 'Quy định & nhận diện']];
+function amImg(p) { return p.startsWith('media/') ? p : `media/amz2/store/${p}.jpg`; }
+function amMod(m, camp) {
+  const sub = `<div class="am-cap"><b>${esc(m.mod)}</b> <span class="sp-pill">${esc(m.size)}</span>${m.note ? ` <span class="sub">${esc(m.note)}</span>` : ''}</div>`;
+  const one = (x, ratio) => {
+    if (x.startsWith('video:')) { const v = `media/amz2/video/${x.slice(6)}.mp4`; return `<video src="${v}" poster="media/amz2/video/${x.slice(6)}-poster.jpg" controls playsinline preload="none" style="width:100%;aspect-ratio:16/9;border-radius:10px;background:#000"></video><a class="btn sm" href="${v}" download>Tải video</a>`; }
+    const p = x.startsWith('camp:') ? (camp ? camp.assets[x.slice(5)] : amImg(x.slice(5) === 'hero' ? 'ST-D-hero' : 'ST-D-tile-2')) : amImg(x);
+    return `<a class="am-img" href="${esc(p)}" download title="Tải về"><img loading="lazy" src="${esc(p)}" style="aspect-ratio:${ratio}"></a>`;
+  };
+  const ratio = m.size.startsWith('3000×600') ? '5/1' : m.size.startsWith('3000×1500') ? '2/1' : m.size.startsWith('1500×750') ? '2/1' : '1/1';
+  let body = '';
+  if (m.text) body = `<div class="am-text">${esc(m.text).replace(/\n/g, '<br>')}</div>`;
+  if (m.size === 'widget') body = `<div class="am-widget">${esc(m.mod)} — ${esc(m.text)}</div>`;
+  else if (Array.isArray(m.img)) body = `<div class="am-row ${m.mod.includes('gallery') ? 'scroll' : ''}">${m.img.map(x => one(x, ratio)).join('')}</div>`;
+  else if (m.img) body = one(m.img, ratio);
+  return `<div class="am-mod">${sub}${body}</div>`;
+}
+function amPage(D, key, camp) {
+  const P = key === 'vestra' ? D.page_vestra : D.page_deals;
+  return `<div class="am-page"><div class="am-bar"><img src="media/amz2/aplus/BS-2-logo.png" alt="Lignarc" style="height:26px"><nav>${['Home', 'Bathroom Vanities', D.page_names.vestra, 'Our Story', D.page_names.deals].map(n => `<span class="${(key === 'vestra' && n === D.page_names.vestra) || (key === 'deals' && n === D.page_names.deals) ? 'on' : ''}">${esc(n)}</span>`).join('')}</nav></div>${P.map(m => amMod(m, camp)).join('')}</div>`;
+}
+function amCamp(c) {
+  const st = (S.st.posts || {})[c.id] || {}, done = st.status === 'posted';
+  return `<div class="card glass sp-camp${done ? ' done' : ''}" id="${esc(c.id)}">
+    <div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px"><div><span class="sp-pill">${esc(c.kicker)}</span> <span class="sub">${esc(c.start)} → ${esc(c.end)}</span><h3 style="margin:6px 0 2px">${esc(c.name)}</h3><p class="sub">Deal đề xuất: <b>${esc(c.deal)}</b></p></div>
+      ${done ? `<button class="btn sm" data-act="spundo" data-id="${esc(c.id)}">✓ Đã triển khai</button>` : `<button class="btn sm pri" data-act="spdone" data-id="${esc(c.id)}">Đánh dấu đã triển khai</button>`}</div>
+    <div class="am-assets">${spAsset({ path: c.assets.hero, title: 'Hero trang Deals · 3000×600', where: 'Our best offers → Header' }, '5/1')}
+      <div class="am-assets2">${spAsset({ path: c.assets.tile, title: 'Ô Large · 1500×1500', where: 'Trang Deals, ô trái' }, '1/1')}${spAsset({ path: c.assets.l7, title: 'Listing #7 theo mùa · 2000×2000', where: 'Thay ảnh vị trí 7 (không chữ)' }, '1/1')}${spAsset({ path: c.assets.sb, title: 'Sponsored Brands · 1200×628', where: 'Ảnh custom (không chữ, không logo)' }, '1200/628')}</div></div>
+    <details><summary>Checklist triển khai</summary><ul>${c.checklist.map(m => `<li>${esc(m)}</li>`).join('')}</ul></details>
+    <details><summary>Nội dung (Sponsored Brands, Amazon Posts)</summary>
+      <div class="sp-copy"><div class="row"><b>Headline Sponsored Brands (≤50 ký tự)</b><button class="btn sm" data-act="amcopy" data-id="${esc(c.id)}" data-k="sb">Copy</button></div><pre>${esc(c.sb)}</pre></div>
+      <div class="sp-copy"><div class="row"><b>Caption Amazon Posts</b><button class="btn sm" data-act="amcopy" data-id="${esc(c.id)}" data-k="post">Copy</button></div><pre>${esc(c.post)}</pre></div></details></div>`;
+}
+function viewAmz() {
+  const D = S.amz; if (!D) { getJSON('data/amazon.json').then(x => { S.amz = x; render(); }).catch(() => toast('Chưa tải được data/amazon.json')); return `<div class="card glass"><p class="sub">Đang tải…</p></div>`; }
+  const sec = S.amSec || 'vestra', today = new Date().toISOString().slice(0, 10);
+  const live = D.campaigns.find(c => c.start <= today && c.end >= today) || D.campaigns.find(c => c.end >= today);
+  const head = `<div class="page-head"><div><h1>Amazon Store · Vestra</h1><p class="sub">ASIN ${esc(D.asin)} · <a href="${esc(D.url)}" target="_blank" rel="noopener">mở trang sản phẩm</a> · ${esc(D.facts)}</p></div></div>
+    <div class="toolbar">${AMSEC.map(([k, l]) => `<button class="chip" data-amsec="${k}" aria-pressed="${sec === k}">${l}</button>`).join('')}</div>`;
+  if (sec === 'vestra') return head + `<p class="sub" style="margin:0 4px 12px">Bản thiết kế trang <b>${esc(D.page_names.vestra)}</b> theo đúng thứ tự module trong Store builder (Seller Central → Stores → Manage Stores). Bấm vào ảnh để tải đúng kích thước.</p>` + amPage(D, 'vestra');
+  if (sec === 'deals') return head + `<p class="sub" style="margin:0 4px 12px">Trang <b>${esc(D.page_names.deals)}</b> đang hiển thị theo campaign: <b>${esc(live ? live.name : '—')}</b>. Hero & ô trái đổi theo từng campaign (tab Campaign); widget Featured Deals tự lấy sản phẩm đang có deal.</p>` + amPage(D, 'deals', live);
+  if (sec === 'camp') {
+    const months = [...new Set(D.campaigns.map(c => c.month))];
+    const m = S.amMonth && months.includes(S.amMonth) ? S.amMonth : (live ? live.month : months[0]);
+    return head + `<div class="toolbar">${months.map(x => `<button class="chip" data-amm="${x}" aria-pressed="${x === m}">${+x.slice(5)}/${x.slice(2, 4)}</button>`).join('')}</div><div class="sp-list">${D.campaigns.filter(c => c.month === m).map(amCamp).join('')}</div>`;
+  }
+  if (sec === 'listing') return head + `<div class="card glass"><h3>Tiêu đề & bullet</h3><div class="sp-copy"><div class="row"><b>Title</b><button class="btn sm" data-act="amcopy" data-k="title">Copy</button></div><pre>${esc(D.copy.title)}</pre></div>
+      <div class="sp-copy"><div class="row"><b>5+1 bullet points</b><button class="btn sm" data-act="amcopy" data-k="bullets">Copy</button></div><pre>${esc(D.copy.bullets.join('\n'))}</pre></div>
+      <div class="sp-copy"><div class="row"><b>Search terms (backend)</b><button class="btn sm" data-act="amcopy" data-k="backend">Copy</button></div><pre>${esc(D.copy.backend)}</pre></div></div>
+    <p class="sub" style="margin:14px 4px">9 ảnh listing đúng thứ tự vị trí. Ảnh 7 đổi theo mùa (xem tab Campaign).</p><div class="sp-grid sq">${D.listing.map(a => spAsset(a, '1/1')).join('')}</div>`;
+  if (sec === 'aplus') return head + `<p class="sub" style="margin:0 4px 12px">A+ Content (Standard) theo thứ tự module đề xuất + Brand Story. Seller Central → Advertising → A+ Content Manager.</p><div class="sp-grid">${D.aplus.map(a => spAsset(a, a.path.includes('four') ? '1/1' : a.path.includes('card') ? '362/453' : a.path.includes('logo') ? '315/145' : a.path.includes('background') ? '1464/625' : '970/600')).join('')}</div>`;
+  if (sec === 'video') return head + `<div class="grid g2">${D.videos.map(v => `<div class="card glass"><video src="${esc(v.path)}" poster="${esc(v.poster)}" controls playsinline preload="none" style="width:100%;border-radius:14px;aspect-ratio:${v.ratio};background:#000;max-height:640px"></video><h3 style="margin-top:10px">${esc(v.title)}</h3><p class="sub">${esc(v.use)}</p><div class="actions"><a class="btn sm" href="${esc(v.path)}" download>Tải video</a></div></div>`).join('')}</div>`;
+  const B = D.brand;
+  return head + `<div class="grid g2"><div class="card glass"><h3>Quy định Amazon cần nhớ</h3><ul>${D.rules.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div class="card glass"><h3>Nhận diện</h3><p style="font-size:20px;font-weight:800;margin:6px 0">${esc(B.tagline)}</p><p>${esc(B.promise)}</p><div class="row" style="flex-wrap:wrap;gap:10px;margin:8px 0">${B.palette.map(([n, c]) => `<div style="text-align:center"><div style="width:52px;height:52px;border-radius:12px;background:${c};border:1px solid var(--line)"></div><small>${esc(n)}<br>${c}</small></div>`).join('')}</div><p class="sub">${esc(B.type)}</p><p class="sub"><b>Giọng văn:</b> ${esc(B.voice)}</p></div>
+    <div class="card glass"><h3>Chân dung khách hàng</h3><ul>${B.personas.map(([a, b, c]) => `<li><b>${esc(a)}</b> — ${esc(b)} <small class="sub">(ảnh: ${esc(c)})</small></li>`).join('')}</ul></div></div>`;
+}
+
 /* ---------------- modals ---------------- */
 function postModal(p) {
   const chans = [p.channel, ...(p.also || [])];
@@ -456,7 +516,7 @@ function render() {
   $('#tabs').innerHTML = TABS.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${S.tab === k}">${l}${k === 'posts' && c.posts ? `<span class="n">${c.posts}</span>` : ''}</button>`).join('');
   $('#tabbar').innerHTML = TABS.filter(t => t[0] !== 'lib').map(([k, l, i]) => `<button data-tab="${k}" aria-selected="${S.tab === k}"><b>${i}</b>${l}</button>`).join('');
   $$('#chSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ch === S.ch));
-  const v = { coo: viewCOO, posts: viewPosts, cal: viewCal, studio: viewStudio, seed: viewSeed, lib: viewLib, agents: viewAgents, shop: viewShop }[S.tab] || viewCOO;
+  const v = { coo: viewCOO, posts: viewPosts, cal: viewCal, studio: viewStudio, seed: viewSeed, lib: viewLib, agents: viewAgents, shop: viewShop, amz: viewAmz }[S.tab] || viewCOO;
   $('#view').innerHTML = v();
   $('#stamp').textContent = `Nội dung cập nhật ${(S.hub.meta.updated || '').slice(0, 10)} · ${[S.G && 'Global', S.L && 'Local'].filter(Boolean).join(' + ') || 'chưa nối dashboard'}`;
 }
@@ -465,6 +525,8 @@ document.addEventListener('click', async e => {
   const cs = e.target.closest('#chSeg button'); if (cs) { S.ch = cs.dataset.ch; store.set('ch-ch', S.ch); render(); return; }
   const sk = e.target.closest('[data-sk]'); if (sk) { S.sku = sk.dataset.sk; render(); return; }
   const spsec = e.target.closest('[data-spsec]'); if (spsec) { S.spSec = spsec.dataset.spsec; render(); return; }
+  const amsec = e.target.closest('[data-amsec]'); if (amsec) { S.amSec = amsec.dataset.amsec; render(); return; }
+  const amm = e.target.closest('[data-amm]'); if (amm) { S.amMonth = amm.dataset.amm; render(); return; }
   const spm = e.target.closest('[data-spm]'); if (spm) { S.spMonth = spm.dataset.spm; render(); return; }
   const pf = e.target.closest('[data-pf]'); if (pf) { S.postFilter = pf.dataset.pf; render(); return; }
   const cm = e.target.closest('[data-cal]'); if (cm) { S.calMonth = cm.dataset.cal; render(); return; }
@@ -479,7 +541,8 @@ document.addEventListener('click', async e => {
   if (e.target.closest('#settingsBtn')) { settingsModal(); return; }
   const a = e.target.closest('[data-act]'); if (!a) return;
   const id = a.dataset.id, p = S.hub.posts.find(x => x.id === id);
-  if (/^sp/.test(a.dataset.act)) {
+  if (/^(sp|am)/.test(a.dataset.act)) {
+    if (a.dataset.act === 'amcopy') { const k = a.dataset.k, c = id && S.amz.campaigns.find(x => x.id === id); const v = c ? c[k] : S.amz.copy[k]; copy(Array.isArray(v) ? v.join('\n') : v); return; }
     if (a.dataset.act === 'spvcap') { copy(S.shop.videos.find(v => v.id === id).caption); return; }
     const c = S.shop.campaigns.find(x => x.id === id);
     if (a.dataset.act === 'spcopy') { const v = c.copy[a.dataset.k]; copy(Array.isArray(v) ? v.join('\n') : v); return; }
