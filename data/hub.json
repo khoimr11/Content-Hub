@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-02T18:42:35Z",
+  "updated": "2026-12-03T22:19:18Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-03 · 7 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-04 · 3 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -4133,6 +4133,132 @@
    "created": "2026-12-03",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1212-PI0p",
+   "ch": "global",
+   "date": "2026-12-12",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x2",
+   "theme": "Plant cart",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V03-pin.jpg"
+   ],
+   "hook": "Chase the afternoon light without moving five heavy pots one by one.",
+   "title": "Aesthetic Indoor Plant Cart & Mobile Propagation Station",
+   "caption": "Keep your indoor plants thriving with a mobile plant care station. Wheel your propagation vessels, light-loving tropicals, misters, and brass shears effortlessly to the sunniest window throughout the day. Built with a solid wood frame and scratch-resistant trays with raised edges to catch stray drops, the Lignarc Vestra 3-tier rolling cart arrives fully assembled and glides smoothly on 360° casters.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Keep indoor plants thriving with a dedicated mobile plant stand. Wheel your propagation jars, light-loving tropicals, misters, and brass pruning shears directly to the sunniest window. Built with a solid wood frame and scratch-resistant trays with raised edges to catch water drops, the Lignarc Vestra 3-tier rolling cart arrives fully assembled and moves smoothly on 360° locking casters. Tap to save this small-space plant styling idea for your home.",
+   "hashtags": "#PlantCart #UrbanJungle #PlantMom #IndoorGardening #SmallSpaceDecor #RollingCart #PlantStand #PlantCare",
+   "alt": "Lignarc Vestra 3-tier natural wood rolling cart styled with potted houseplants, propagation glass test tubes, and a brass mister by a sunlit window.",
+   "cta": "Save this Pin for your next indoor plant corner refresh.",
+   "brief": "Insight: Người yêu cây trong căn hộ nhỏ vào mùa đông/cuối năm thường thiếu sáng tự nhiên, phải bê từng chậu ra cửa sổ đón nắng rất bất tiện và dễ làm đổ nước/đất.\nVisual Direction: Phong cách Organic Modern / Japandi ấm áp, ngập tràn ánh sáng tự nhiên dịu nhẹ qua rèm voan. Tông màu gỗ sồi tự nhiên, xanh lá cây và gốm mộc.\nShot List:\n- Shot 1 (Hero Pin 9:16): Góc chụp ngang tầm mắt, xe đẩy Vestra màu Natural Wood đặt cạnh cửa sổ lớn. Tầng 1 bày cây trầu bà rủ mềm mại và khay thủy tinh ươm cành (propagation station); tầng 2 đặt bình xịt tưới cây bằng đồng thau, kéo tỉa và chậu sen đá; tầng 3 để giỏ cói nhỏ đựng dụng cụ làm vườn và chậu trầu bà lá xẻ mini.\n- Shot 2 (Detail Cut): Cận cảnh gờ khay bảo vệ giúp chậu cây không bị trượt khi đẩy và bánh xe xoay 360 độ êm ái trên sàn gỗ.\n- Shot 3 (Lifestyle Action): Bàn tay đẩy nhẹ xe từ góc phòng hướng thẳng về vệt nắng sàn nhà.\nOn-screen text: 'Chase the winter sun 🌿 | Mobile plant care station (Arrives fully assembled)'.",
+   "variants": {
+    "instagram": "Chase the afternoon light without moving five heavy pots.\n\nRoll your indoor greenery straight to the sunniest window.\nRaised tray edges catch runaway soil and mist drips.\nLock the casters in place for an instant living corner.\n\nFind yours via the link in bio.\n\n#PlantCart #UrbanJungleDecor #PlantStyling #IndoorPlants #PlantCorner #SmallSpaceLiving #WoodenFurniture #CozyAesthetic",
+    "tiktok": "Roll your entire plant family to the sunlight in 3 seconds flat 🌿 link in bio! #planttok #urbanjungle #plantcare #plantcart"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Strong pain-point driven hook ('chase the afternoon light without moving five heavy pots') tailored perfectly for US plant parents. Pinterest-native copy with excellent keyword integration ('propagation station', 'mobile plant cart', 'Japandi') and clear platform-specific CTA ('Save this Pin'). Leverages high-converting US DTC trust signals like 'arrives fully assembled' and functional problem-solving features (raised tray edges, scratch resistance). Visual direction matches top-performing Organic Modern aesthetic.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-04",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "G-1217-REl8",
+   "ch": "global",
+   "date": "2026-12-17",
+   "channel": "reddit",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Renter-friendly",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V04-story.jpg"
+   ],
+   "hook": "Vertical storage solutions for apartments where drilling walls isn't an option.",
+   "title": "Renter-friendly guide to maximizing awkward apartment nooks without drilling holes",
+   "caption": "Living in a rental usually comes with two main challenges: strict rules against drilling wall shelves and awkward unused gaps between furniture.\n\nHere are 3 mobile, zero-damage storage setups for small spaces:\n\n1. Mobile Plant & Sun Chaser Bar: Instead of mounting wall ledges, use a slim rolling cart to wheel light-loving plants toward the window during peak daylight hours, keeping misters and shears on lower shelves.\n\n2. Warm Minimalist Coffee Station: Convert a 12-inch gap next to your counter or fridge into a dedicated morning routine hub for your pour-over setup, syrups, and mugs.\n\n3. Flexible Nightstand Alternative: For bedrooms too narrow for traditional bedside tables, a multi-tier cart provides flexible storage for evening books, chargers, and unwinding essentials.\n\nDisclosure: I work with Lignarc! We designed our Vestra 3-Tier Rolling Cart (16.9\" W × 11.9\" D × 31.9\" H) specifically with small-space renters in mind. It features a solid wood frame, scratch-resistant MDF trays with raised edges, and 360° casters (2 locking). Plus, it arrives fully assembled so you don't need any tools or hardware.\n\nWhat are your favorite non-damaging hacks for rental storage?\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "hashtags": "",
+   "alt": "A natural wood and white 3-tier rolling cart styled as a minimalist apartment coffee station tucked into a sunlit nook next to a window.",
+   "cta": "What are your favorite non-damaging hacks for rental storage?",
+   "brief": "Hướng dẫn quay/chụp sản phẩm:\n- Concept: Renter-friendly small space organization (Tối ưu không gian nhà thuê không cần khoan tường).\n- Bối cảnh: Góc phòng khách hoặc bếp nhỏ gọn trong căn hộ hiện đại, tràn ngập ánh sáng tự nhiên.\n- Shot 1: Góc trung (Medium shot) thấy rõ toàn bộ xe đẩy Lignarc Vestra (khung gỗ tự nhiên, khay trắng) nằm vừa vặn trong khe hẹp 12 inch.\n- Shot 2: Cận cảnh (Close-up) các góc cạnh gỗ tự nhiên tinh tế, mặt khay MDF trắng chống xước có gờ cao bảo vệ đồ đạc.\n- Shot 3: Cận cảnh thao tác gạt chốt khóa bánh xe 360 độ chắc chắn.\n- Mood & Style: Ấm áp, thư thái, gọn gàng, mang đậm tinh thần thiết kế tối giản của Lignarc.",
+   "variants": {
+    "instagram": "Tired of rental drill restrictions? Add solid wood vertical storage with zero wall damage. ✨\n\nOur Vestra 3-Tier Rolling Cart fits into tight gaps under 12 inches deep, featuring a solid wood frame and scratch-resistant trays.\n\nArrives fully assembled so you can style your coffee bar or plant station instantly.\n\nTap link in bio to shop on Amazon.\n\n#renterfriendly #smallspaceliving #apartmentorganization #homeorganization #minimalisthome #rollingcart #coffeestation #lignarc",
+    "tiktok": "Renter hack: zero-drill, solid wood 3-tier storage that slides right into tight 12-inch gaps. Link in bio! #renterfriendly #smallspace #homeorganization #apartmentdecor"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 84,
+    "notes": "Strong Reddit-appropriate approach with high audience fit for r/ApartmentLiving and r/Organizing. Honest disclosure of brand affiliation prevents backlashes on Reddit. The 3 value-first utility ideas build context before pitching the Lignarc Vestra cart. To optimize performance further, make the main title sound less like a SEO blog post title and more like a personal discovery/experience (e.g., 'How I solved the zero-drilling rule for awkward 12-inch rental gaps'). Specs like fully-assembled delivery and 12-inch depth directly address core US small-space pain points.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-04",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1217-SHsa",
+   "ch": "local",
+   "date": "2026-12-17",
+   "channel": "shopee-video",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Shopee Video",
+   "theme": "Giáng sinh — Chọn màu trắng/xanh",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Giáng sinh này trang trí nhà nhỏ: Nên chọn xe đẩy màu Trắng gỗ hay Xanh rêu cho hợp vibe?",
+   "caption": "Giáng sinh tới rồi, góc nhà nhỏ muốn decor gọn gàng mà đúng vibe Noel thì chọn màu nào đây các bác ơi? Xe đẩy 3 tầng khung gỗ của Living Furniture có sẵn 2 màu Trắng gỗ thanh lịch và Xanh rêu chuẩn không khí Giáng sinh cho bạn lựa chọn nè!\n\n- Khung gỗ tự nhiên chắc chắn, chịu lực ~5kg/tầng.\n- Khay MDF chống trầy xước, dọn dẹp cực dễ.\n- Kích thước gọn gàng 43 × 30 × 81 cm, bánh xe 360° có 2 bánh khoá tiện lợi.\n- Lắp sẵn 100%, mở thùng ra là dùng ngay không cần vặn ốc mệt mỏi.\n\nLên ngay Shopee chốt chiếc xe đẩy Living Furniture để làm trạm cà phê hoặc trạm skincare đón Noel thôi!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #DecorGiangSinh #HomeCafe #GocLamViec #SkincareStation #ShopeeVideo #ShoppingHaul",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ và Xanh rêu trang trí góc phòng đón Giáng sinh",
+   "cta": "Lướt Shopee rinh ngay xe đẩy Living Furniture lắp sẵn 100% đón Noel nào!",
+   "brief": "INSIGHT: Người sống ở phòng trọ/chung cư nhỏ muốn trang trí Giáng sinh ấm cúng nhưng ngại tốn diện tích và mất thời gian lắp ráp đồ nội thất.\nVISUAL DIRECTION: Tông màu ấm áp mùa Giáng sinh (đèn dây vàng, quả thông, ly cacao nóng). So sánh trực tiếp 2 phiên bản màu Trắng gỗ và Xanh rêu của xe đẩy 3 tầng khung gỗ Living Furniture.\nSHOT LIST:\n- Shot 1 (0-3s): Quay cận 2 chiếc xe đẩy Trắng gỗ và Xanh rêu đặt cạnh cây thông nhỏ. Text: Trắng gỗ thanh lịch hay Xanh rêu Noel?\n- Shot 2 (3-7s): Đẩy xe màu Xanh rêu chứa bộ nến thơm, ly cacao nóng và dây đèn trang trí. Cận cảnh bánh xe 360° di chuyển mượt mà và gạt khoá an toàn.\n- Shot 3 (7-12s): Đổi sang xe Trắng gỗ xếp đồ skincare/bàn làm việc gọn gàng. Quay cận chất liệu khung gỗ tự nhiên và khay MDF chống trầy.\n- Shot 4 (12-15s): Thao tác nhấc xe khỏi thùng dùng liền (lắp sẵn 100%), chèn sticker Shopee mua ngay.",
+   "variants": {
+    "instagram": "Giáng sinh này chọn Trắng gỗ tinh tế hay Xanh rêu chuẩn vibe Noel cho góc nhà nhỏ?\n\nXe đẩy 3 tầng Living Furniture làm bằng khung gỗ tự nhiên chắc chắn, khay MDF chống trầy xước dễ lau chùi.\nKích thước 43x30x81cm cực tiết kiệm diện tích, bánh xe 360° xoay mượt mà.\nĐặc biệt hàng giao đến đã lắp sẵn 100%, không tốn chút sức lực nào!\n\nSắm ngay trên Shopee để biến góc nhà thành trạm cafe hay góc decor xinh xắn đón Giáng sinh nhé!\n\n#LivingFurniture #XeDay3Tang #DecorGiangSinh #TrangTriNha #HomeSetup #ShopeeHaul #NgoiNhaNho #NoithatGiamGia #GocChill #NhaDep",
+    "tiktok": "Nên chọn Trắng gỗ hay Xanh rêu cho xe đẩy 3 tầng Living Furniture đón Giáng sinh nhỉ? Lắp sẵn 100%, sắm ngay trên Shopee! #LivingFurniture #XeDay3Tang #DecorGiangSinh #Shopee"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent localized content for Vietnam Shopee Video. The hook creates an engaging interactive decision ('Trắng gỗ' vs 'Xanh rêu'), tapping directly into seasonal decor trends (Giáng sinh) and solving a major pain point for small-space renters ('lắp sẵn 100%'). Shot list is highly visual and actionable with clear conversion triggers for Shopee. No illegal percentage discount claims found in main copy (hashtags mention discount, but no explicit policy violation on exact % discount). High conversion intent with specific use-cases (home cafe, skincare station).",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-04",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -4371,6 +4497,19 @@
    ],
    "status": "todo",
    "tool": "Gemini app (Pro) — Nano Banana Pro"
+  },
+  {
+   "id": "GS-L-1217-SHsa",
+   "ch": "local",
+   "title": "Giáng sinh này trang trí nhà nhỏ: Nên chọn xe đẩy màu Trắng gỗ hay Xanh rêu cho hợp vibe?",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A realistic, cozy warm lifestyle photo of a small modern apartment room subtly decorated for Christmas with fairy lights and tiny pinecones. In the foreground, a 3-tier wooden rolling cart (43x30x81 cm) with a natural wood frame and clean white trays (or moss green option) is styled as a holiday warm drink station. Top tray holds a ceramic mug with hot cacao and marshmallows, second tray has small books and folded knit blanket. Soft daylight blended with warm ambient holiday lighting, high detail, photorealistic, no visible brand logo on props.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
   }
  ],
  "seeding": [
@@ -5152,7 +5291,8 @@
    "format": "Pins x2",
    "theme": "Plant cart",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1212-PI0p"
   },
   {
    "id": "S-L-2026-12-12",
@@ -5261,7 +5401,8 @@
    "format": "Value post (seeding)",
    "theme": "Renter-friendly",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1217-REl8"
   },
   {
    "id": "S-L-2026-12-17",
@@ -5271,7 +5412,8 @@
    "format": "Shopee Video",
    "theme": "Giáng sinh — Chọn màu trắng/xanh",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1217-SHsa"
   },
   {
    "id": "S-G-2026-12-18",
