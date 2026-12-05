@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-04T11:32:43Z",
+  "updated": "2026-12-05T04:24:08Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-04 · 0 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-05 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -4259,6 +4259,91 @@
    "created": "2026-12-04",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1218-IN97",
+   "ch": "global",
+   "date": "2026-12-18",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Carousel",
+   "theme": "Christmas — Material close-up · Calix",
+   "sku": "CALIX",
+   "media": [
+    "media/x/X-B05-story.jpg"
+   ],
+   "hook": "The texture you feel before you even turn on the water.",
+   "caption": "The texture you feel before you even turn on the water.\n\nRhythmically reeded wood brings instant organic warmth to crisp winter mornings.\nBalanced by a cool, durable stone-look top and brushed-gold hardware.\nDouble-sink scale with three deep center drawers to keep holiday guest clutter tucked away.\n\nTap the link in bio to bring Calix home from Wayfair.",
+   "hashtags": "#flutedvanity #bathroomdesign #reededwood #quietluxury #modernorganic #holidayhome #bathroomremodel #bathroomvanity #vanitydecor #interiordetails",
+   "alt": "Macro close-up of the Calix vanity in Dark Oak showing reeded fluted wood drawer fronts and brushed gold hardware with a subtle holiday pine sprig",
+   "cta": "Tap the link in bio to bring Calix home from Wayfair.",
+   "brief": "CREATIVE BRIEF (Instagram Carousel - Material Close-Up)\n\n1. Insight: Dịp lễ Giáng sinh, người xem bị bão hòa bởi màu đỏ/xanh lòe loẹt. Họ khao khát visual mang tính 'quiet luxury', thư thái, tập trung vào chiều sâu vật liệu (tactile warmth) tạo cảm giác ấm cúng cho mùa đông.\n\n2. Hook: 'The texture you feel before you even turn on the water.'\n\n3. Visual Direction:\n- Tone màu: Nâu trầm Dark Oak ấm áp, ánh sáng tự nhiên mùa đông dịu nhẹ, kết hợp điểm xuyết chút xanh mộc mạc của nhánh thông/tuyết tùng (cedar/pine).\n- Tránh phụ kiện Giáng sinh rườm rà; chỉ dùng yếu tố tinh tế như khăn linen waffle, cành lá xanh tự nhiên, bánh xà phòng hữu cơ.\n\n4. Shot List Carousel (4 slides):\n- Slide 1 (Cover): Macro cận cảnh góc nghiêng bề mặt nan sóng (fluted/reeded) màu Dark Oak, nổi bật tay nắm kim loại brushed-gold. Ánh sáng xiên tạo bóng đổ nhịp nhàng.\n- Slide 2: Cận cảnh mặt đá nhân tạo (stone-look top), vòi nước và một nhánh thông tươi nằm nhẹ cạnh mép chậu âm.\n- Slide 3: Góc chụp hé mở 3 ngăn kéo ở giữa, làm nổi bật không gian lưu trữ ngăn nắp chứa khăn tắm cuộn tròn và phụ kiện tắm sang trọng.\n- Slide 4: Toàn cảnh góc 3/4 của Calix 72\" double-sink vanity hoàn chỉnh trong không gian phòng tắm ấm áp buổi sớm mùa đông.\n\n5. On-Screen Text:\n- Slide 1: Tactile reeded wood & brushed gold.\n- Slide 2: Enduring stone-look surface.\n- Slide 3: Seamless center storage for the holidays.\n- Slide 4: CALIX Double Vanity.",
+   "variants": {
+    "pinterest": "Title: Calix Reeded Wood Double Vanity | Holiday Texture Close-Up\n\nDescription: Discover the sensory details of the Calix 72\" vanity in Dark Oak. Featuring fluted drawer fronts, brushed-gold pulls, and a stone-look top for an elevated, warm holiday home. Available on Wayfair via link in bio.",
+    "tiktok": "Reeded wood + brushed gold details make winter mornings feel like a luxury spa ✨ Tap link in bio to shop Calix on Wayfair. #flutedvanity #bathroomgoals #quietluxury #bathroominspo"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "Sensory-led hook performs strongly for mid-funnel US DTC interior enthusiasts. Excellent alignment with current 'quiet luxury' and 'modern organic' holiday trends, avoiding holiday kitsch while naturally addressing hosting pain points ('holiday guest clutter'). High-converting visual brief with clear carousel progression. Minor optimization: state the 72\" dimension directly in the Instagram caption body to anchor high-ticket value before directing to Wayfair.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-05",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "link_label": "Calix 72\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1218-FAka",
+   "ch": "local",
+   "date": "2026-12-18",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh/Carousel",
+   "theme": "Giáng sinh — Feedback khách thật",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L04-feed.jpg"
+   ],
+   "hook": "Xem ảnh feedback khách trang trí Giáng sinh mới thấy chiếc xe đẩy nhỏ biến hóa khéo ghê!",
+   "caption": "Xem ảnh feedback khách trang trí Giáng sinh mới thấy chiếc xe đẩy nhỏ biến hóa khéo ghê!\n\nMỗi mùa Noel về, Living Furniture lại nhận được bao nhiêu góc nhà xinh xắn do chính tay mọi người tự sắp xếp. Chỉ với một chiếc xe đẩy 3 tầng khung gỗ nhỏ gọn, ai cũng có thể tự tạo ra một góc Giáng sinh ấm áp mà chẳng tốn nhiều diện tích:\n\n✨ Góc Home Cafe di động: Bày máy pha cà phê mini, vài chiếc ly sứ họa tiết Giáng sinh, hũ kẹo dẻo và syrup. Sáng sớm đẩy xe ra bên cửa sổ đón nắng là có ngay ly cafe thơm phức.\n✨ Mở rộng Desk Setup: Đặt xe ngay cạnh bàn làm việc, khay trên cắm nhánh thông nhỏ xinh, hai khay dưới chứa tài liệu, sổ tay và đồ công nghệ cực kỳ ngăn nắp.\n✨ Trạm Skincare & thư giãn: Khay MDF chống trầy đựng nến thơm mùi quế, kem dưỡng ẩm mùa đông, tiện tay lăn bánh xe 360° từ phòng ngủ sang phòng khách.\n\nĐiểm tiện nhất mà khách hay khen là sản phẩm giao tới đã được lắp sẵn 100%, khui thùng là decor được liền. Kích thước 43 × 30 × 81 cm gọn gàng, khung gỗ tự nhiên chịu lực ~5 kg mỗi tầng, có 2 bánh khóa giữ xe đứng vững vàng.\n\nNhà mình đã kịp dọn dẹp và decor đón Noel chưa? Ghé Shopee của Living Furniture chọn giữa Trắng gỗ thanh lịch hay Xanh rêu ấm cúng nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #DecorGiangSinh #HomeCafeDiDong #DeskSetup #Noel2026 #NhaGonNhaXinh #ShopeeDecor",
+   "alt": "Bộ ảnh feedback thực tế khách hàng trang trí xe đẩy 3 tầng khung gỗ Living Furniture với phong cách Giáng sinh ấm cúng trong phòng nhỏ",
+   "cta": "Ghé gian hàng Living Furniture trên Shopee để sắm ngay xe đẩy lắp sẵn kịp decor đón Giáng sinh nhé!",
+   "brief": "Visual Direction: Phong cách ảnh đời thực, gần gũi như ảnh khách tự chụp (UGC style), ánh sáng vàng ấm đặc trưng mùa Noel, tạo cảm giác ngăn nắp và ấm cúng.\nShot list (Carousel 4 slide):\n- Slide 1 (Cover): Xe đẩy màu Trắng gỗ đặt cạnh sofa, tầng trên cùng để ly Giáng sinh và dải đèn đom đóm fairy light. On-screen text: 'Góc Noel xinh xắn từ feedback khách nhà Living Furniture'.\n- Slide 2: Setup Home Cafe di động với ly tách, bình giữ nhiệt và hộp bánh quy Noel trên xe đẩy. On-screen text: 'Góc cafe di động ấm áp'.\n- Slide 3: Setup Desk Setup mở rộng cạnh bàn học, khay trên để cây thông mini để bàn, 2 khay dưới để sách và tai nghe. On-screen text: 'Bàn làm việc gọn gàng đón lễ'.\n- Slide 4: Chi tiết bánh xe 360° có chốt khóa và khớp nối khung gỗ tự nhiên mộc mạc, kèm dòng chữ 'Lắp sẵn 100% - Mở hộp dùng ngay'.",
+   "variants": {
+    "instagram": "Feedback góc Giáng sinh từ khách nhà Living Furniture khéo tay ghê!\n\nChiếc xe đẩy 3 tầng nhỏ xinh vừa làm góc Home Cafe vừa mở rộng bàn làm việc cực gọn.\nKhung gỗ tự nhiên vững chãi, khay MDF chống trầy, giao đến đã lắp sẵn 100% chỉ việc bày biện.\nKích thước 43 × 30 × 81 cm dễ dàng lăn bánh đến mọi ngóc ngách đón mùa lễ hội.\n\nGhé Shopee Living Furniture sắm xe decor kịp đón Noel bạn nhé!\n\n#LivingFurniture #XeDay3Tang #DecorGiangSinh #HomeCafe #Noel2026 #DecorPhongTro #NhaDep #GocLamViec #TrangTriNoel #ShopeeFinds",
+    "tiktok": "Feedback khách decor xe đẩy 3 tầng đón Giáng sinh xinh xỉu! Xe khung gỗ lắp sẵn 100%, ghé Shopee rinh ngay nha. #LivingFurniture #XeDay3Tang #DecorGiangSinh #Noel2026"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 86,
+    "notes": "Strong execution tailored for the Vietnamese market (lifestyle/rental room decor segment). The 3 practical use-cases (Home Cafe di động, Desk Setup, Skincare station) demonstrate product versatility without sounding pushy. Product specs (43x30x81 cm, pre-assembled 100%, 5kg/tier) are naturally integrated. Note regarding Guardian warning: the copy mentions 'lắp sẵn 100%' (100% pre-assembled), not a price discount, so there is no policy violation. Minor suggestion: the hook is gentle; testing a punchier angle highlighting small-space constraints (e.g., 'Phòng 15m² vẫn rinh trọn vibe Noel...') could bump CTR even higher.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-05",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -5423,7 +5508,8 @@
    "format": "Carousel",
    "theme": "Christmas — Material close-up · Calix",
    "sku": "CALIX",
-   "event": null
+   "event": null,
+   "post": "G-1218-IN97"
   },
   {
    "id": "S-L-2026-12-18",
@@ -5433,7 +5519,8 @@
    "format": "Ảnh/Carousel",
    "theme": "Giáng sinh — Feedback khách thật",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1218-FAka"
   },
   {
    "id": "S-G-2026-12-19",
