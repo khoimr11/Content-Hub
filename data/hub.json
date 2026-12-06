@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-05T04:24:08Z",
+  "updated": "2026-12-06T03:58:09Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-05 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-06 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -4344,6 +4344,89 @@
    "created": "2026-12-05",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1219-PIdt",
+   "ch": "global",
+   "date": "2026-12-19",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x2",
+   "theme": "Christmas — Nursery / baby care cart",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V02-pin.jpg"
+   ],
+   "hook": "Glides from the festive nursery corner right to your bedside.",
+   "title": "Wooden Nursery Rolling Cart: Holiday Baby Care Organization",
+   "caption": "Holiday baby care made calm and mobile with the Lignarc Vestra 3-Tier Rolling Cart. Solid wood frame, scratch-resistant trays with raised edges, and smooth 360° casters that keep newborn essentials within arm's reach all season long.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Organize baby essentials this holiday season with the Lignarc Vestra 3-Tier Rolling Cart. Built with a solid wood frame and scratch-resistant trays, it glides effortlessly from crib to bedside on 360° rolling casters (2 locking). Arrives fully assembled, holding ~11 lbs per tier—an elevated, functional Christmas gift for new parents.",
+   "hashtags": "#nurseryorganization #babycarecart #nurserydecor #holidaynursery #diapercaddy #woodencart #smallspacestorage #newbornessentials",
+   "alt": "Lignarc Vestra 3-tier solid wood rolling cart styled in a warm holiday nursery with rolled organic swaddles, diapers, baby care balms, and a small wooden toy beside a subtle pine garland.",
+   "cta": "Save this pin for cozy holiday nursery organization ideas.",
+   "brief": "Chiến lược nội dung & Visual Direction (Pinterest Pins x2):\n1. Bối cảnh & Xu hướng tích hợp: Mùa Giáng sinh kết hợp chuẩn bị phòng em bé/chăm sóc sơ sinh. Vestra là giải pháp cart linh hoạt có thể tái sử dụng lâu dài sau thời kỳ bỉm sữa (tương thích 3 xu hướng: Warm Minimalist Coffee Station, Mobile Plant Care Bar, Small-Space Nightstand Alternative).\n2. Format Pins x2:\n- Pin 1 (Hero Lifestyle): Xe đẩy màu Natural wood đặt cạnh ghế bập bênh (glider) và cũi, trang trí nhẹ nhàng mùa lễ hội (nhánh thông tự nhiên không đèn rực rỡ, tất len mộc). Tầng 1: tã vải, khăn lau mềm; Tầng 2: khăn quấn swaddle cuộn tròn, bình giữ nhiệt; Tầng 3: giỏ đựng đồ chơi gỗ và lotion.\n- Pin 2 (Gifting / Functional close-up): Góc cận khay gỗ chống xước, thành viền cao giữ đồ không rơi khi đẩy, bánh xe 360 độ khóa êm ái trên thảm nỉ nursery. Text overlay: 'Arrives fully assembled · Gift ready for new parents'.\n3. Tone & Mood: Ấm cúng, phong cách Bắc Âu (Scandinavian), tông gỗ tự nhiên và màu kem be, ánh sáng ban ngày dịu.",
+   "variants": {
+    "instagram": "Holiday nights with a newborn call for quiet comfort and everything within arm's reach.\n\nThe Vestra 3-Tier Rolling Cart glides effortlessly from the nursery corner right beside your bed.\nSolid wood structure with raised-edge trays to keep late-night essentials steady.\nZero tools required—arrives fully assembled and ready for gifting.\nTap the link in bio to explore VESTRA on Amazon.\n#nurserycart #babyorganization #neutralnursery #rollingcart #holidaynursery #woodennursery #nurseryinspiration #calmhome",
+    "tiktok": "Bedside baby care that rolls with you this holiday. Fully assembled solid wood cart for calm late nights. #nurserydecor #babycart #diaperstation #holidayprep"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Exceptional execution for US DTC Pinterest. Calling out 'arrives fully assembled' and 'solid wood frame' immediately differentiates this from the ubiquitous IKEA Raskog and cheap Amazon metal utility carts. The Scandinavian neutral nursery aesthetic paired with subtle holiday styling perfectly targets affluent millennial/Gen Z expectant parents and gift-buyers. For optimal Pinterest pin performance, ensure the graphic text overlay emphasizes 'Zero Assembly Required' and 'Solid Wood' right next to the hero glider shot.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-06",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1219-TIg9",
+   "ch": "local",
+   "date": "2026-12-19",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Video 9:16",
+   "theme": "Giáng sinh — Trước & sau",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Góc phòng bừa bộn biến hình thành quầy cafe Giáng sinh chỉ sau 1 cái chớp mắt.",
+   "caption": "Trước bừa bộn, sau biến hình thành góc cafe Giáng sinh ấm áp với xe đẩy Living Furniture!\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#livingfurniture #xeday3tang #decornoel #gocnho",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Xanh rêu trang trí góc Giáng sinh ấm cúng",
+   "cta": "Ghé Shopee Living Furniture sắm xe đẩy đón Noel kịp giờ nha!",
+   "brief": "Ý tưởng: Before & After dọn góc phòng bừa bộn thành trạm Home Cafe / Snack Bar Giáng sinh.\n\n3 xu hướng áp dụng trong video:\n1. Home Cafe di động: Tầng trên cùng đặt bình giữ nhiệt, ly gốm Noel và hũ kẹo dẻo.\n2. Kệ Skincare & Bodycare di động: Tầng giữa chứa nến thơm, kem tay hương quế mùa đông.\n3. Mở rộng Desk Setup: Tầng dưới để sách đọc dở và hộp quà nhỏ xinh.\n\nShot list (Thời lượng 15-20s, nhạc Giáng sinh lofi):\n- Shot 1 (0-3s): Quay cận góc phòng bừa bộn, dây cáp sạc và ly nước để lung tung. Text: \"Góc phòng bừa bộn trước ngày 24/12...\"\n- Shot 2 (3-6s): Hiệu ứng snap ngón tay, khui kiện hàng Living Furniture nhấc thẳng chiếc xe màu Xanh rêu ra (nhấn mạnh: khui thùng là dùng ngay, lắp sẵn 100%, không cần vặn ốc).\n- Shot 3 (6-12s): Fast-cut xếp đồ: Tầng 1 đặt bình cafe và ly gốm; tầng 2 nến thơm và bánh quy gừng; tầng 3 hộp quà nhỏ. Gắn dải đèn đom đóm quanh khung gỗ tự nhiên.\n- Shot 4 (12-16s): Khóa 2 bánh xe cạnh bàn làm việc, ánh đèn vàng ấm áp, góc phòng gọn gàng ngập tràn không khí Giáng sinh. On-screen text: \"43x30x81cm - Gọn gàng đón Noel\".",
+   "variants": {
+    "instagram": "Góc phòng bừa bộn hóa trạm cafe Giáng sinh ấm cúng chỉ trong một nốt nhạc ✨\n\n- Khui thùng dùng ngay, lắp sẵn 100% không tốn sức vặn ốc\n- Khung gỗ tự nhiên bền đẹp, khay MDF chống trầy chứa ~5kg/tầng\n- Bánh xe 360° xoay mượt mà, có 2 khóa bánh đứng yên vững chãi\n\nGhé gian hàng Shopee của Living Furniture rinh ngay tone Xanh rêu đậm chất Noel nhé!\n\n#livingfurniture #xeday3tang #decornoel #gocnho #homedecorvietnam #trangtrinoel #trangtrinhacua #tiemcafetainha #nhadep",
+    "pinterest": "Gợi Ý Decor Góc Giáng Sinh Nhỏ Gọn Với Xe Đẩy 3 Tầng Khung Gỗ Living Furniture"
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong execution for TikTok VN Q4 decor trends. The before/after home cafe angle paired with holiday styling hits high organic resonance. Key conversion friction remover ('khui thùng dùng ngay, lắp sẵn 100% không cần vặn ốc') and Shopee marketplace CTA are properly highlighted in the storyboard. Minor refinement needed: The TikTok caption currently mirrors the hook almost verbatim; consider making the caption punchier with product sizing and a direct 'link trên bio' callout to maximize Shopee traffic.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-06",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
   }
  ],
  "studio": [
@@ -4590,6 +4673,19 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "A realistic, cozy warm lifestyle photo of a small modern apartment room subtly decorated for Christmas with fairy lights and tiny pinecones. In the foreground, a 3-tier wooden rolling cart (43x30x81 cm) with a natural wood frame and clean white trays (or moss green option) is styled as a holiday warm drink station. Top tray holds a ceramic mug with hot cacao and marshmallows, second tray has small books and folded knit blanket. Soft daylight blended with warm ambient holiday lighting, high detail, photorealistic, no visible brand logo on props.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1219-TIg9",
+   "ch": "local",
+   "title": "Góc phòng bừa bộn biến hình thành quầy cafe Giáng sinh chỉ sau 1 cái chớp mắt.",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A warm, photorealistic 9:16 vertical lifestyle shot of a 3-tier wooden rolling cart by Living Furniture, finished in a subtle moss green frame with smooth natural wood shelves (dimensions 43 x 30 x 81 cm). The cart is neatly styled for Christmas: top shelf has a ceramic mug, a glass jar of cinnamon sticks, and a small pinecone; middle shelf holds a scented candle in an amber glass jar and folded hand towels; bottom shelf has a couple of wrapped holiday gifts with kraft paper and jute twine. Soft warm fairy lights delicately wrap the natural wood uprights. Positioned on parquet flooring next to a cozy reading chair in a minimalist apartment. Soft morning winter sunlight, high detail, realistic textures, no brand logos.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -5530,7 +5626,8 @@
    "format": "Pins x2",
    "theme": "Christmas — Nursery / baby care cart",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1219-PIdt"
   },
   {
    "id": "S-L-2026-12-19",
@@ -5540,7 +5637,8 @@
    "format": "Video 9:16",
    "theme": "Giáng sinh — Trước & sau",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1219-TIg9"
   },
   {
    "id": "S-G-2026-12-20",
