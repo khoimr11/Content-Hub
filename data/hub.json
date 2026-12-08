@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07T04:41:01Z",
+  "updated": "2026-12-08T08:39:54Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-07 · 0 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-08 · 2 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -4427,6 +4427,90 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1220-SH5x",
+   "ch": "local",
+   "date": "2026-12-20",
+   "channel": "shopee-video",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Live/Video",
+   "theme": "Giáng sinh — Mẹo dọn nhà",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Mẹo dọn nhà đón Giáng sinh cực gọn cho phòng nhỏ mà không tốn một phút lắp ráp!",
+   "caption": "Giáng sinh cận kề mà phòng nhỏ đồ đạc bừa bãi, lại ngại cặm cụi vặn ốc đục tường? Thử ngay mẹo dọn dẹp siêu nhanh với chiếc Xe đẩy 3 tầng khung gỗ Living Furniture này nha các bác!\n\nĐiểm mê nhất là em này được giao đến lắp sẵn 100%, mở thùng ra là dùng được ngay. Khung gỗ tự nhiên vô cùng chắc chắn, khay MDF chống trầy chịu lực ~5 kg/tầng thoải mái chứa đồ. Bánh xe xoay 360° (có 2 bánh khóa cố định) giúp bạn dễ dàng di chuyển từ phòng khách, góc làm việc đến tận phòng tắm.\n\nXe có sẵn 2 tone màu cực hợp vibe decor: Trắng gỗ thanh lịch và Xanh rêu ấm cúng. Dọn dẹp nhà cửa đón Giáng sinh chưa bao giờ thơi thả đến thế!\n\nLink sản phẩm bên dưới góc video, nhanh tay bấm xem ngay nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #MeoDonNha #GiangSinh2026 #DecorNoel #GocNhaGonGang #GiaDungThongMinh",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ được sắp xếp đồ gọn gàng cạnh cây thông Giáng sinh",
+   "cta": "Bấm ngay vào giỏ hàng góc trái video để rước xe đẩy Living Furniture giao lắp sẵn 100% về dọn nhà đón Noel ngay nhé!",
+   "brief": "**Insight:** Cuối năm dọn dẹp đón Noel, các căn hộ nhỏ hay phòng trọ rất dễ bị bừa bộn bởi đồ decor và đồ dùng cá nhân, trong khi người trẻ ngại nhất khoản mua đồ nội thất về phải ngồi mày mò vặn ốc vít phức tạp.\n\n**Hook:** Mẹo dọn nhà đón Giáng sinh cực gọn cho phòng nhỏ mà không tốn một phút lắp ráp!\n\n**3 Content Trends áp dụng:**\n1. Home Cafe di động: Biến xe đẩy thành quầy pha chế mini ấm cúng với ly tách và phụ kiện Noel để tiếp khách.\n2. Mở rộng Desk Setup: Gom toàn bộ tài liệu, phụ kiện công nghệ sang xe đẩy đặt cạnh bàn để dành khoảng trống decor Giáng sinh.\n3. Kệ Skincare & Bodycare di động: Xếp gọn mỹ phẩm đồ spa mini lên xe đẩy để di chuyển linh hoạt giữa nhà tắm và bàn trang điểm.\n\n**Visual Direction:** Tone màu ấm cúng Giáng sinh (đỏ trầm, xanh rêu, vàng ấm). Góc quay chuyển động mượt mà, cận cảnh chất liệu khung gỗ tự nhiên và thao tác xếp đồ gọn gàng.\n\n**Shot List:**\n- Shot 1 (0-3s): Góc phòng bừa bộn đồ decor Giáng sinh. On-screen text: Dọn nhà Noel ngại nhất là bừa bộn?\n- Shot 2 (3-6s): Đẩy chiếc xe đẩy 3 tầng Living Furniture vào khung hình, nhấn mạnh sản phẩm lắp sẵn 100% mở thùng dùng ngay.\n- Shot 3 (6-11s): Thao tác xếp đồ theo 3 góc (Home cafe, Desk setup, Skincare di động) lên khay MDF chống trầy, chịu lực 5kg/tầng.\n- Shot 4 (11-15s): Chốt khoá 2 bánh xe cạnh góc cây thông Noel hoàn thiện không gian cực gọn. On-screen text: Gọn gàng đón Noel cùng Living Furniture!\n\n**On-screen text:** Mẹo dọn nhà Noel siêu tốc với Xe đẩy 3 tầng Living Furniture (Khung gỗ tự nhiên · Lắp sẵn 100%).",
+   "variants": {
+    "instagram": "Mẹo dọn nhà đón Giáng sinh thơi thả cho căn hộ nhỏ! 🎄\n\nKhông tốn thời gian vặn ốc hay khoan tường, xe đẩy 3 tầng khung gỗ Living Furniture giao đến tay đã được lắp sẵn 100%.\n\nKhung gỗ tự nhiên cứng cáp, khay MDF chống trầy chịu lực ~5 kg mỗi tầng, kèm bánh xe 360° linh hoạt chuyển đổi công năng từ quầy cafe, kệ sách đến trạm skincare.\n\nSản phẩm có 2 màu Trắng gỗ & Xanh rêu chuẩn aesthetic.\n\nSắm ngay tại link ở phần BIO để dọn nhà đón Giáng sinh nhé!",
+    "tiktok": "Mẹo dọn nhà đón Giáng sinh cực gọn cho phòng nhỏ với xe đẩy 3 tầng Living Furniture lắp sẵn 100%! #LivingFurniture #XeDay3Tang #MeoDonNha #GiangSinh2026"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 90,
+    "notes": "Nội dung đạt chuẩn cao cho Shopee Video tại thị trường Việt Nam. Hook đánh trúng pain point của đối tượng trẻ ở phòng nhỏ/nhà thuê (ngại tự lắp ráp vặn ốc). USP 'lắp sẵn 100%' được khai thác hiệu quả (xác nhận '100%' ở đây là trạng thái nguyên khối của sản phẩm, không vi phạm quy định về % giảm giá ảo). CTA điều hướng chính xác vào nút giỏ hàng góc trái video trên giao diện Shopee. Shot list và visual direction giàu tính chuyển đổi.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-08",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "L-1221-FAuo",
+   "ch": "local",
+   "date": "2026-12-21",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh 4:5",
+   "theme": "Giáng sinh — Đồ cho bé / mẹ bỉm",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L03-story.jpg"
+   ],
+   "hook": "Giáng sinh đầu tiên có bé: Mẹ bỉm vừa giữ nhà gọn đẹp đón Noel, vừa gom trọn đồ sơ sinh trong tầm tay.",
+   "caption": "Giáng sinh đầu tiên có bé: Mẹ bỉm vừa giữ nhà gọn đẹp đón Noel, vừa gom trọn đồ sơ sinh trong tầm tay.\n\nMùa lễ hội bận rộn, các mẹ bỉm sữa chăm bé đêm Noel không còn cảnh lúng túng tìm tã, bỉm hay khăn xô vung vãi trên giường. Với chiếc xe đẩy 3 tầng khung gỗ Living Furniture, mẹ dễ dàng biến một góc nhỏ thành trạm bỉm sữa di động ấm cúng:\n\n- Khung gỗ tự nhiên chắc chắn, chịu lực ~5 kg/tầng, chứa thoải mái máy hút sữa, tã bỉm và quần áo cho bé.\n- Khay MDF chống trầy dễ vệ sinh, bánh xe 360° (có 2 bánh khóa cố định) giúp mẹ đẩy nhẹ nhàng từ phòng ngủ ra phòng khách.\n- Thiết kế tinh tế với 2 màu Trắng gỗ và Xanh rêu rất hợp không khí Giáng sinh.\n- Hàng giao đến nơi đã được lắp sẵn 100%, mẹ bỉm không cần tốn sức vặn từng con ốc.\n\nGiúp mẹ nhàn nhã dưỡng sức, tận hưởng mùa Noel trọn vẹn bên con yêu!\n\nLink sản phẩm chính hãng Shopee:\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #GocMeVaBe #TramBimSua #TrangTriGiangSinh #Noel2026 #NhaGonGang #GiaDungThongMinh",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đựng tã bỉm và đồ sơ sinh bên cạnh cây thông Giáng sinh ấm áp",
+   "cta": "Sắm ngay trạm bỉm sữa di động Living Furniture trên Shopee để chuẩn bị cho mùa Giáng sinh thảnh thơi mẹ nhé!",
+   "brief": "INSIGHT: Mẹ bỉm sữa trong mùa Giáng sinh thường rất bận rộn, vừa muốn giữ nhà cửa gọn gàng có không khí lễ hội vừa cần sự thuận tiện tối đa khi chăm con mà không tốn công sức lắp ráp.\n\n3 XU HƯỚNG SỬ DỤNG XE ĐẨY 3 TẦNG TRONG KHÔNG GIAN NHỎ:\n1. Trạm tã bỉm di động Mẹ & Bé: Gom gọn toàn bộ đồ sơ sinh, dễ dàng di chuyển giữa giường ngủ và phòng khách.\n2. Home Cafe di động: Biến kệ thành góc pha chế mini cơ động để máy pha cà phê, ly tách và syrup trong phòng trọ nhỏ.\n3. Kệ Skincare & Bodycare di động: Sắp xếp gọn gàng mỹ phẩm và dụng cụ spa mini để dễ dàng đẩy giữa phòng tắm và bàn trang điểm.\n\nHOOK: Giáng sinh đầu tiên có bé: Mẹ bỉm vừa giữ nhà gọn đẹp đón Noel, vừa gom trọn đồ sơ sinh trong tầm tay.\n\nVISUAL DIRECTION (Ảnh 4:5 Facebook):\n- Khung cảnh: Góc phòng ngủ ấm cúng được trang trí nhẹ nhàng đón Noel với cây thông nhỏ tỏa ánh đèn vàng soft light.\n- Đạo cụ chính: Xe đẩy 3 tầng khung gỗ Living Furniture (màu Trắng gỗ).\n- Sắp xếp tầng xe đẩy:\n  + Tầng trên cùng: Khăn xô gấp gọn, hộp đựng tã, 1 chú gấu bông nhỏ đội mũ Noel.\n  + Tầng giữa: Bình sữa, máy hâm sữa mini, hộp khăn ướt.\n  + Tầng dưới cùng: Quần áo sơ sinh gấp gọn ngăn nắp.\n- On-screen Text: 'Trạm bỉm sữa di động đón Giáng sinh — Lắp sẵn 100%, mẹ bỉm thảnh thơi.'",
+   "variants": {
+    "instagram": "Giáng sinh đầu tiên có bé: Mẹ bỉm vừa giữ nhà gọn đẹp đón Noel, vừa gom trọn đồ sơ sinh trong tầm tay.\n\n- Xe đẩy 3 tầng khung gỗ tự nhiên vững chãi (~5 kg/tầng).\n- Bánh xe 360° có khóa cố định, di chuyển trơn tru khắp nhà.\n- Giao hàng lắp sẵn 100%, màu Trắng gỗ & Xanh rêu chuẩn vibe lễ hội.\n\nNhấp vào link bio để sắm ngay trên Shopee mẹ nhé! #LivingFurniture #XeDay3Tang #GocMeVaBe #TramBimSua #TrangTriGiangSinh #Noel2026 #NhaGonGang #GiaDungThongMinh",
+    "tiktok": "Trạm bỉm sữa di động đón Giáng sinh cực tiện cho mẹ bỉm, xe đẩy khung gỗ Living Furniture giao tới lắp sẵn 100%! #LivingFurniture #XeDay3Tang #GocMeVaBe #Noel2026"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Strong seasonal angle leveraging the emotional milestone of a baby's first Christmas combined with high practical utility. Excellent audience fit for Vietnamese 'mẹ bỉm'—highlighting 'lắp sẵn 100%' (pre-assembled) directly addresses a major consumer pain point in home furniture. Clear conversion path to Shopee with well-aligned visual and copy execution.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-08",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -4686,6 +4770,19 @@
    "aspect": "9:16",
    "kind": "video",
    "prompt": "A warm, photorealistic 9:16 vertical lifestyle shot of a 3-tier wooden rolling cart by Living Furniture, finished in a subtle moss green frame with smooth natural wood shelves (dimensions 43 x 30 x 81 cm). The cart is neatly styled for Christmas: top shelf has a ceramic mug, a glass jar of cinnamon sticks, and a small pinecone; middle shelf holds a scented candle in an amber glass jar and folded hand towels; bottom shelf has a couple of wrapped holiday gifts with kraft paper and jute twine. Soft warm fairy lights delicately wrap the natural wood uprights. Positioned on parquet flooring next to a cozy reading chair in a minimalist apartment. Soft morning winter sunlight, high detail, realistic textures, no brand logos.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1220-SH5x",
+   "ch": "local",
+   "title": "Mẹo dọn nhà đón Giáng sinh cực gọn cho phòng nhỏ mà không tốn một phút lắp ráp!",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A photorealistic lifestyle photo of a modern cozy small living room decorated for Christmas. In the frame is a 3-tier rolling utility cart with a natural solid wood frame and smooth white MDF trays (dimensions approximately 43x30x81 cm). On the top shelf, there is a warm mini home coffee setup with holiday-themed ceramic mugs. The middle shelf neatly holds wrapped small Christmas gifts and books. The bottom shelf has a folded beige knit blanket. Fairy lights and a subtle Christmas tree are softly blurred in the background. Warm atmospheric lighting, stylish aesthetic, clean home organization vibe, no visible logos.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -5658,7 +5755,8 @@
    "format": "Live/Video",
    "theme": "Giáng sinh — Mẹo dọn nhà",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1220-SH5x"
   },
   {
    "id": "S-G-2026-12-21",
@@ -5678,7 +5776,8 @@
    "format": "Ảnh 4:5",
    "theme": "Giáng sinh — Đồ cho bé / mẹ bỉm",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1221-FAuo"
   },
   {
    "id": "S-G-2026-12-22",
