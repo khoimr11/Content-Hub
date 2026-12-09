@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-08T08:39:54Z",
+  "updated": "2026-12-09T07:49:52Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-08 · 2 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-09 · 4 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -4511,6 +4511,172 @@
    "created": "2026-12-08",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1220-FAi5",
+   "ch": "global",
+   "date": "2026-12-20",
+   "channel": "facebook-group",
+   "also": [
+    "reddit"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Christmas — Double-sink couple routine · Zena",
+   "sku": "ZENA",
+   "media": [
+    "media/x/X-B02-story.jpg"
+   ],
+   "hook": "The single bathroom layout change that made getting ready together during the holidays actually peaceful.",
+   "caption": "Holiday mornings usually mean crowded bathroom counters, curling irons competing with shavers, and running out of space before festive family dinners.\n\nWhen planning a primary bath shared by two people, dedicated zones make all the difference. In our design work at Lignarc, we designed the 60\" and 72\" Zena double-sink vanities specifically around couple routines:\n\n1. Dedicated basin symmetry: Independent stone-look sink stations keep personal daily routines separated so nobody feels rushed.\n2. Central dividing storage: Three center drawers anchor shared essentials right between you, while private herringbone grain cabinets beneath each sink hide personal backstock.\n3. Calming wood warmth: The tactile chevron wood panels (in Light Oak or Dark Oak) introduce an organic, spa-like warmth that feels grounded even during busy December mornings.\n\n(Full disclosure: sharing from the Lignarc team!) For anyone wrapping up a winter remodel and looking to end holiday sink traffic, we've linked the piece directly in the group resource docs.\n\n🛒 Shop: https://www.wayfair.com/home-improvement/pdp/ebern-designs-zena-60-bathroom-vanity-with-statuario-countertop-w119459242.html?piid=939554784",
+   "hashtags": "",
+   "alt": "Festive, warm morning bathroom scene featuring a Lignarc Zena 60-inch double-sink vanity in Light Oak with chevron wood doors and stone-look countertop, styled with subtle holiday greenery.",
+   "cta": "Check the community resource doc for full dimensions and direct Wayfair links.",
+   "brief": "Visual Direction & Shot List (cho team media/in-house):\n- Mood: Ấm áp, bình yên, ánh sáng sớm mùa đông dịu nhẹ, không khí Giáng sinh tinh tế (subtle festive, không lạm dụng đỏ/xanh lòe loẹt, ưu tiên nhánh thông tự nhiên, nến thơm, khăn cotton waffle).\n- Bối cảnh: Phòng tắm master thanh lịch, lát gạch thô mộc hoặc zellige tone kem. Tâm điểm là bàn lavabo đôi Lignarc Zena 60\" hoặc 72\" màu Light Oak với mặt đá stone-look và 3 ngăn kéo trung tâm.\n- Shot 1 (Wide hero): Góc chụp chính diện ngang tầm mắt (eye-level), cho thấy 2 chậu rửa đối xứng, gương đôi viền gỗ tối giản, nhánh thông đặt trong bình gốm nhỏ trên mặt bàn đá.\n- Shot 2 (Lifestyle couple interaction): Cảnh một cặp đôi đang thong thả chuẩn bị cho ngày lễ Giáng sinh—mỗi người ở một bồn rửa riêng biệt, không chạm khuỷu tay, thể hiện sự thoải mái và tiện nghi.\n- Shot 3 (Detail texture): Cận cảnh chi tiết cánh tủ họa tiết chevron/herringbone và tay nắm/ngăn kéo trung tâm mở hé để lộ đồ amenities gọn gàng.\n- On-screen text gợi ý: 'Holiday mornings without the counter rush' / '60\" Zena Double Vanity'.",
+   "variants": {
+    "reddit": "Sharing our layout approach for couples renovating a primary bath before the holidays (disclosure: I'm a designer with Lignarc). \n\nGetting ready simultaneously for winter events usually turns into a battle for counter space and outlet access. If you have at least 60 inches of wall width, shifting to a double vanity setup like our Zena 60\" or 72\" configuration solves this through functional zoning:\n- Three deep central drawers establish clear shared storage (chargers, hair tools, first aid) without either person blocking the other.\n- Symmetrical double basins with integrated backsplashes contain splashes and give both partners dedicated counter stations.\n- Chevron/herringbone wood fronts (in Light Oak or Dark Oak) balance cold stone surfaces with tactile warmth.\n\nIf you're sourcing options for a holiday reno, Zena is available on Wayfair (cataloged under our Ebern Designs distribution name). Happy to answer any sizing or plumbing clearance questions below."
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 87,
+    "notes": "Strong execution for US Facebook remodeling/design groups. The hook targets an acute seasonal pain point (holiday morning routine congestion) without sounding overly sales-driven, which is essential to avoid moderator removal. Tone and disclosure are managed transparently and tactfully. The structural breakdown focuses on functional zoning (central storage split, 60\"/72\" dimension realities) rather than generic fluff. CTA route via community doc keeps it native to group etiquette while keeping attribution intact.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-09",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-zena-60-bathroom-vanity-with-statuario-countertop-w119459242.html?piid=939554784",
+   "link_label": "Zena 60\" Walnut · Wayfair"
+  },
+  {
+   "id": "G-1221-INg0",
+   "ch": "global",
+   "date": "2026-12-21",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Single image / carousel",
+   "theme": "Christmas — Double-sink couple routine · Calix-Float",
+   "sku": "CALIX-FLOAT",
+   "media": [
+    "media/x/X-B07-story.jpg"
+   ],
+   "hook": "Two matching floating vanities side-by-side might just save your holiday morning routine.",
+   "caption": "Two matching floating vanities side-by-side might just save your holiday morning routine.\n\nPairing two Calix floating vanities creates a balanced double-sink layout with dedicated space for both of you.\nWall-mounted clearance keeps the floor airy, while the fluted wood detail brings natural warmth to chilly winter mornings.\nIntegrated ceramic sinks and built-in side towel bars keep everyday essentials tidy and off the counter.\n\nExplore the Calix Floating Vanity via the link in our bio.",
+   "hashtags": "#bathroomremodel #floatingvanity #primarybathroom #holidayhome #warmminimalism #bathroomdesign #flutedwood #scandinavianbathroom #couplesroutine #vanitygoals",
+   "alt": "Two wall-mounted fluted light oak Calix vanities installed side by side with white ceramic sinks, styled with winter cedar sprigs and linen towels.",
+   "cta": "Explore the Calix Floating Vanity via the link in our bio.",
+   "brief": "CREATIVE BRIEF (In-House Team)\n- Insight: Dịp lễ Giáng sinh, các cặp đôi thường xuyên bận rộn và chạm mặt cùng lúc trong phòng tắm mỗi sáng. Giải pháp lắp 2 vanity Calix treo tường cạnh nhau tạo thành hệ double-sink thanh thoát, giải quyết bài toán chen chúc mà không gây nặng nề như tủ bệt khối lớn.\n- Visual Direction: Tone màu ấm áp (warm minimalist), ánh sáng dịu ban mai mùa đông, nhấn nhá chi tiết lễ hội tinh tế (nhánh tuyết tùng nhỏ, khăn waffle be/kem).\n- Shot List Carousel:\n  + Slide 1 (Cover): Toàn cảnh 2 tủ Calix (Light Oak hoặc Dark Oak) treo song song, sàn gạch mộc sạch sẽ bên dưới. Text: 'Double-sink routine, zero morning rush.'\n  + Slide 2: Cận cảnh chi tiết rãnh fluted tinh xảo và side towel bar tiện dụng. Text: 'Textured fluted front + built-in towel bar.'\n  + Slide 3: Góc nhìn split-screen hoặc flatlay đồ skincare/cạo râu của hai người trên hai bồn sứ trắng riêng biệt. Text: 'Dedicated space for holiday mornings.'\n  + Slide 4: Infographic kích thước tùy biến (18\", 24\", 30\") và bảng 3 màu (Light Oak, Dark Oak, Black Oak). Text: 'Available in 18\", 24\", and 30\".'\n\n*Xu hướng content lưu trữ/không gian nhỏ bổ trợ (cho xe đẩy gỗ 3 tầng nếu mix cross-sell):*\n1. Warm Minimalist Coffee Station: Tận dụng tầng trên cùng làm pour-over/matcha bar, các tầng dưới xếp hũ hạt, siro và ly tách.\n2. Mobile Plant Care & Propagation Bar: Đẩy xe đón nắng gần cửa sổ vào ban ngày, cất bình xịt, kéo cắt tỉa và chậu nhỏ bên dưới.\n3. Small-Space Nightstand Alternative: Dùng làm tab đầu giường đa năng, để sách đọc tối, nến thơm và giấu ổ điện/dây sạc gọn gàng.",
+   "variants": {
+    "pinterest": "Double Vanity Layout Ideas: Side-by-Side Floating Sinks | Calix Vanity\nCreate a peaceful double-sink bathroom routine by placing two Calix floating vanities side by side. Features fluted wood detail, built-in side towel bar, and white ceramic sink. Available on Wayfair under Ebern Designs.",
+    "tiktok": "Why we paired two floating vanities instead of one heavy double sink ✨☕️ #bathroomremodel #floatingvanity #warmminimalism #holidayroutine"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 89,
+    "notes": "Strong execution tailored to US DTC design-led buyers. The hook addresses a relatable couple friction point (morning bathroom traffic) paired with an on-trend design solution (modular floating vanities over bulky double sinks). Fluted wood and warm minimalism are hitting current visual search peaks. The carousel structure effectively transitions from aspirational lifestyle to technical specs (sizes/colorways), driving qualified intent. To squeeze out even higher conversion, weave in holiday shipping cutoffs or remodel lead-time urgency into the caption.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-09",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-24-wall-mounted-single-vanity-w119497954.html?piid=1712794509",
+   "link_label": "Calix 24\" wall-mounted · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-1222-PIt6",
+   "ch": "global",
+   "date": "2026-12-22",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x3 (2:3)",
+   "theme": "Christmas — Unboxing — arrives assembled",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V04-pin.jpg"
+   ],
+   "hook": "Zero screws, zero hex keys: pull it from the box and roll it straight into your holiday morning.",
+   "title": "Fully Assembled Wooden Rolling Cart | Holiday Small Space Organization",
+   "caption": "Take the assembly stress out of holiday hosting. The Lignarc Vestra 3-Tier Rolling Cart arrives 100% fully assembled in the box—simply unwrap, roll into place, and style instantly.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Simplify your holiday setup with the Lignarc Vestra 3-Tier Solid Wood Rolling Cart. Arriving fully assembled straight out of the box with zero tools required, this warm minimalist organizer glides seamlessly between rooms on 360-degree casters. Perfect for a festive coffee bar, guest room nightstand alternative, or small-space mobile plant stand. Designed with solid wood and durable trays with raised edges. Available on Amazon (ASIN B0HJQQ3MY4).",
+   "hashtags": "#SmallSpaceLiving #HolidayOrganization #CartStyling #HomeOrganizationHacks #MinimalistHome #CoffeeBarCart #SolidWoodFurniture #ChristmasHome",
+   "alt": "Natural wood and white 3-tier rolling cart placed beside an open holiday delivery box and minimalist Christmas tree, ready to roll with zero assembly required.",
+   "cta": "Tap to shop the fully assembled Vestra cart on Amazon for effortless holiday organizing.",
+   "brief": "Insight: Dịp Giáng Sinh, khách hàng ngập trong deadline, tiệc tùng và cực kỳ ngán việc cặm cụi đọc hướng dẫn lắp ráp hay dùng lục giác vặn ốc từng chi tiết flat-pack. Chiếc xe mở hộp ra dùng được ngay là 'cứu tinh' hoàn hảo.\n\nVisual Direction: Tông màu ấm cúng (warm minimalism), ánh sáng ban mai nhẹ nhàng của mùa lễ hội, sàn gỗ tự nhiên, góc cây thông Noel tinh tế không rườm rà. Nổi bật thông điệp: Ready out of the box.\n\nShot List (Bộ 3 Pins 2:3):\n- Pin 1 (Hero Unboxing): Người mẫu nhấc nhẹ nhàng chiếc xe đẩy nguyên khối từ thùng carton ra, lớp giấy gói mở bung, bên cạnh là hộp quà ruy băng. On-screen text: 'No tools. No instructions. Just unbox & roll.'\n- Pin 2 (Close-up Chi tiết & Công năng): Zoom cận cảnh bánh xe xoay 360 độ lướt trên sàn và khung gỗ tự nhiên chắc chắn, khay chống xước có gờ cao bảo vệ đồ đạc. On-screen text: 'Solid wood frame · Arrives fully assembled.'\n- Pin 3 (Styled Scene - Hot Cocoa/Coffee Station): Chiếc xe sau 2 phút mở hộp đã biến thành trạm cà phê/cacao nóng ấm cúng với bình pour-over, hũ gốm đựng hạt và nhánh thông nhỏ bên cạnh bàn ăn. On-screen text: 'From doorstep to morning coffee in 60 seconds.'",
+   "variants": {
+    "instagram": "Skip the holiday tool kit.\n\nArrives completely assembled straight out of the box.\nCrafted with a solid wood frame and 360° casters.\nRolls instantly into your kitchen, guest room, or festive corner.\n\nSave this for stress-free holiday hosting inspiration.\n\n#HolidayHomeDecor #CoffeeBarCart #WarmMinimalism #SmallSpaceOrganization #HomeOrganizationHacks #ApartmentTherapy #FunctionalDesign #WoodenDecor",
+    "tiktok": "No hex keys on Christmas morning. It arrives 100% assembled and ready to roll. #homeorganization #holidaydecor #cartstyling #smallspaces"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Excellent targeting for US DTC holiday shoppers. The hook ('Zero screws, zero hex keys') directly addresses flat-pack assembly fatigue during peak holiday stress. Pinterest description and alt text are well-optimized for search with rich keywords (coffee bar cart, small space organization, solid wood). Creative brief and shot list provide actionable, conversion-driven visual direction. Complies with safety guidelines.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-09",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1222-TIan",
+   "ch": "local",
+   "date": "2026-12-22",
+   "channel": "tiktok",
+   "also": [
+    "instagram"
+   ],
+   "format": "Video 9:16",
+   "theme": "Giáng sinh — Bếp chung cư gọn",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Bếp chung cư ngày Noel chật nát bế tắc? Chỉ cần góc 43cm là giải phóng ngay mặt bàn nấu nướng!",
+   "caption": "Bếp chung cư nhỏ dịp Noel cứ gom hết đồ lên xe đẩy 3 tầng Living Furniture khung gỗ chắc chắn là xong! Lắp sẵn 100% tiện xỉu.\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#LivingFurniture #XeDay3Tang #BepGon #GiangSinh",
+   "alt": "Xe đẩy 3 tầng khung gỗ màu Xanh rêu Living Furniture đặt gọn gàng cạnh bếp chung cư dịp Giáng sinh",
+   "cta": "Sắm ngay trên Shopee để bếp gọn gàng đón Noel nhé!",
+   "brief": "INSIGHT: Bếp chung cư nhỏ chật chội dồn nhiều nguyên liệu, đĩa ly dịp tiệc Giáng sinh làm mất hết không gian nấu nướng.\n\nVISUAL DIRECTION: Ấm cúng chuẩn vibe Noel, cận cảnh góc bếp chung cư hiện đại, tận dụng xe đẩy màu Xanh rêu làm trạm lưu trữ di động.\n\nSHOT LIST:\n- Shot 1 (0-3s): Cận cảnh mặt bếp chung cư bừa bộn hũ gia vị, chai sốt và ly đĩa chuẩn bị tiệc Noel.\n- Shot 2 (3-7s): Đẩy chiếc xe 3 tầng khung gỗ Living Furniture màu Xanh rêu vào khe hở 43cm ngay sát bàn bếp.\n- Shot 3 (7-12s): Sắp xếp hũ gia vị lên tầng khay MDF chống trầy, ly đĩa Giáng sinh ở tầng giữa, khăn lau tầng dưới. Thao tác gạt khóa 2 bánh xe cố định.\n- Shot 4 (12-15s): Mặt bếp trống trải hoàn toàn, góc bếp tươi sáng sẵn sàng nấu tiệc đón Giáng sinh.\n\nON-SCREEN TEXT:\n- Bếp chung cư chật nát dịp Giáng sinh?\n- Tối ưu góc hẹp 43cm cùng xe đẩy 3 tầng Living Furniture!\n- Khung gỗ tự nhiên, khay MDF chịu lực ~5kg/tầng, giao tới lắp sẵn 100%.\n\n3 XU HƯỚNG BÀI VIẾT NỔI BẬT:\n1. Home Cafe di động: Biến kệ thành góc pha chế mini cơ động để máy pha cà phê, ly tách và syrup trong phòng trọ nhỏ.\n2. Mở rộng Desk Setup: Tối ưu góc làm việc hẹp bằng cách chứa tài liệu, sách và phụ kiện công nghệ ngay cạnh bàn.\n3. Kệ Skincare & Bodycare di động: Sắp xếp gọn gàng mỹ phẩm và dụng cụ spa mini để dễ dàng đẩy giữa phòng tắm và bàn trang điểm.",
+   "variants": {
+    "instagram": "Góc bếp chung cư nhỏ vẫn chuẩn bị tiệc Noel gọn gàng nhờ mẹo này!\n\n- Khung gỗ tự nhiên chắc chắn, khay MDF chống trầy chịu lực ~5kg/tầng thoải mái chứa gia vị, ly đĩa.\n- Thiết kế 43 × 30 × 81 cm lọt gọn khe hở, bánh xe 360° linh hoạt có 2 bánh khóa cố định.\n- Hàng giao tận tay lắp sẵn 100%, không lo tháo lắp mệt mỏi ngày lễ.\n\nGhé gian hàng Shopee của Living Furniture sắm ngay phiên bản Xanh rêu chuẩn vibe Giáng sinh nhé!\n\n#LivingFurniture #XeDay3Tang #BepGon #GiangSinh2026 #DecorBep #GocBepNho #ShopeeVN #KhungGoTuNhien #NhaChungCu #TrangTriGiangSinh"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "Hook xuất sắc, chạm đúng pain-point của cư dân chung cư đô thị tại Việt Nam khi chuẩn bị tiệc Giáng sinh. Con số 43cm cụ thể tạo niềm tin cao. Visual direction và kịch bản shot list chuẩn định dạng TikTok short-form, nhấn mạnh được điểm bán hàng độc nhất (USP) như màu Xanh rêu hợp mùa lễ hội, giao lắp sẵn 100% và khả năng tối ưu diện tích. CTA hướng sàn Shopee rõ ràng, có khả năng chuyển đổi tốt mà không cần dùng đến chiêu trò giảm giá đại trà.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-09",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
   }
  ],
  "studio": [
@@ -4783,6 +4949,19 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "A photorealistic lifestyle photo of a modern cozy small living room decorated for Christmas. In the frame is a 3-tier rolling utility cart with a natural solid wood frame and smooth white MDF trays (dimensions approximately 43x30x81 cm). On the top shelf, there is a warm mini home coffee setup with holiday-themed ceramic mugs. The middle shelf neatly holds wrapped small Christmas gifts and books. The bottom shelf has a folded beige knit blanket. Fairy lights and a subtle Christmas tree are softly blurred in the background. Warm atmospheric lighting, stylish aesthetic, clean home organization vibe, no visible logos.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1222-TIan",
+   "ch": "local",
+   "title": "Bếp chung cư ngày Noel chật nát bế tắc? Chỉ cần góc 43cm là giải phóng ngay mặt bàn nấu nướng!",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A vertical 9:16 photorealistic lifestyle photo of a compact modern apartment kitchen subtly decorated for Christmas with a small pine wreath. Beside the counter, a moss green 3-tier wooden rolling cart (43x30x81 cm) with a natural light wood frame sits neatly in a narrow space. Its scratch-resistant trays hold organized glass spice jars, festive mugs, and folded kitchen towels. Warm soft winter indoor sunlight, ultra-detailed textures, realistic natural wood and matte finish, highly detailed aesthetic.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -5745,7 +5924,8 @@
    "format": "Value post (seeding)",
    "theme": "Christmas — Double-sink couple routine · Zena",
    "sku": "ZENA",
-   "event": null
+   "event": null,
+   "post": "G-1220-FAi5"
   },
   {
    "id": "S-L-2026-12-20",
@@ -5766,7 +5946,8 @@
    "format": "Single image / carousel",
    "theme": "Christmas — Double-sink couple routine · Calix-Float",
    "sku": "CALIX-FLOAT",
-   "event": null
+   "event": null,
+   "post": "G-1221-INg0"
   },
   {
    "id": "S-L-2026-12-21",
@@ -5787,7 +5968,8 @@
    "format": "Pins x3 (2:3)",
    "theme": "Christmas — Unboxing — arrives assembled",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1222-PIt6"
   },
   {
    "id": "S-L-2026-12-22",
@@ -5797,7 +5979,8 @@
    "format": "Video 9:16",
    "theme": "Giáng sinh — Bếp chung cư gọn",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1222-TIan"
   },
   {
    "id": "S-G-2026-12-23",
