@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-09T07:49:52Z",
+  "updated": "2026-12-10T11:34:02Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-09 · 4 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-10 · 1 bài mới · gemini-3.7-flash"
  },
  "products": {
   "global_": {
@@ -4677,6 +4677,49 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1223-FAzn",
+   "ch": "local",
+   "date": "2026-12-23",
+   "channel": "facebook-group",
+   "also": [
+    "tiktok",
+    "reddit"
+   ],
+   "format": "Seeding",
+   "theme": "Giáng sinh — Phòng trọ sinh viên",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L03-square.jpg"
+   ],
+   "hook": "Phòng trọ 12m² vẫn muốn 'đu trend' Giáng sinh mà sợ bừa bộn thì decor kiểu gì cho hợp lý?",
+   "caption": "Mấy ngày cận Giáng sinh lướt mạng thấy ai cũng trang hoàng xịn sò, nhìn lại cái phòng trọ chật chội của mình mà nản ghê. Phòng vừa nhỏ vừa đang mùa ôn thi cuối kỳ, bày cây thông to thì chiếm hết lối đi, còn không làm gì thì lại thấy thiếu không khí.\n\nSau một hồi tính toán, mình quyết định tận dụng luôn chiếc xe đẩy 3 tầng khung gỗ của Living Furniture vừa tậu. Chiếc này mình chọn màu Xanh rêu nhìn vintage đúng vibe Noel luôn. Diện tích xe chỉ 43 × 30 cm nên nhét vừa khít góc kẹp giữa bàn học với giường:\n\n- Tầng trên cùng: Biến thành quầy home cafe Giáng sinh mini với hũ kẹo gậy, ly gốm đỏ và dây đèn đom đóm lấp lánh.\n- Tầng giữa: Gom hết sách vở cương lĩnh ôn thi cho gọn mặt bàn, cần học lúc nào với tay lấy lúc đó.\n- Tầng đáy: Chứa đồ skincare và hộp phụ kiện linh tinh (chịu lực tầm 5kg/tầng nên để thoải mái).\n\nƯng nhất khoản giao tới đã lắp sẵn 100%, sinh viên lười như mình mở thùng ra là xài liền, bánh xe 360 độ có 2 khoá gạt tiện đẩy đi lại quanh phòng. Qua mùa Noel thì chuyển đổi công năng làm kệ đầu giường hay trạm đồ ăn vặt cũng siêu tiện. Bác nào ở trọ diện tích khiêm tốn tham khảo thử nghen!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#livingfurniture #decorphongtro #giangsinh2026 #xeday3tang #phongtrosinhvien #gocnoelnhogon #homedecor",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu xanh rêu trang trí Giáng sinh ấm cúng trong phòng trọ sinh viên",
+   "cta": "Bác nào muốn góc trọ vừa có không khí Noel vừa gọn gàng thì tham khảo thử bên dưới nhé!",
+   "brief": "Visual Direction: Ảnh chụp chân thực góc phòng trọ sinh viên ấm cúng buổi tối, ánh sáng vàng ấm từ đèn fairy lights quấn nhẹ quanh kệ. Sản phẩm là xe đẩy 3 tầng khung gỗ Living Furniture (màu Xanh rêu). \nShot 1 (Toàn cảnh): Xe đẩy đặt cạnh bàn học/nệm ngủ trong phòng trọ nhỏ, tầng 1 có cốc cacao và phụ kiện Noel nhỏ, tầng 2 xếp sách vở, tầng 3 để giỏ đồ cá nhân. \nShot 2 (Cận cảnh): Chi tiết khung gỗ tự nhiên và khay MDF chống trầy, bánh xe khóa chắc chắn trên sàn gạch hoa phòng trọ. \nOn-screen text: 'Góc Noel 0,13m² cho phòng trọ sinh viên', 'Lắp sẵn 100% - Đẩy đâu cũng gọn'.",
+   "variants": {
+    "tiktok": "Phòng trọ nhỏ vẫn đón Giáng sinh ấm cúng nhờ xe đẩy 3 tầng khung gỗ Living Furniture lắp sẵn 100%! #decorphongtro #xeday3tang #livingfurniture #noel2026",
+    "reddit": "Chia sẻ kinh nghiệm tự tạo góc chill Giáng sinh cho anh em ở trọ phòng dưới 15m²: Thay vì mua cây thông cồng kềnh sau mùa vứt đi tiếc, mình tận dụng xe đẩy 3 tầng khung gỗ của Living Furniture (size 43x30cm, khay MDF đỡ 5kg/tầng, giao lắp sẵn 100%). Tầng trên decor đèn nháy với cốc cafe, hai tầng dưới vẫn gom trọn tài liệu ôn thi và đồ dùng cá nhân. Bánh xe xoay 360 độ có khoá gạt nên đẩy sát khe giường cực thoáng phòng, hết lễ dùng làm kệ sách tiện đôi đường."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "High-performing community seeding post for VN Facebook groups (e.g., Nghiện Phòng, Tự Làm Nhà). The hook taps directly into Gen Z student tensions: seasonal FOMO vs. exam season clutter in tight spaces (12m²). Tone is organic and native ('sách vở cương lĩnh ôn thi', 'nhét vừa khít', 'bác nào'). Features (dimensions, pre-assembly, load capacity) are integrated as organic solutions rather than forced copy. Note on Guardian warning: '100%' refers to 'lắp sẵn 100%' (pre-assembled), not a price discount, so no compliance issue exists.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.7-flash (agents)",
+   "created": "2026-12-10",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6000,7 +6043,8 @@
    "format": "Seeding",
    "theme": "Giáng sinh — Phòng trọ sinh viên",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1223-FAzn"
   },
   {
    "id": "S-G-2026-12-24",
