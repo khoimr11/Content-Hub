@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-10T11:34:02Z",
+  "updated": "2026-12-11T12:21:21Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-10 · 1 bài mới · gemini-3.7-flash"
+  "lastRun": "2026-12-11 · 2 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -4720,6 +4720,89 @@
    "created": "2026-12-10",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1224-REbi",
+   "ch": "global",
+   "date": "2026-12-24",
+   "channel": "reddit",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Christmas — Coffee bar",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V04-square.jpg"
+   ],
+   "hook": "Setting up a dedicated holiday drink station when your apartment kitchen has zero spare counter space.",
+   "title": "Hosting tip for small kitchens: How we set up a self-serve Christmas coffee cart without taking up counter space",
+   "caption": "Christmas morning kitchen congestion is real, especially when multiple people want coffee while breakfast is being prepped. If your counter space is limited, shifting the beverage zone completely out of the cooking triangle makes hosting significantly smoother.\n\nHere is the three-tier breakdown we used for a compact holiday coffee and cocoa station:\n\n• Top tier (Prep & Brew): A compact pour-over stand, gooseneck kettle, and two neutral ceramic mugs. Keeping the active brew gear at waist height (around 32\") makes it easy to use while standing.\n• Middle tier (Flavor & Accents): Small glass jars of whole beans, cinnamon sticks, mini marshmallows, and seasonal syrups. Trays with raised lip edges are key here so syrup bottles don't slide off when someone bumps the cart.\n• Bottom tier (Overflow & Clean-up): Extra stackable mugs, folded linen napkins, and a small ceramic catch-bowl for spent grounds or stirrers.\n\nBecause the footprint is under 17\" wide and 12\" deep, it tucks neatly into the living room corner near an outlet or between the dining table and window. The locking casters keep it steady when people are pouring hot water.\n\n[Disclosure: I work with Lignarc. The piece featured is our Vestra 3-Tier Rolling Cart in Natural Wood (solid wood frame, scratch-resistant MDF trays, fully assembled out of the box, available on Amazon via ASIN B0HJQQ3MY4). Happy to answer any spatial questions if you're styling a micro coffee bar for the holidays!]\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "hashtags": "",
+   "alt": "A natural wood three-tier rolling cart styled as a warm holiday coffee station with a ceramic pour-over dripper, coffee canisters, and mugs next to a sunlit Christmas tree.",
+   "cta": "Drop your favorite small-space holiday hosting hacks below—how do you keep guests out of the cook's way?",
+   "brief": "Visual Direction & Shot List (cho team sản xuất visual):\n- Bối cảnh: Góc phòng khách/bếp căn hộ phong cách Warm Minimalist sáng sớm ngày Giáng sinh (24/12). Ánh sáng tự nhiên ấm áp, hậu cảnh có nhánh thông Noel hoặc cây thông mộc mạc làm mờ (bokeh).\n- Sản phẩm: Lignarc Vestra 3-Tier Rolling Cart màu Natural Wood (khung gỗ tự nhiên, 3 khay MDF viền nổi, bánh xe kim loại/cao su nhỏ gọn).\n- Styling chi tiết:\n  + Tầng 1: Bình pour-over thủy tinh/gốm sứ, ấm rót gooseneck màu kem, 2 cốc gốm thô mộc.\n  + Tầng 2: Hũ thủy tinh đựng hạt cà phê, lọ quế thanh, hũ syrup nhỏ không nhãn hiệu.\n  + Tầng 3: Chồng cốc dự phòng, khăn vải lanh xám/be, khay gốm nhỏ.\n- Shot 1 (Hero/Eye-level 45 độ): Toàn cảnh xe đẩy bên cạnh cửa sổ có rèm lanh, thấy rõ kết cấu gỗ tự nhiên và bánh xe có khóa.\n- Shot 2 (Close-up top tier): Bàn tay đang rót nước nóng vào phễu cà phê pour-over, hơi nước bốc nhẹ, viền khay raised edge bảo vệ chống tràn.\n- Shot 3 (Low angle): Bánh xe 360 độ xoay nhẹ trên sàn gỗ sồi, gạt khóa caster hiển thị rõ nét.",
+   "variants": {
+    "instagram": "Morning coffee, without the kitchen crowd.\n\nTop tier for pour-over brewing.\nMiddle tier for beans and festive spices.\nBottom tier for extra mugs and linen napkins.\n\nReady to roll into the living room right out of the box.\n\nTap the link in bio to explore the Vestra 3-Tier Cart.\n\n#coffeebar #smallspaceliving #coffeecart #warmminimalism #holidayhosting #apartmentdecor #homeorganization #coffeestation #rollingcart #aesthetichome",
+    "pinterest": "Warm Minimalist Christmas Coffee Bar Cart Ideas | Small Space Holiday Hosting Setup"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 83,
+    "notes": "Excellent community-first value proposition, spatial detail (dimensions, heights), and clean tone tailored to small-space US apartment dwellers. However, including an explicit Amazon ASIN ('ASIN B0HJQQ3MY4') directly in the Reddit post body will trigger AutoModerator spam filters and sub bans on subreddits like r/ApartmentHacks, r/CozyPlaces, or r/Coffee. Revise by retaining the honest disclosure ('Disclosure: I work with Lignarc...') but remove the raw ASIN; instead, offer to share the link in the comments or allow interested Redditors to ask organically.",
+    "verdict": "revise"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-11",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1224-SH7c",
+   "ch": "local",
+   "date": "2026-12-24",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Shopee Video",
+   "theme": "Giáng sinh — Không cần lắp ráp",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Đêm Noel sợ nhất sắm đồ decor về phải ngồi loay hoay vặn ốc vít, chiếc này khui thùng ra là có ngay trạm tiệc di động!",
+   "caption": "Tối Noel đón bạn bè tới nhà quẩy tiệc nhỏ mà ngại nhất cảnh cặm cụi đọc hướng dẫn ráp đồ. Chiếc xe đẩy 3 tầng Living Furniture này cứu cánh chuẩn bài vì được lắp sẵn 100%, bóc hộp carton là lăn bánh dùng liền. Khung gỗ tự nhiên thanh lịch, khay MDF chống trầy sạch sẽ, chịu tải khoảng 5 kg mỗi tầng nên bày bình trà nóng, ly tách, bánh gừng Noel vô tư. Bánh xe 360 độ đẩy êm ru, có 2 bánh khóa giữ xe đứng yên cạnh bàn tiệc. Tiệc tan thì đẩy gọn vào góc tường chỉ tốn tầm 43 x 30 cm cực kỳ tiết kiệm diện tích.\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #DecorGiangSinh #Noel2026 #ShopeeVideo #GocNhoChill #HomeCafeNoel",
+   "alt": "Xe đẩy 3 tầng khung gỗ tự nhiên Living Furniture màu Trắng gỗ được bày biện làm quầy bánh trà Giáng sinh trong phòng khách ấm cúng.",
+   "cta": "Bấm vào giỏ hàng góc trái màn hình để rinh xe đẩy Living Furniture đón Noel thảnh thơi nhé!",
+   "brief": "Visual Direction: Ấm cúng, tông màu Giáng sinh ấm áp với đèn fairy light vàng, không gian căn hộ nhỏ gọn gàng.\n- Shot 1 (0-3s): Quay cận cảnh thùng hàng Living Furniture, tay mở nắp thùng và nhấc ngay chiếc xe đẩy 3 tầng hoàn chỉnh ra ngoài (on-screen text: 'Lắp sẵn 100% - Khui thùng dùng ngay').\n- Shot 2 (3-7s): Đẩy xe lướt êm trên sàn gỗ về phía góc cây thông, zoom cận bánh xe xoay 360° rồi nhấn khóa chốt cố định xe (on-screen text: 'Khung gỗ tự nhiên · 2 bánh khoá an toàn').\n- Shot 3 (7-11s): Thao tác nhanh bày biện trạm Home Cafe Giáng sinh: tầng 1 để máy pha cà phê mini/bình trà, tầng 2 xếp đĩa bánh gừng, tầng 3 để hộp khăn giấy và ly gốm (on-screen text: 'Khay MDF chống trầy · Tải ~5kg/tầng').\n- Shot 4 (11-15s): Toàn cảnh góc tiệc Noel xinh xắn, bạn bè quây quần lấy đồ uống từ xe đẩy, kết thúc bằng icon giỏ hàng Shopee nhấp nháy.",
+   "variants": {
+    "tiktok": "Khui thùng là dùng liền trạm tiệc Noel mini! Xe đẩy 3 tầng Living Furniture lắp sẵn 100%, đẩy êm ru góc 43cm. #LivingFurniture #DecorGiangSinh #ShopeeCheck #GocNhoDecor",
+    "instagram": "Đêm Giáng sinh thảnh thơi đón tiệc không lo toát mồ hôi vặn ốc vít.\nBóc thùng là có ngay trạm bánh trà di động siêu xinh.\nKhung gỗ tự nhiên vững chãi, khay MDF chống trầy tải tới 5kg mỗi tầng.\nKích thước 43x30cm gọn gàng, bánh xe khóa chốt an toàn sát bàn tiệc.\nGhé gian hàng Living Furniture trên Shopee để sắm ngay hôm nay!\n#LivingFurniture #XeDay3Tang #DecorGiangSinh #Noel2026 #HomeCafeDiDong #NhaDepGon #KhongCanLapRap #DecorPhongNho"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 94,
+    "notes": "Xuất sắc. Hook đánh đúng phóc gãi đúng chỗ ngứa của người mua đồ decor (ngại vặn ốc), lồng ghép bối cảnh tiệc Giáng sinh tự nhiên. Kịch bản Shopee Video 15 giây chia phân cảnh rất rõ ràng, tối ưu trải nghiệm xem di động. Thông số kỹ thuật (43x30cm, tải 5kg/tầng, bánh xe có khóa) truyền tải gãy gọn, CTA chuẩn giao diện giỏ hàng góc trái Shopee Video. Lưu ý nhỏ: '100%' ở đây là 'lắp sẵn 100%' (tính năng), không phải % giảm giá nên hoàn toàn tuân thủ quy định.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-11",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -5005,6 +5088,19 @@
    "aspect": "9:16",
    "kind": "video",
    "prompt": "A vertical 9:16 photorealistic lifestyle photo of a compact modern apartment kitchen subtly decorated for Christmas with a small pine wreath. Beside the counter, a moss green 3-tier wooden rolling cart (43x30x81 cm) with a natural light wood frame sits neatly in a narrow space. Its scratch-resistant trays hold organized glass spice jars, festive mugs, and folded kitchen towels. Warm soft winter indoor sunlight, ultra-detailed textures, realistic natural wood and matte finish, highly detailed aesthetic.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1224-SH7c",
+   "ch": "local",
+   "title": "Đêm Noel sợ nhất sắm đồ decor về phải ngồi loay hoay vặn ốc vít, chiếc này khui thùng ra là có ngay trạm tiệc di động!",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A warm, realistic indoor Christmas Eve scene featuring a 3-tier wooden rolling cart (43 x 30 x 81 cm) with a light natural wood frame and matte white MDF shelves. The top shelf holds two ceramic holiday mugs, a clear glass teapot with herbal tea, and a small glass jar of marshmallows. The middle shelf holds a ceramic plate of gingerbread cookies and cloth napkins. The bottom shelf has a folded soft plaid wool blanket. Soft fairy lights glow in the background near a subtle pine garland, creating a warm festive ambiance on a natural wood floor. High-end interior photography style, soft evening lighting, sharp details, zero branded graphics.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -6054,7 +6150,8 @@
    "format": "Value post (seeding)",
    "theme": "Christmas — Coffee bar",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1224-REbi"
   },
   {
    "id": "S-L-2026-12-24",
@@ -6064,7 +6161,8 @@
    "format": "Shopee Video",
    "theme": "Giáng sinh — Không cần lắp ráp",
    "sku": "VESTRA",
-   "event": "Giáng sinh"
+   "event": "Giáng sinh",
+   "post": "L-1224-SH7c"
   },
   {
    "id": "S-G-2026-12-25",
