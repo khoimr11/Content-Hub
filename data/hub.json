@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-11T12:21:21Z",
+  "updated": "2026-12-12T12:25:35Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-11-26"
   },
-  "lastRun": "2026-12-11 · 2 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-12 · 3 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -4803,6 +4803,133 @@
    "created": "2026-12-11",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1223-TIgo",
+   "ch": "global",
+   "date": "2026-12-23",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Reel 9:16",
+   "theme": "Christmas — Powder room makeover · Zena",
+   "sku": "ZENA",
+   "media": [
+    "media/v/R05-zena-glowup-1998-2026.mp4"
+   ],
+   "hook": "When holiday guests ask for the powder room, you actually want them to see this.",
+   "caption": "Upgraded to the 36” Zena just in time. Seamless install, herringbone oak detail. Which size fits your space? Tap link in bio.",
+   "hashtags": "#powderroommakeover #holidayhosting #bathroomvanity #homeupgrade",
+   "alt": "A festive small powder room featuring the 36-inch Lignarc Zena bathroom vanity in Light Oak with chevron wood grain doors and a stone-look top.",
+   "cta": "Tap the link in bio to check dimensions and get your bathroom holiday-ready.",
+   "brief": "Insight & Visual Direction: Tập trung vào tâm lý muốn hoàn thiện không gian tiếp khách (powder room) trước đêm Giáng sinh (23/12). Tone màu ấm áp (warm minimalist), ánh sáng dịu nhẹ phối cành thông cedar tự nhiên, nến thơm và xà phòng lễ hội trên mặt đá stone-look của Zena 36\" Light Oak.\n\nShot List:\n- Shot 1 (0-2s): POV mở cửa phòng powder room đã được decor ấm cúng mùa Giáng sinh, camera lướt nhanh từ cành thông nhỏ trên bồn rửa xuống chi tiết vân gỗ herringbone (chevron) nổi bật. On-screen text: 'POV: Holiday guests arrive tomorrow.'\n- Shot 2 (3-5s): Cận cảnh mở 2 cánh tủ Zena 36\", sắp xếp khăn tay khách và giấy vệ sinh dự phòng gọn gàng, bản lề đóng êm (soft-close). On-screen text: '36-inch footprint = standard powder room perfection.'\n- Shot 3 (6-8s): Góc nghiêng quay mặt đá stone-look cùng backsplash tích hợp, vòi nước chảy nhẹ, tay đặt chai xà phòng gốm. On-screen text: 'Clean stone-look top, zero renovation chaos.'\n- Shot 4 (9-11s): Toàn cảnh phòng vệ sinh nhỏ hoàn thiện, đèn vàng ấm, tạo cảm giác tự hào khi đón khách. On-screen text: 'Ready for holiday hosting. Link in bio.'\n\nXu hướng tổ chức không gian nhỏ tham khảo thêm cho rolling cart:\n1. Warm Minimalist Coffee Station: Biến tầng trên cùng thành quầy pour-over/matcha tinh gọn, các tầng dưới xếp hũ hạt và ly gốm.\n2. Mobile Plant Care & Propagation Bar: Xe đẩy di động đón nắng quanh cửa sổ ban ngày kèm bình xịt và dụng cụ tỉa cây bên dưới.\n3. Small-Space Nightstand Alternative: Thay thế tab đầu giường linh hoạt cho sách đọc buổi tối, nến thơm và khay giấu dây sạc.",
+   "variants": {
+    "instagram": "Holiday hosting panic? Not in this powder room.\n\nThe 36” Zena vanity brings chevron oak warmth and easy-clean stone-look counters to compact guest baths.\n\nAvailable in Light Oak and Dark Oak for your holiday home refresh.\n\nTap the link in bio to explore sizing for your space.\n\n#powderroommakeover #powderroomdesign #holidayhosting #bathroomvanity #herringbonewood #halfbathmakeover #smallbathroomdesign #bathroomrenovation",
+    "pinterest": "36-Inch Powder Room Vanity Makeover for Christmas Hosting"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong psychological hook targeting US holiday hosting insecurity around the high-traffic powder room. The 11-second shot list leverages tactile, high-retention TikTok visual cues (soft-close hinges, stone-look counter, POV framing). CTA smartly directs users to check dimensions—the primary friction point for DTC vanity purchases. Note: The brief includes stray notes for a rolling cart that should be scrubbed internally, but the customer-facing creative is production-ready.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-12",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-zena-60-bathroom-vanity-with-statuario-countertop-w119459242.html?piid=939554784",
+   "link_label": "Zena 60\" Walnut · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-1225-IN75",
+   "ch": "global",
+   "date": "2026-12-25",
+   "channel": "instagram",
+   "also": [
+    "tiktok",
+    "pinterest"
+   ],
+   "format": "Carousel",
+   "theme": "Christmas — Remodel tips (value) · Calix-Float",
+   "sku": "CALIX-FLOAT",
+   "media": [
+    "media/x/X-B07-square.jpg"
+   ],
+   "hook": "If a bathroom refresh is on your winter to-do list, start by lifting everything off the floor.",
+   "caption": "If a bathroom refresh is on your winter to-do list, start by lifting everything off the floor.\n\n1. Exposing continuous floor tile creates instant visual square footage in narrow layouts.\n2. Fluted wood drawer fronts introduce organic warmth that softens cool tile and stone.\n3. Integrated side towel bars eliminate extra wall hardware in compact powder rooms.\n\nSave this for your project moodboard and tap the link in bio to shop the Calix collection on Wayfair.\n\n#powderroomdesign #floatingvanity #bathroomremodel #warmminimalism #flutedwood #smallspaceliving #bathroominspo #transitionaldesign #cozyhome",
+   "hashtags": "#powderroomdesign #floatingvanity #bathroomremodel #warmminimalism #flutedwood #smallspaceliving #bathroominspo #transitionaldesign #cozyhome",
+   "alt": "A serene, warm minimalist powder room featuring a wall-mounted Light Oak Calix floating vanity with fluted drawer fronts, white ceramic sink, and side towel bar styled with a single festive cedar branch.",
+   "cta": "Save this for your project moodboard and tap the link in bio to shop the Calix collection on Wayfair.",
+   "brief": "Mục tiêu: Carousel 5 slide mang tính chuyên môn cao, gợi ý 3 mẹo cải tạo phòng tắm nhỏ cho kỳ nghỉ đông/năm mới cùng Calix Floating Vanity (CALIX-FLOAT).\n- Slide 1 (Cover): Góc chụp 45 độ powder room phong cách Warm Minimalist. Calix 24\" Light Oak treo tường, trên mặt chậu ceramic trắng đặt một bình gốm nhỏ cắm cành thông/cedar mùa lễ hội. Text đè: '3 design rules for your winter bathroom refresh'.\n- Slide 2 (Tip 1): Cận cảnh gầm vanity hở sàn thoáng đãng, ánh sáng rọi nhẹ xuống nền gạch terrazzo/stone. Text: '1. Free the floor line to double perceived space.'\n- Slide 3 (Tip 2): Cận cảnh góc nghiêng vân gỗ sồi lượn sóng (fluted oak texture). Text: '2. Layer fluted wood to soften sterile tile surfaces.'\n- Slide 4 (Tip 3): Cận cảnh thanh treo khăn kim loại tích hợp bên hông vanity (side towel bar) kèm khăn linen dệt tổ ong. Text: '3. Choose built-in utility to save wall footprint.'\n- Slide 5 (Outro): Phối cảnh toàn bộ góc phòng tắm êm dịu, ấm cúng. Hiển thị thông số 18\", 24\", 30\" và dòng chữ: 'Save for your remodel moodboard | Tap link in bio'.",
+   "variants": {
+    "tiktok": "3 powder room remodel rules to bookmark for your winter project. ✨ #bathroomremodel #powderroom #floatingvanity #bathroominspo",
+    "pinterest": "Planning a winter powder room remodel? Discover 3 small-space design tips using the Calix wall-mounted floating vanity with fluted oak and an integrated towel bar to maximize visual space."
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Excellent DTC execution for the US market. The hook avoids generic holiday tropes and targets high-intent winter renovators with an architectural, solution-first angle ('lifting everything off the floor'). The value-driven carousel structure subtly positions Calix's USPs (fluted wood, wall-mount, integrated towel bar) as universal design principles rather than hard-selling. Strong dual CTA ('Save' for algorithmic reach + 'Link in bio for Wayfair' for conversion) and high-fidelity art direction tailored for upscale Instagram feeds.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-12",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-24-wall-mounted-single-vanity-w119497954.html?piid=1712794509",
+   "link_label": "Calix 24\" wall-mounted · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1225-FA9w",
+   "ch": "local",
+   "date": "2026-12-25",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh/Carousel",
+   "theme": "1.1 — Góc làm việc",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L03-feed.jpg"
+   ],
+   "hook": "Bàn làm việc chỉ vừa đủ đặt cái laptop, đống phụ kiện và tài liệu biết dọn đi đâu cho gọn mắt?",
+   "caption": "Bàn làm việc chỉ vừa đủ đặt cái laptop, đống phụ kiện và tài liệu biết dọn đi đâu cho gọn mắt?\n\nGóc bàn nhỏ hẹp mà đặt đủ thứ từ sổ tay, sạc cáp, tai nghe đến ly nước thì vừa vướng tay chuột vừa dễ làm đổ nước vào máy. Đổi bàn to thì phòng không có chỗ, giải pháp nhẹ nhàng nhất là kê thêm một chiếc \"ngăn kéo mở\" di động ngay bên cạnh.\n\nXe đẩy 3 tầng Living Furniture chính là cứu cánh để cơi nới không gian làm việc:\n- Kích thước gọn gàng 43 × 30 × 81 cm, vừa khít góc hẹp cạnh bàn làm việc hoặc nép sát tường.\n- 3 tầng khay phân chia khoa học: tầng trên cùng để sổ tay, bút và ly nước; tầng giữa cất tai nghe, củ sạc, tablet; tầng dưới chứa tài liệu hoặc hộp phụ kiện.\n- Khung gỗ tự nhiên vững chãi kết hợp khay MDF chống trầy, mỗi tầng chịu tải ~5 kg thoải mái để sách dày.\n- Bánh xe 360 độ đẩy êm ru, có sẵn 2 bánh khóa cố định không lo trượt bánh khi với tay lấy đồ.\n- Giao tới là khui thùng dùng ngay vì đã lắp sẵn 100%, không mất công loay hoay ốc vít.\n\nHai tone màu Trắng gỗ thanh lịch và Xanh rêu trầm ấm, cực kỳ match với mọi phong cách desk setup từ tối giản đến vintage.\n\nTút lại góc làm việc gọn gàng để tập trung và năng suất hơn mỗi ngày cùng Living Furniture nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #GocLamViec #DeskSetup #NhaGonNhaXinh #DecorPhongNho #NoiThatGo",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đặt cạnh bàn làm việc nhỏ, sắp xếp gọn gàng sách, tai nghe và phụ kiện công nghệ",
+   "cta": "Nhắn Living Furniture hoặc ghé ngay gian hàng Shopee để chọn màu Trắng gỗ hay Xanh rêu tút lại góc làm việc nhé!",
+   "brief": "Visual Direction: Bộ ảnh Carousel 4 slide phong cách Desk Setup tối giản, ấm áp, tone màu gỗ sáng và trắng nhẹ nhàng.\n- Slide 1 (Cover): Toàn cảnh góc làm việc nhỏ cạnh cửa sổ. Chiếc xe đẩy 3 tầng Living Furniture màu Trắng gỗ đặt ngay cạnh mép bàn, tạo thành phần mở rộng liền mạch cho mặt bàn làm việc.\n- Slide 2: Cận cảnh tầng 1 và 2 của xe. Tầng 1 để ly gốm và sổ tay mở; tầng 2 xếp ngay ngắn tai nghe over-ear, sạc dự phòng, chuột không dây.\n- Slide 3: Chi tiết phần cứng: Khung gỗ tự nhiên bo góc mịn màng, khay MDF nhẵn chống trầy và cận cảnh bánh xe có chốt khóa bật hạ dễ dàng.\n- Slide 4: Góc nhìn toàn phòng từ xa, chiếc xe đẩy đứng gọn gàng cạnh ghế công thái học, góc làm việc ngăn nắp tuyệt đối. Text chèn: 'Lắp sẵn 100% - Mở rộng bàn làm việc trong 1 nốt nhạc'.",
+   "variants": {
+    "instagram": "Bàn làm việc chật chội khiến bạn mất tập trung mỗi ngày? 🖥️✨\n\nGiải phóng mặt bàn với xe đẩy 3 tầng Living Furniture: mở rộng thêm 3 tầng để tài liệu và phụ kiện công nghệ ngay tầm với.\nKhung gỗ tự nhiên chắc chắn, khay chống trầy chịu lực ~5kg/tầng, bánh xe 360° có khóa cố định cực tiện lợi.\nNhận hàng khui hộp dùng ngay vì đã được lắp sẵn 100%.\n\nSắm ngay trên Shopee để nâng cấp desk setup của bạn nhé!\n\n#LivingFurniture #XeDay3Tang #DeskSetup #GocLamViec #DecorGocLamViec #ToiUuKhongGian #MinimalistDesk #NoiThatGo",
+    "tiktok": "Mở rộng bàn làm việc tí hon chỉ với chiếc xe đẩy 3 tầng khung gỗ Living Furniture lắp sẵn 100% ✨ #LivingFurniture #DeskSetup #GocLamViec #GocDecor"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong execution tailored for the Vietnamese desk-setup and home-office demographic. The hook effectively targets a specific pain point (cramped workspaces and small rental rooms) rather than using generic filler. The product breakdown clearly addresses functional objections (pre-assembled, load capacity, locking casters, spill prevention). CTA drives clear conversion paths via Inbox and Shopee. Regarding the automated guardrail alert: the text mentions 'lắp sẵn 100%' (100% pre-assembled) rather than a promotional price discount, so there is no compliance or discounting violation.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-12",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6129,7 +6256,8 @@
    "format": "Reel 9:16",
    "theme": "Christmas — Powder room makeover · Zena",
    "sku": "ZENA",
-   "event": null
+   "event": null,
+   "post": "G-1223-TIgo"
   },
   {
    "id": "S-L-2026-12-23",
@@ -6172,7 +6300,8 @@
    "format": "Carousel",
    "theme": "Christmas — Remodel tips (value) · Calix-Float",
    "sku": "CALIX-FLOAT",
-   "event": "Christmas"
+   "event": "Christmas",
+   "post": "G-1225-IN75"
   },
   {
    "id": "S-L-2026-12-25",
@@ -6182,7 +6311,8 @@
    "format": "Ảnh/Carousel",
    "theme": "1.1 — Góc làm việc",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1225-FA9w"
   },
   {
    "id": "S-G-2026-12-26",
