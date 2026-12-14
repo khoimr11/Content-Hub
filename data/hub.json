@@ -1,23 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-13T10:02:02Z",
+  "updated": "2026-12-14T10:55:15Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
   "trends": {
    "global": [
-    "Warm Minimalist Coffee Station: Dedicate the top shelf to a pour-over or matcha bar, using lower tiers for syrups, mugs, and bean canisters.",
-    "Mobile Plant Care & Propagation Bar: Wheel light-loving greenery toward windows during the day while organizing misters, shears, and pots below.",
-    "Small-Space Nightstand Alternative: Serve as a flexible bedside cart holding evening unwind essentials, books, and discreet cord management baskets."
+    "Compact Coffee & Matcha Station: Free up kitchen counters by staging an espresso machine up top, syrups in the middle, and mugs below.",
+    "Mobile Bathroom Spa Caddy: Solve small-vanity storage by organizing daily skincare on top, rolled towels in the middle, and hair tools underneath.",
+    "WFH 'Desk Sidekick' Caddy: Keep micro-workspaces clutter-free by storing tech gear, chargers, and notebooks right beside the desk."
    ],
    "local": [
-    "Home Cafe di động: Biến kệ thành góc pha chế mini cơ động để máy pha cà phê, ly tách và syrup trong phòng trọ nhỏ.",
-    "Mở rộng Desk Setup: Tối ưu góc làm việc hẹp bằng cách chứa tài liệu, sách và phụ kiện công nghệ ngay cạnh bàn.",
-    "Kệ Skincare & Bodycare di động: Sắp xếp gọn gàng mỹ phẩm và dụng cụ spa mini để dễ dàng đẩy giữa phòng tắm và bàn trang điểm."
+    "Home Cafe di động: Biến kệ thành quầy pha cà phê mini phong cách Hàn Quốc, dễ dàng đẩy ra ban công hoặc phòng khách.",
+    "Xe bỉm sữa decor cho mẹ hiện đại: Sắp xếp tã, sữa và đồ chăm bé gọn gàng, kéo theo tiện lợi khắp phòng ngủ.",
+    "Nâng cấp góc Desk Setup nhỏ: Đặt cạnh bàn làm việc làm kệ phụ đựng sách vở, tài liệu và máy móc để giải phóng mặt bàn."
    ],
-   "at": "2026-11-26"
+   "at": "2026-12-14"
   },
-  "lastRun": "2026-12-13 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-14 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5011,6 +5011,88 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-1227-FAqr",
+   "ch": "global",
+   "date": "2026-12-27",
+   "channel": "facebook-group",
+   "also": [
+    "instagram",
+    "reddit"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "New Year — Get Organized Month — Style match: herringbone vs fluted · Calix",
+   "sku": "CALIX",
+   "media": [
+    "media/x/X-B05-square.jpg"
+   ],
+   "hook": "Planning a 2026 master bath refresh? Here is the visual rule for pairing herringbone tile with fluted vanity fronts.",
+   "caption": "As we head into January's Get Organized Month, a lot of homeowners are finalizing design boards for upcoming 2026 bathroom remodels. One question that keeps popping up in design consults: Can you pair classic herringbone tile with fluted woodwork without making the room feel chaotic?\n\nThe short answer is yes—if you balance the visual rhythm.\n\nHerringbone floors create strong diagonal momentum. If you pair that with flat cabinetry, the room can feel bottom-heavy. But vertical fluting (reeded paneling) draws the eye upward, acting as a grounding counterweight to the geometric floor pattern.\n\nA few practical pairing rules we've tested:\n1. Keep drawer faces functional: Textured vertical slats look stunning, but ensure center storage—like three stacked soft-close drawers—remains clean and seamless for everyday vanity organization.\n2. Balance hardware tones: Pair warm Light Oak with matte black pulls to anchor lighter herringbone floors, or Dark Oak with warm brushed-gold hardware if your tile is cool marble.\n3. Countertop simplicity: When mixing herringbone floor tile and fluted cabinetry, keep the vanity counter calm with a clean stone-look top so patterns don't compete.\n\nFull disclosure: I design with the team at Lignarc, where we build the Calix 60\" and 72\" fluted double vanities. We see this specific combination elevate master ensuites constantly when transitioning into the new year.\n\nAre you planning herringbone, large-format, or a classic straight-lay tile for your space? Drop your current vanity dilemma below and let's troubleshoot the layout.\n\n🛒 Shop: https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "hashtags": "",
+   "alt": "Modern bathroom featuring a 72-inch fluted Light Oak double vanity with stone-look countertop and black hardware over white marble herringbone tile flooring.",
+   "cta": "Are you planning herringbone, large-format, or a classic straight-lay tile for your space? Drop your current vanity dilemma below and let's troubleshoot the layout.",
+   "brief": "INSIGHT: Người tiêu dùng chuẩn bị sang năm mới (New Year - Get Organized Month) đang lập kế hoạch cải tạo nhà tắm cho chu kỳ 2025/2026, phân vân kết hợp giữa họa tiết sàn xương cá (herringbone) và vân sọc đứng (fluted reeded vanity). Đồng thời, lưu ý 3 xu hướng bài trí góc nhỏ/xe đẩy gỗ 3 tầng bổ trợ: 1) Compact Coffee & Matcha Station (giải phóng mặt bàn bếp), 2) Mobile Bathroom Spa Caddy (chăm sóc da tầng trên, khăn cuộn tầng giữa, máy sấy tóc tầng dưới), 3) WFH 'Desk Sidekick' Caddy (đựng laptop/sạc cạnh bàn làm việc).\n\nVISUAL DIRECTION: Không gian phòng tắm phong cách Japandi / Organic Modern tràn ngập ánh sáng tự nhiên buổi sáng. Tâm điểm là tủ vanity Calix 60\" hoặc 72\" (fluted front, mặt đá stone-look, 3 ngăn kéo trung tâm). Sàn lát gạch herringbone tinh tế, tạo sự cân bằng thị giác sang trọng, không bừa bộn.\n\nSHOT LIST:\n- Shot 1: Wide shot 45 độ toàn cảnh phòng tắm, làm rõ sự phối hợp giữa sàn herringbone và vân sọc fluted của Calix vanity (Dark Oak hoặc Light Oak).\n- Shot 2: Close-up chi tiết 3 ngăn kéo giữa mở êm ái, bên trong xếp gọn đồ dùng cá nhân chuẩn tinh thần Get Organized Month.\n- Shot 3: Macro shot tay nắm kim loại (black pull trên Light Oak hoặc brushed-gold trên Dark Oak) tương phản vân gỗ sọc.\n\nON-SCREEN TEXT:\n- 'Herringbone Floor + Fluted Vanity: The 2026 Balance Rule'\n- 'Diagonal movement meets vertical calm.'",
+   "variants": {
+    "instagram": "Herringbone tile meets vertical fluting for 2026.\n\nDiagonal floor lines draw the eye across; vertical reeded woodwork anchors the room upward.\n\nFeatured: The Calix double vanity with a stone-look top and three center storage drawers.\n\nWhich floor tile pattern are you pairing with fluted oak this year?\n\n#bathroomremodel #bathroomvanity #flutedfurniture #herringbonetile #bathroomdesign #masterbath #organicmodern #woodvanity #bathroominspo",
+    "reddit": "Discussion: Balancing herringbone tile with fluted wood vanities in upcoming 2026 bath remodels\n\nFull disclosure up front: I work on product design at Lignarc (makers of the Calix vanity line).\n\nWith Get Organized Month kicking off, we've had a lot of questions about pairing geometric tile (especially herringbone) with textured reeded/fluted cabinetry without creating visual sensory overload.\n\nA couple of design guidelines that work well:\n1. Opposing planes: Herringbone creates heavy diagonal lines. Fluted vertical slats counteract that movement and guide the eye up, making ceiling heights feel taller.\n2. Minimal counters: If your floor and vanity front both carry texture, keep the countertop subdued (a neutral stone-look surface works best).\n3. Hardware anchor: Matte black pulls on light oak ground pale tile, while brushed gold on dark oak warms up cooler grey or white tile.\n\nFor those planning a bathroom refresh this winter, what tile pattern or layout dilemma are you currently trying to solve?"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 90,
+    "notes": "Exceptional execution for a US Facebook group context. Instead of a blatant product plug that triggers group moderators, it leads with an authentic design dilemma (balancing diagonal herringbone movement with vertical fluted cabinetry) and includes an honest disclosure. Product specs (Calix 60\"/72\", 3 center drawers, hardware pairings) are woven into actionable styling rules. Excellent community-driven CTA designed to spark high-engagement layout troubleshooting in the comments.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-14",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "link_label": "Calix 72\" · Wayfair"
+  },
+  {
+   "id": "L-1227-SH4d",
+   "ch": "local",
+   "date": "2026-12-27",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Live/Video",
+   "theme": "1.1 — Kệ cây xanh",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "F5 góc nhà đón năm mới bằng một vườn cây mini di động, chỉ chiếm đúng một ô gạch nhỏ!",
+   "caption": "Đón năm mới 1.1 ngập tràn năng lượng xanh với góc vườn mini gói gọn trong diện tích 43 × 30 cm. Xe đẩy 3 tầng Living Furniture khung gỗ tự nhiên chắc chắn kết hợp khay MDF chống trầy, mỗi tầng chịu tải ~5 kg thoải mái đặt chậu kiểng, bình tưới. Thiết kế lắp sẵn 100% mở thùng dùng ngay, bánh xe 360° có 2 khoá bánh giúp bạn đẩy dàn cây đi hứng nắng sớm hay dọn dẹp cực kỳ nhẹ nhàng.\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#livingfurniture #xeday3tang #decorphong #kedecor #shopeevideo #cayxanh #shopee11",
+   "alt": "Xe đẩy 3 tầng khung gỗ tự nhiên khay xanh rêu chứa các chậu cây xanh nhỏ đặt cạnh cửa sổ đón nắng",
+   "cta": "Chạm vào giỏ hàng Shopee Video bên dưới để rước góc xanh đón lộc đầu năm nhé!",
+   "brief": "Visual & Shot List Shopee Video (15s):\n- 0-3s: Cận cảnh khui thùng nhấc xe đẩy màu Xanh rêu ra dùng ngay không cần lắp ráp (On-screen text: 'Đón 1.1 với góc xanh di động cực gọn').\n- 3-7s: Đặt các chậu cây cảnh nhỏ, trầu bà rủ ở tầng trên, bình xịt nước tầng dưới (mỗi tầng tải ~5kg, khay MDF lau nước dễ dàng).\n- 7-11s: Thao tác đẩy xe nhẹ tênh ra ban công đón nắng bằng bánh xoay 360°, gạt chốt 2 bánh khoá giữ xe đứng vững.\n- 11-15s: Góc quay toàn cảnh không gian phòng khách sáng bừng sắc xanh đón năm mới, ngón tay chỉ vào giỏ hàng Shopee Video (On-screen text: 'F5 nhà mới cùng Living Furniture').\n\nXu hướng tích hợp:\n1. Mobile Plant Station: Biến xe đẩy thành kệ cây di động dễ đẩy đi đón nắng và tưới nước.\n2. Home Cafe di động: Dùng tầng dưới đựng cây, 2 tầng trên xếp ly tách và bình cold brew đón khách dịp lễ.\n3. Nâng cấp Desk Setup: Đặt xe cạnh bàn làm việc vừa thanh lọc không khí vừa mở rộng chỗ để sách vở.",
+   "variants": {
+    "tiktok": "F5 góc xanh đón năm mới cực gọn với xe đẩy 3 tầng Living Furniture lắp sẵn 100%! #livingfurniture #xeday3tang #gocdecor #shopee11",
+    "instagram": "F5 góc nhà đón năm mới bằng trạm cây xanh mini di động!\n\nKhung gỗ tự nhiên vững chãi cùng khay MDF chống trầy xước.\nBánh xe xoay 360° có 2 khoá gạt, tiện đẩy cây đón nắng.\nNhận hàng mở thùng dùng ngay 100% không cần vặn vít.\n\nTham khảo ngay tại gian hàng Living Furniture trên Shopee nhé!\n\n#livingfurniture #xeday3tang #kedecor #caytrongnha #trangtrinhacua #gocxanh #nhadep #homedecorvietnam #interiortips"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Bản nội dung Shopee Video chắc tay, bản địa hóa chuẩn tệp chung cư/nhà phố Việt Nam với hình ảnh so sánh đắt giá ('chiếm đúng một ô gạch nhỏ'). Kịch bản 15s chuẩn công thức bán hàng: giải quyết pain point lắp ráp ngay 3s đầu, thị phạm công năng đẩy đón nắng và chốt giỏ hàng mượt mà. Lưu ý cờ 'mentions a % discount' là dương tính giả do từ 'lắp sẵn 100%'. Để tối ưu chuyển đổi chiến dịch 1.1, nên chèn thêm lời nhắc áp voucher Shopee Video vào caption/CTA.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-14",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -5322,6 +5404,19 @@
    "aspect": "9:16",
    "kind": "video",
    "prompt": "Vertical 9:16 realistic lifestyle photograph of a compact apartment balcony bathed in warm morning golden hour sunlight. In the center is a 3-tier rolling cart featuring a natural light wood frame, clean white scratch-resistant MDF trays, and small black 360-degree caster wheels. On the top tray, there is an unbranded glass pour-over coffee dripper, a warm ceramic mug with subtle steam rising, and a small glass jar of coffee beans. The middle tray holds a sleek manual hand grinder and folded linen cloth. The bottom tray holds two small potted green succulents and a hardcover book. Beside the cart is a small wooden lounge chair overlooking a soft-focused city skyline. Natural, tranquil, cozy atmosphere, photorealistic, high interior design aesthetic.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1227-SH4d",
+   "ch": "local",
+   "title": "F5 góc nhà đón năm mới bằng một vườn cây mini di động, chỉ chiếm đúng một ô gạch nhỏ!",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "Photorealistic lifestyle shot of a 3-tier rolling utility cart with a natural solid wood frame and moss green MDF trays, measuring approximately 43x30x81 cm with four small 360-degree caster wheels. The cart is styled as a fresh indoor botanical station, placed next to a sunlit floor-to-ceiling balcony window in a modern minimalist apartment. Several small potted houseplants like a trailing pothos, a snake plant, and succulents sit neatly on the trays beside a clean glass plant mister. Soft natural morning daylight, airy atmosphere, warm aesthetic.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -6438,7 +6533,8 @@
    "format": "Value post (seeding)",
    "theme": "New Year — Get Organized Month — Style match: herringbone vs fluted · Calix",
    "sku": "CALIX",
-   "event": null
+   "event": null,
+   "post": "G-1227-FAqr"
   },
   {
    "id": "S-L-2026-12-27",
@@ -6448,7 +6544,8 @@
    "format": "Live/Video",
    "theme": "1.1 — Kệ cây xanh",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1227-SH4d"
   },
   {
    "id": "S-G-2026-12-28",
