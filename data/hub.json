@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14T10:55:15Z",
+  "updated": "2026-12-15T16:58:17Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-14 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-15 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5093,6 +5093,91 @@
    "created": "2026-12-14",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1228-INg3",
+   "ch": "global",
+   "date": "2026-12-28",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Single image / carousel",
+   "theme": "New Year — Get Organized Month — Spa bathroom at home · Parkway",
+   "sku": "PARKWAY",
+   "media": [
+    "media/x/X-B08-square.jpg"
+   ],
+   "hook": "Resetting your morning space feels completely different when visual clutter has somewhere to hide.",
+   "caption": "Resetting your morning space feels completely different when visual clutter has somewhere to hide.\n\nFour deep drawers keep skincare and daily essentials sorted, while the two-door cabinet conceals fresh linens.\n\nA classic grey shaker profile and crisp white countertop bring clean, architectural balance to a 36-inch footprint.\n\nStart the new year with a calm, spa-level bathroom setup that makes every routine effortless.\n\nExplore the Parkway vanity collection via the link in bio.",
+   "hashtags": "#BathroomOrganization #SpaBathroom #BathroomVanity #NewYearReset #GetOrganized #BathroomInspo #ShakerVanity #SmallBathroomDesign #HomeOrganization #MindfulLiving",
+   "alt": "Lignarc Caroline Parkway 36-inch grey shaker bathroom vanity with white countertop and backsplash, styled with minimal spa accessories and rolled towels.",
+   "cta": "Explore the Parkway vanity collection via the link in bio.",
+   "brief": "Insight: Bước vào tuần lễ chuẩn bị năm mới (Get Organized Month), gia chủ muốn F5 phòng tắm thành không gian thư giãn phong cách spa tại gia mà không cần đập đi xây lại.\nVisual Direction: Tone màu sáng ấm, tối giản và tĩnh tại (calm spa). Ánh sáng ban mai tự nhiên, tạo cảm giác thư thái và tinh tươm.\nShot list (Carousel 3 ảnh):\n- Slide 1: Hero shot góc 3/4 toàn cảnh vanity Parkway 36 inch màu xám, mặt đá trắng tinh tế, đặt cạnh chậu cây xanh nhỏ và thảm dệt tự nhiên.\n- Slide 2: Góc chụp cận cảnh (macro) một ngăn kéo đang mở hờ, bên trong xếp khay gỗ đựng đồ skincare/grooming ngăn nắp.\n- Slide 3: Góc nhìn thẳng từ trên xuống mặt bàn vanity (flatlay perspective), phô diễn mặt bàn trắng sạch sẽ kèm khay gốm đựng xà phòng và cành khuynh diệp tươi.\nOn-screen text:\n- Slide 1: New Year, calm routine.\n- Slide 2: Dedicated space for every daily essential.\n- Slide 3: The 36-inch spa reset.",
+   "variants": {
+    "pinterest": "36-inch Grey Shaker Vanity Styling for an Organized Spa Bathroom Reset | Create a peaceful home spa with the 36\" Parkway vanity in grey. Four drawers and double-door storage keep counters clear and organized for the New Year.",
+    "tiktok": "Transform your morning routine into a calm spa ritual for the new year. Link in bio to shop. #SpaBathroom #BathroomOrganization #HomeReset #VanityInspo"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Excellent alignment with US DTC home aesthetics (akin to Rejuvenation or Room & Board). The hook taps directly into the psychological relief of decluttering without relying on tired New Year cliches. Product specs (36-inch footprint, 4 drawers, 2-door cabinet) are cleanly woven into lifestyle benefits. Carousel storyboard and visual prompt support a high-converting, aspirational spa narrative.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-15",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-caroline-parkway-36-single-sink-bathroom-vanity-with-dazzle-white-quartz-w121113621.html?piid=1026469077%2C1026469083",
+   "link_label": "Caroline Parkway 36\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1228-FAkk",
+   "ch": "local",
+   "date": "2026-12-28",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh 4:5",
+   "theme": "1.1 — Kệ mỹ phẩm phòng tắm",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L02-story.jpg"
+   ],
+   "hook": "Lavabo chật cứng mà chai lọ skincare cứ chất đống sát mép nước, mỗi lần rửa mặt chỉ sợ quẹt tay làm vỡ!",
+   "caption": "Mặt bồn rửa mặt lúc nào cũng ướt nước, để mỹ phẩm đắt tiền sát đó vừa sợ ẩm mốc vừa dễ lỡ tay làm rơi vỡ. Nhưng mang hết vào phòng ngủ thì mỗi lần skincare lại phải bưng bê lỉnh kỉnh.\n\nGiải pháp êm ru của mình là gom trọn vào chiếc xe đẩy 3 tầng khung gỗ của Living Furniture:\n- Tầng trên cùng: Đựng trọn bộ dưỡng da hàng ngày, serum, cọ và gương mini để tiện tút tát.\n- Tầng giữa: Khăn mặt cuộn tròn, bông tẩy trang và máy rửa mặt khô ráo, sạch sẽ.\n- Tầng đáy: Máy sấy tóc, chai lotion cỡ lớn và đồ chăm sóc cá nhân dự phòng.\n\nĐiểm mê nhất là kích thước nhỏ gọn 43 × 30 × 81 cm, nhét vừa vặn góc khô cạnh cửa phòng tắm. Bánh xe 360° êm ru kèm 2 khoá cố định, cần skincare ở đâu là đẩy tới đó, từ trước gương tới cạnh giường ngủ. Khung gỗ tự nhiên vững chãi, mỗi khay MDF chống trầy chịu lực tầm 5kg tha hồ xếp đồ. Đặc biệt là nhận hàng lắp sẵn 100%, khui thùng ra là dùng được ngay mà không cần tốn một giọt mồ hôi vặn ốc.\n\nĐầu tư một góc làm đẹp gọn gàng, sạch tinh tươm để mỗi tối chăm da đều thư giãn như ở spa!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #KeMyPham #DecorPhongTam #GocSkincare #NhaDepNhaXinh #ShopeeDecor",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đựng mỹ phẩm, khăn tắm cuộn tròn và máy sấy tóc gọn gàng cạnh bồn rửa mặt.",
+   "cta": "Ghé ngay Shopee của Living Furniture để sắm xe đẩy lắp sẵn về nâng cấp trạm skincare di động cho riêng mình nhé!",
+   "brief": "Visual Direction: Bức ảnh tỷ lệ 4:5 mang phong cách tối giản, sáng sủa, ấm cúng. Chiếc xe đẩy 3 tầng Living Furniture màu Trắng gỗ đặt ở khu vực khô ráo cạnh bồn lavabo hoặc góc gương soi phòng tắm. Tầng trên cùng bày mỹ phẩm skincare tối giản và lọ cọ; tầng 2 xếp khăn spa cuộn tròn trắng muốt và hũ bông thuỷ tinh; tầng 3 để máy sấy tóc gấp gọn. Ánh sáng tự nhiên nhẹ nhàng, tạo cảm giác sạch sẽ, ngăn nắp và thư thái. On-screen text: 'Trạm skincare di động: Gọn gàng - Không sợ ướt đồ'.",
+   "variants": {
+    "instagram": "Hết cảnh mỹ phẩm ướt sũng chật ních trên lavabo.\n\nGom trọn đồ skincare lên xe đẩy 3 tầng khung gỗ Living Furniture.\nBánh xe 360° đẩy nhẹ từ phòng tắm ra tận giường ngủ.\nGiao tới lắp sẵn 100%, mở hộp là dùng ngay không cần đồ nghề.\n\nSắm ngay trạm làm đẹp gọn gàng trên Shopee nha!\n\n#LivingFurniture #XeDay3Tang #KeMyPham #DecorPhongTam #SkincareStation #NhaDep #GocLamDep #NoiThatToiGian #ShopeeHaul",
+    "tiktok": "Bí kíp dọn sạch mỹ phẩm lavabo ẩm ướt với xe đẩy 3 tầng Living Furniture, đẩy đi khắp phòng cực chill ✨ #LivingFurniture #xeday3tang #kemypham #gocskincare"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Xuất sắc trong việc nắm bắt insight phòng tắm/lavabo chật hẹp và ẩm ướt tại Việt Nam. Phân bổ công năng theo 3 tầng cực kỳ trực quan và kích thích chuyển đổi (giải quyết nỗi sợ vặn ốc với USP 'lắp sẵn 100%'). Lưu ý về cảnh báo Guardian: Cụm từ 'lắp sẵn 100%' bị bộ lọc regex hiểu nhầm là discount %, thực tế copy hoàn toàn chuẩn chính sách, không vi phạm.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-15",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6555,7 +6640,8 @@
    "format": "Single image / carousel",
    "theme": "New Year — Get Organized Month — Spa bathroom at home · Parkway",
    "sku": "PARKWAY",
-   "event": null
+   "event": null,
+   "post": "G-1228-INg3"
   },
   {
    "id": "S-L-2026-12-28",
@@ -6565,7 +6651,8 @@
    "format": "Ảnh 4:5",
    "theme": "1.1 — Kệ mỹ phẩm phòng tắm",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1228-FAkk"
   },
   {
    "id": "S-G-2026-12-29",
