@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-15T16:58:17Z",
+  "updated": "2026-12-16T10:22:04Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-15 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-16 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5178,6 +5178,89 @@
    "created": "2026-12-15",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1229-PI6q",
+   "ch": "global",
+   "date": "2026-12-29",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x3 (2:3)",
+   "theme": "New Year — Get Organized Month — Product truth (wood, trays, casters)",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V02-pin.jpg"
+   ],
+   "hook": "Real organization starts with materials built to last well beyond January.",
+   "title": "New Year Reset: Solid Wood 3-Tier Rolling Cart Organization",
+   "caption": "Reset your home for Get Organized Month with the Lignarc Vestra 3-Tier Rolling Cart. Crafted with a solid wood frame, scratch-resistant MDF trays with raised edges, and smooth 360° casters (2 locking) to move effortlessly across rooms. Sized at 16.9\" W × 11.9\" D × 31.9\" H to fit compact corners as a mobile coffee station, bathroom spa organizer, or WFH desk sidekick. Arrives fully assembled. Available on Amazon.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Start Get Organized Month with intentional design. The Lignarc Vestra 3-Tier Rolling Cart combines a sturdy solid wood frame with scratch-resistant MDF trays and smooth-gliding locking wheels. Perfect for small spaces, holding ~11 lbs per tier, and arrives completely assembled. Available on Amazon.",
+   "hashtags": "#GetOrganized #HomeOrganization #SmallSpaceSolutions #RollingCart #ApartmentOrganization #SolidWoodFurniture #MinimalistHome #NewYearReset",
+   "alt": "Lignarc Vestra 3-tier natural wood rolling cart styled with ceramic mugs and linen napkins beside a sunlit neutral wall.",
+   "cta": "Explore the Vestra rolling cart on Amazon to elevate your New Year organization.",
+   "brief": "CREATIVE BRIEF (PINTEREST 3-PIN CAROUSEL / BUNDLE)\n• Insight: Vào 'Get Organized Month' (tháng 1), khách hàng khao khát refresh không gian sống nhưng ngán ngẩm đồ nhựa ọp ẹp phải tự lắp ráp. Họ tìm kiếm sản phẩm bền bỉ từ gỗ thật, đường nét tinh tế, có thể linh hoạt di chuyển giữa các phòng mà không tốn công lắp đặt.\n• 3 Rising Content Trends & Ứng dụng:\n  1. Compact Coffee & Matcha Station: Giải phóng mặt bếp hẹp bằng cách đặt bình pha ở tầng 1, hũ trà/hạt ở tầng 2, tách gốm ở tầng 3.\n  2. Mobile Bathroom Spa Caddy: Bổ sung lưu trữ cho vanity nhỏ với skincare hàng ngày ở trên, khăn tắm cuộn tròn ở giữa, máy sấy tóc ở tầng đáy.\n  3. WFH 'Desk Sidekick' Caddy: Dọn sạch bàn làm việc nhỏ bằng cách gom laptop, sổ tay, phụ kiện sạc vào xe đẩy ngay cạnh bàn.\n• Visual Direction: Tỉ lệ 2:3 chuẩn Pinterest. Ánh sáng tự nhiên ấm áp, phong cách Warm Minimalist/Japandi. Tôn vinh các chi tiết thật: vân gỗ solid wood, gờ khay MDF chống rơi rớt, cụm bánh xe xoay 360° mượt mà.\n• Shot List (Bộ 3 Pins):\n  - Pin 1 (Coffee Corner): Góc chụp 45 độ, cận cảnh khay trên để dụng cụ pour-over, thấy rõ gờ khay bo tròn và vân gỗ frame.\n  - Pin 2 (Bathroom Spa): Đặt cạnh bồn tắm/vanity nhỏ, khay giữa để khăn cuộn linen, khay trên để chai thủy tinh amber.\n  - Pin 3 (WFH Studio): Đặt cạnh bàn làm việc, tay người đẩy nhẹ xe thể hiện bánh xe 360° cơ động.\n• On-screen text:\n  - Pin 1: 'Solid wood frame. Zero assembly needed.'\n  - Pin 2: 'Scratch-resistant trays with raised edges.'\n  - Pin 3: 'Glides anywhere your daily routine moves.'",
+   "variants": {
+    "instagram": "Real organization shouldn't come in flat-packs with missing hardware.\n\nThe Lignarc Vestra 3-Tier Cart brings solid wood craftsmanship directly into your daily flow.\nFeaturing scratch-resistant trays with raised edges and smooth 360° locking casters.\nArrives fully assembled so your New Year reset begins the moment you open the box.\n\nFind yours on Amazon via link in bio.\n\n#HomeOrganization #GetOrganized #SmallSpaceLiving #SolidWoodFurniture #RollingCart #CoffeeStation #WarmMinimalism #IntentionalLiving",
+    "tiktok": "Solid wood, raised protective trays, and zero screws to assemble. Reset your small space in seconds. #HomeOrganization #SmallSpaceHacks #ApartmentLiving #WoodCart"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Exceptional execution for US DTC Pinterest. The copy smartly counters disposable 'resolution plastic' with durable materials and zero-assembly friction—a massive conversion driver in the US market. Dimensions, load capacity, and specific use-cases (coffee cart, WFH sidekick, bath caddy) perfectly match high-volume Pinterest search queries and Japandi aesthetic trends.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-16",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1229-TIt7",
+   "ch": "local",
+   "date": "2026-12-29",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Video 9:16",
+   "theme": "1.1 — Xe đồ ăn vặt / trà",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Bàn trà ngày 1.1 chật ních bánh kẹo ly tách? Thử ngay trạm ăn vặt di động này!",
+   "caption": "Dọn trạm bánh trà di động đón tiệc 1.1 gọn gàng ngay cạnh sofa cùng Living Furniture nè!\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#livingfurniture #xeday3tang #decorphongkhach #tetduonglich",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ làm trạm trà bánh cạnh sofa phòng khách",
+   "cta": "Sắm ngay một chiếc trên Shopee để đón năm mới thảnh thơi nhé!",
+   "brief": "Insight: Dịp nghỉ lễ 1.1 tụ tập bạn bè hoặc gia đình xem phim, bàn trà phòng khách thường bị quá tải bởi đĩa hạt, mứt, ấm trà và nước ngọt, khiến không gian chật chội và dễ đổ vỡ.\n\nVisual Direction: Tỉ lệ 9:16, không gian phòng khách hiện đại, ấm áp ngày đầu năm. Tone màu ấm tự nhiên của gỗ và ánh sáng ban ngày êm dịu.\n\nShot list:\n- Shot 1 (0-2s): Cận cảnh bàn trà nhỏ chất đầy vỏ bánh, đĩa hạt dưa, ấm tách bừa bộn; biểu cảm chủ nhà ái ngại. (Text: Bàn trà 1.1 chật ních bánh kẹo?)\n- Shot 2 (2-4s): Đẩy chiếc xe 3 tầng Living Furniture lướt nhẹ nhàng trên sàn gạch nhờ bánh xe 360°, nhấn chân khoá 2 bánh để cố định xe ngay cạnh tay vịn sofa. (Text: Trạm bánh trà di động cực tiện)\n- Shot 3 (4-7s): Thao tác xếp đồ vào từng tầng: Tầng 1 đặt bình trà và ly gốm; Tầng 2 để hũ mứt và hạt khô trên khay MDF chống trầy; Tầng 3 để các bịch snack và lon nước ngọt (tải trọng ~5kg/tầng vững chãi). Khung gỗ tự nhiên gọn gàng chỉ 43 x 30 x 81 cm. (Text: Khung gỗ tự nhiên - Lắp sẵn 100% mở thùng dùng ngay)\n- Shot 4 (7-10s): Nhóm bạn ngồi tựa sofa xem TV, với tay lấy trà bánh dễ dàng từ xe đẩy mà không cần nhoài người, bàn trà phía trước hoàn toàn sạch thoáng. (Text: Thảnh thơi chill đón năm mới)",
+   "variants": {
+    "instagram": "Bàn trà ngày 1.1 chật ních đồ ăn vặt?\n\nGom trọn bánh mứt và ấm trà vào trạm di động 3 tầng.\nKhung gỗ tự nhiên lắp sẵn 100%, bánh xe 360° đẩy sát mép sofa.\nKhay MDF chống trầy vững chãi, mỗi tầng chịu tải tới 5kg.\n\nGhé Shopee sắm ngay đón năm mới thảnh thơi nhé!\n\n#livingfurniture #xeday3tang #homedecor #decorphongkhach #tiệc1thang1 #nhadep #toigian #tetduonglich #noithatphongkhach #xedaydanang",
+    "pinterest": "Trạm Đồ Ăn Vặt Di Động Cho Phòng Khách Đón 1.1 | Living Furniture"
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong execution tailored for the Vietnamese market. The hook directly targets a real holiday pain point (cluttered coffee table during New Year gatherings), and the visual storyboard is crisp, fast-paced (10s), and showcases clear product differentiators like pre-assembly (lắp sẵn 100%) and 360° lockable wheels. For TikTok specifically, consider changing the CTA from 'Sắm ngay trên Shopee' to 'Ghé giỏ hàng góc trái' if selling via TikTok Shop, or 'Link giỏ hàng/Shopee ở bio' to maintain platform compliance and reduce drop-off.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-16",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
   }
  ],
  "studio": [
@@ -5502,6 +5585,19 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "Photorealistic lifestyle shot of a 3-tier rolling utility cart with a natural solid wood frame and moss green MDF trays, measuring approximately 43x30x81 cm with four small 360-degree caster wheels. The cart is styled as a fresh indoor botanical station, placed next to a sunlit floor-to-ceiling balcony window in a modern minimalist apartment. Several small potted houseplants like a trailing pothos, a snake plant, and succulents sit neatly on the trays beside a clean glass plant mister. Soft natural morning daylight, airy atmosphere, warm aesthetic.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1229-TIt7",
+   "ch": "local",
+   "title": "Bàn trà ngày 1.1 chật ních bánh kẹo ly tách? Thử ngay trạm ăn vặt di động này!",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A photorealistic vertical 9:16 lifestyle photo of a 3-tier wooden rolling cart by Living Furniture positioned neatly beside a cozy beige fabric sofa in a modern apartment living room. The cart measures 43x30x81 cm with a natural light wood frame, clean white MDF trays, and small black caster wheels. The top shelf holds a minimalist ceramic teapot and two teacups on a cork coaster. The middle shelf neatly stores two clear glass jars filled with cookies and nuts. The bottom shelf holds folded linen napkins and neatly stacked snack packs. Soft natural morning sunlight, clean wooden floor, cozy and festive New Year holiday atmosphere, realistic textures, no text or logos.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -6662,7 +6758,8 @@
    "format": "Pins x3 (2:3)",
    "theme": "New Year — Get Organized Month — Product truth (wood, trays, casters)",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1229-PI6q"
   },
   {
    "id": "S-L-2026-12-29",
@@ -6672,7 +6769,8 @@
    "format": "Video 9:16",
    "theme": "1.1 — Xe đồ ăn vặt / trà",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1229-TIt7"
   },
   {
    "id": "S-G-2026-12-30",
