@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T10:22:04Z",
+  "updated": "2026-12-17T03:22:28Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-16 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-17 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5261,6 +5261,91 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-1230-TIpa",
+   "ch": "global",
+   "date": "2026-12-30",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Reel 9:16",
+   "theme": "New Year — Get Organized Month — Bathroom refresh · Calix",
+   "sku": "CALIX",
+   "media": [
+    "media/v/V03-bath-collection.mp4"
+   ],
+   "hook": "The layout fix for couples fighting over counter space every single morning.",
+   "caption": "Counter clutter is an easy fix when everything has a home. Link in bio ✨ #bathroomorganization #newyearreset #bathroomvanity #homestyle",
+   "hashtags": "#bathroomorganization #newyearreset #bathroomvanity #homestyle",
+   "alt": "Lignarc Calix 72-inch double bathroom vanity in Light Oak with fluted drawers and stone-look top styled clutter-free.",
+   "cta": "Tap the link in bio to shop the Calix double vanity.",
+   "brief": "CREATIVE BRIEF (TikTok 9:16 - New Year Bathroom Refresh · Calix):\n- Insight: Các cặp đôi thường xuyên bực bội vì tranh giành mặt bàn lavabo bừa bộn đồ skincare/dụng cụ cạo râu vào mỗi sáng đầu năm.\n- Mood/Tone: Tự nhiên, organic, ASMR dọn dẹp thư giãn, thẩm mỹ cao (warm & calm minimalism).\n- 3 Xu hướng Home-Organization bổ trợ (dành cho rolling cart 3 tầng): \n  1. Compact Coffee & Matcha Station: Giải phóng quầy bếp bằng cách đặt máy pha cà phê tầng trên, si-rô ở giữa và ly cốc tầng dưới.\n  2. Mobile Bathroom Spa Caddy: Giải quyết bài toán lưu trữ phòng tắm nhỏ bằng cách để đồ skincare tầng trên, khăn tắm cuộn ở giữa và máy sấy tóc bên dưới.\n  3. WFH 'Desk Sidekick' Caddy: Giữ bàn làm việc gọn gàng bằng cách chứa phụ kiện công nghệ, sạc và sổ tay ngay bên hông bàn.\n\nSHOT LIST (TikTok 9:16):\n- Shot 1 (0-2s): Hook trực diện. Cảnh mặt bàn đầy lộn xộn (máy sấy, chai lọ đổ ngổn ngang), text overlay: 'The layout fix for couples fighting over counter space every single morning.'\n- Shot 2 (2-5s): ASMR sweep / time-lapse tay dọn sạch đồ vào 3 ngăn kéo trung tâm của tủ Calix Light Oak 72-inch. Cận cảnh ngăn kéo reeded/fluted đóng êm ái.\n- Shot 3 (5-8s): Góc quay panning ngang khoe trọn 2 bồn rửa đối xứng riêng biệt, mặt đá stone-look sáng bóng sạch sẽ cùng tay nắm đen tương phản.\n- Shot 4 (8-10s): Bước lùi toàn cảnh phòng tắm ngập nắng sáng, vợ chồng bước vào sử dụng 2 bên lavabo thoải mái cùng lúc. Text overlay: 'Your 2026 morning peace restored.' -> CTA: Link in bio.",
+   "variants": {
+    "instagram": "If your bathroom counter looks like a crime scene every morning, here is your reset.\n\nA dedicated double sink layout eliminates the morning traffic jam.\nThree deep center drawers conceal every cord, serum, and daily essential.\nFluted oak details bring warmth and calm to your daily routine.\n\nFind the Calix collection via the link in bio.\n\n#bathroomvanity #bathroomrefresh #getorganized #newyearreset #modernbathroom #flutedfurniture #organizationideas #warmminimalism #doublevanity #interiordesignideas",
+    "pinterest": "Calix 72\" Double Sink Vanity: Ultimate New Year Bathroom Reset\n\nClear daily counter clutter with the Lignarc Calix double vanity. Featuring fluted drawer fronts, three spacious center drawers, and a sleek stone-look top. Available on Wayfair under Ebern Designs."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 78,
+    "notes": "Strong hook ('The layout fix for couples fighting over counter space...') and the 9:16 visual storyboard executes the US DTC high-ticket vanity pitch very well. However, it fails on two critical operational points: 1) The main TikTok caption is extremely generic ('Counter clutter is an easy fix when everything has a home') which completely abandons the high-tension relationship hook from 0-2s and drops conversion punch. 2) The creative brief contains a sloppy copy-paste artifact regarding 'rolling cart 3 tầng' (matcha station, WFH desk caddy) that does not belong to a $1,000+ 72\" double vanity. Revise the TikTok caption to keep the couple/morning routine tension, add a comment-driver (e.g., 'Tag the partner whose skincare takes over the sink'), and clean up the brief consistency.",
+    "verdict": "revise"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-17",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "link_label": "Calix 72\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-1230-FA64",
+   "ch": "local",
+   "date": "2026-12-30",
+   "channel": "facebook-group",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Seeding",
+   "theme": "1.1 — Hỏi đáp kích thước",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L02-square.jpg"
+   ],
+   "hook": "Bác nào chuẩn bị F5 nhà cửa đợt 1.1 mà phân vân chiếc xe đẩy khung gỗ này có nhét vừa góc hẹp không thì xem ngay số đo thực tế nhé!",
+   "caption": "Bác nào chuẩn bị F5 nhà cửa đợt 1.1 mà phân vân chiếc xe đẩy khung gỗ này có nhét vừa góc hẹp không thì xem ngay số đo thực tế nhé!\n\nĐợt cuối năm dọn dẹp thấy nhiều bác hỏi em số đo chi tiết để kê vào khe tủ với góc bàn làm việc, sẵn tiện em đo thước dây thực tế của chiếc xe đẩy 3 tầng khung gỗ Living Furniture nhà em đang dùng luôn:\n\n- Kích thước phủ bì: Ngang 43cm, sâu 30cm, cao 81cm. Chiều sâu chỉ đúng 30cm nên cực kỳ hợp để kẹp vào cạnh bàn làm việc, hốc tủ lạnh hay góc ban công mà không hề chiếm lối đi.\n- Chiều cao 81cm: Rất vừa tầm tay khi ngồi ghế làm việc hoặc ngồi mép giường, với tay lấy đồ hay tách cà phê không cần cúi gập lưng.\n- Khả năng chịu lực: Khung gỗ tự nhiên dày dặn, khay MDF chống trầy chịu tầm ~5kg/tầng. Em để kín sách, máy pha cafe mini hay chai lọ đồ dùng thoải mái.\n- Bánh xe 360 độ linh hoạt, có sẵn 2 bánh khoá chốt để đứng yên một chỗ vững vàng. Thêm điểm cộng to đùng là hãng giao đến lắp sẵn 100%, khui thùng đặt vào góc là xong, không phải loay hoay bắt vít.\n\nXe có 2 màu Trắng gỗ và Xanh rêu rất nhã. Bác nào đang lên danh sách dọn nhà đón năm mới cứ đo trước khoảng trống nhà mình xem có khớp thông số 43 x 30 x 81 cm này không nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#livingfurniture #xeday3tang #xedaykhunggo #dondongon #setupgoclamviec #noithatthongminh #sale1_1",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ kích thước 43x30x81cm đặt gọn gàng trong góc hẹp cạnh bàn làm việc căn hộ.",
+   "cta": "Mọi người cứ đo thử góc hẹp nhà mình xem có vừa số đo này không nha, cần hỏi thêm chi tiết gì cứ bình luận bên dưới em giải đáp nhé!",
+   "brief": "Visual direction: Video hoặc bộ ảnh review thực tế, phong cách đời thường mộc mạc trong căn hộ nhỏ, làm rõ số đo kích thước bằng thước dây.\n- Shot 1: Toàn cảnh xe đẩy đặt lọt thỏm vào khoảng trống 45cm giữa bàn làm việc và tường.\n- Shot 2: Cận cảnh dùng thước cuộn kéo đo chiều ngang 43cm và chiều sâu 30cm trên khay MDF.\n- Shot 3: Người mẫu ngồi tại bàn làm việc với tay lấy sách ở tầng trên cùng (cao 81cm) một cách tự nhiên.\n- Shot 4: Cận cảnh gạt chốt khóa bánh xe và chi tiết góc khung gỗ tự nhiên lắp sẵn tinh tế.",
+   "variants": {
+    "instagram": "Đo thực tế kích thước xe đẩy 3 tầng trước thềm 1.1!\n\nKích thước chuẩn 43 x 30 x 81 cm, lọt thỏm gọn gàng vào mọi khe hẹp cạnh bàn làm việc hay đầu giường.\nKhung gỗ tự nhiên cùng khay MDF chống trầy chịu lực ~5kg/tầng, bánh xe 360° có khóa cố định cực êm.\nGiao đến tay lắp sẵn 100% từ Living Furniture, khui thùng là dùng ngay không tốn công lắp ráp.\n\nLưu lại ngay để đo góc nhà trước đợt sắm sửa 1.1 nhé!\n\n#livingfurniture #xeday3tang #xedaykhunggo #homedecorvietnam #goclamviec #nhadep #toigian #decorphongngu #noithatgo #sapxepnhacua",
+    "tiktok": "Giải đáp số đo xe đẩy 3 tầng khung gỗ Living Furniture: 43x30x81cm vừa khít khe hẹp, nhận hàng lắp sẵn 100% cực tiện! #livingfurniture #xeday3tang #decorphong #sale11"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent Facebook Group seeding post tailored specifically to the Vietnamese market. The tone ('Bác nào...', 'nhiều bác hỏi em...') is natural, authentic, and avoids sounding overly commercial. Providing precise measurements (43x30x81cm), practical ergonomic details (seated reach height, 30cm depth for narrow slots), and highlighting that it comes 100% pre-assembled directly addresses top purchase barriers for VN apartment dwellers. Note: No explicit percentage discount is present in the copy (respecting group anti-spam rules while capitalizing on 1.1 interest).",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-17",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6780,7 +6865,8 @@
    "format": "Reel 9:16",
    "theme": "New Year — Get Organized Month — Bathroom refresh · Calix",
    "sku": "CALIX",
-   "event": null
+   "event": null,
+   "post": "G-1230-TIpa"
   },
   {
    "id": "S-L-2026-12-30",
@@ -6790,7 +6876,8 @@
    "format": "Seeding",
    "theme": "1.1 — Hỏi đáp kích thước",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1230-FA64"
   },
   {
    "id": "S-G-2026-12-31",
