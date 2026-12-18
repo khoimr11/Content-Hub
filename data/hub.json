@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T03:22:28Z",
+  "updated": "2026-12-18T02:21:32Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-17 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-18 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5346,6 +5346,87 @@
    "created": "2026-12-17",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-1231-RE75",
+   "ch": "global",
+   "date": "2026-12-31",
+   "channel": "reddit",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "New Year — Get Organized Month — Hosting / bar cart",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V03-story.jpg"
+   ],
+   "hook": "Hosting in an apartment usually means choosing between food prep space and a drink station—counters simply run out of room.",
+   "title": "A simple way to set up an NYE drink station in under 17 inches of floor space (and repurpose it on Jan 1)",
+   "caption": "Hosting in an apartment usually means choosing between food prep space and a drink station—counters simply run out of room.\n\nTo keep our kitchen clear for hosting tonight, we staged a compact, vertical drink station instead of taking over the dining table or island:\n\n• Top tier: Everyday glassware, citrus garnishes, and a small ice bucket. The raised tray edges prevent stray condensation or citrus juice from rolling onto the floor.\n• Middle tier: Sparkling mixers, simple syrups, and clean napkins.\n• Bottom tier: Extra bottles, sparkling water cans, and spare glasses so guests don't need to dig through kitchen cabinets.\n\nThe real benefit of using a slim, mobile unit over a traditional heavy bar cart is versatility. When New Year's Day arrives tomorrow, this wipes clean in two minutes and rolls directly into a new role for January organization month—whether that's a dedicated coffee station, a bathroom caddy, or a desk-side organizer.\n\n*Transparency note: I work with Lignarc (this is our Vestra 3-Tier Rolling Cart in Natural Wood/White, built from a solid wood frame with scratch-resistant MDF trays, available on Amazon). We engineered it with two locking casters specifically so it stays rock solid while guests pour drinks.*\n\nHow do you handle drink stations when entertaining in smaller living spaces?\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "hashtags": "",
+   "alt": "Lignarc Vestra 3-tier solid wood rolling cart styled as an elegant New Year's Eve beverage and glassware station in a modern apartment.",
+   "cta": "How do you handle drink stations when entertaining in smaller living spaces?",
+   "brief": "CREATIVE BRIEF (In-House Team)\n- Insight: Khách hàng căn hộ nhỏ dịp New Year's Eve muốn mở tiệc nhưng bàn bếp quá hẹp; sau tiệc lại bước ngay vào tháng dọn dẹp 'Get Organized Month' nên họ chuộng đồ nội thất đa năng, không muốn mua xe đẩy bar cart cồng kềnh dùng 1 lần.\n- Hook: Biến góc 17-inch thành bar cart đêm giao thừa, sáng 1/1 đổi ngay công năng dọn dẹp.\n- 3 Xu hướng nội thất áp dụng: (1) Trạm Coffee & Matcha thu nhỏ giải phóng mặt bàn bếp; (2) Kệ Spa phòng tắm di động cho khăn cuộn và skincare; (3) Xe phụ 'Desk Sidekick' lưu trữ đồ công nghệ cạnh bàn làm việc.\n- Visual Direction: Tone màu ấm áp (warm, calm, design-led), ánh sáng chiều muộn/hoàng hôn chuyển sang đèn warm-white dịu mắt. Xe Lignarc Vestra (gỗ tự nhiên/trắng) giữ vai trò chủ đạo.\n- Shot List:\n  + Shot 1 (Góc toàn): Xe Vestra đặt cạnh bàn ăn, tầng 1 ly thủy tinh + bình rót, tầng 2 soda + syrup, tầng 3 khăn và nước đóng chai.\n  + Shot 2 (Cận cảnh): Bánh xe khóa (locking caster) click nhẹ, khay gỗ có gờ nâng giữ đồ an toàn.\n  + Shot 3 (Transition nhanh sang sáng hôm sau): Bỏ đồ tiệc, đặt hũ cà phê, máy xay cầm tay và tách sứ cho ngày 1/1.\n- On-Screen Text: 'Dec 31: Compact bar cart' -> 'Jan 1: Morning reset station'.",
+   "variants": {
+    "instagram": "Hosting tonight without sacrificing a single inch of kitchen counter space.\n\nTop shelf holds glasses and garnishes with raised lips to catch drips.\nMiddle holds your favorite mixers and seasonal syrups.\nBottom keeps backups stocked so guests never have to search your cabinets.\n\nLink in bio to bring the Vestra 3-Tier Cart home.\n\n#SmallSpaceLiving #ApartmentHosting #HomeOrganization #BarCartStyling #NewYearsPrep #MindfulLiving #DesignLed #LivingRoomStorage",
+    "tiktok": "From compact NYE drink station to your Jan 1 morning coffee reset in 30 seconds flat. Link in bio! #homeorganization #smallspaceliving #hostinghacks #cozyhome"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Solid execution tailored to Reddit's discerning culture. The title leads with high utility ('under 17 inches of floor space') and counters the single-use objection of bar carts by highlighting post-NYE utility for Get Organized Month. Crucially, the upfront disclosure ('Transparency note: I work with Lignarc...') prevents immediate backlash and mod bans while framing product features (locking casters, raised edges) organically through functional problem-solving. Strong CTA designed to stimulate genuine subreddit discussion.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-18",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-1231-SHsk",
+   "ch": "local",
+   "date": "2026-12-31",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok"
+   ],
+   "format": "Shopee Video",
+   "theme": "1.1 — Chọn màu trắng/xanh",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Đón năm mới 1.1 muốn F5 lại nhà: Nên chọn xe đẩy Trắng gỗ nhã nhặn hay Xanh rêu vintage độc lạ?",
+   "caption": "F5 góc nhỏ đón năm mới mà chưa biết chọn màu nào thì nghía qua 2 tone màu thực tế của xe đẩy 3 tầng khung gỗ Living Furniture nhé!\n\n🌿 Tone Trắng gỗ: Chuẩn vibe Hàn Quốc nhẹ nhàng, cực hợp làm xe bỉm sữa trong phòng ngủ hoặc trạm phụ cho góc Desk Setup nhỏ để bàn làm việc luôn ngăn nắp.\n☕ Tone Xanh rêu: Đậm chất retro ấm cúng, biến góc phòng thành quầy Home Cafe di động cực chill để nhâm nhi tách trà đầu năm.\n\nCả 2 đều có kích thước gọn gàng 43 × 30 × 81 cm, chịu lực ~5 kg/tầng, khay MDF chống trầy và bánh xe 360° có khoá tiện lợi. Đặc biệt mở hộp ra là dùng ngay vì xưởng đã lắp sẵn 100% rồi nha!\n\nBạn thuộc team Trắng gỗ hay Xanh rêu? Chạm góc trái xem giỏ hàng rinh ngay chiếc kệ đón 1.1 nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#livingfurniture #xeday3tang #decorphongngu #homecafe #goclamviec",
+   "alt": "So sánh xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ và Xanh rêu trong không gian nhà nhỏ đón 1.1",
+   "cta": "Bấm vào giỏ hàng Shopee Video để chọn màu xe đẩy bạn ưng ý nhất đón năm mới nhé!",
+   "brief": "Visual Direction: Video so sánh trực quan 2 màu (Trắng gỗ vs Xanh rêu), quay cận chất liệu và khả năng decor đa năng đón 1.1.\nShot list:\n- 0:00 - 0:03: Quay toàn cảnh hai chiếc xe đẩy Living Furniture đứng cạnh nhau (1 Trắng gỗ, 1 Xanh rêu) với text hook.\n- 0:03 - 0:07: Cận cảnh bản Trắng gỗ kê cạnh bàn học/nôi em bé, sắp xếp sách vở, sổ tay và tã sữa, bánh xe trượt mượt mà.\n- 0:07 - 0:11: Cận cảnh bản Xanh rêu setup làm quầy home cafe với bình pour-over, hũ cà phê, đẩy ra góc cửa sổ hứng nắng sớm.\n- 0:11 - 0:15: Cận cảnh chi tiết khung gỗ tự nhiên, bề mặt khay MDF chống trầy, gạt khóa bánh xe và nhấc xe khoe tính năng 'lắp sẵn 100% mở hộp dùng liền'.\nOn-screen text: 'F5 đón 1.1: Trắng gỗ hay Xanh rêu?', 'Lắp sẵn 100% - Khung gỗ tự nhiên', '43x30x81cm cực vừa vặn'.",
+   "variants": {
+    "tiktok": "Năm mới 1.1 F5 phòng nhỏ: Chọn xe đẩy Trắng gỗ hay Xanh rêu retro đây cả nhà? Xe Living Furniture lắp sẵn 100% nha! #livingfurniture #xeday3tang #homedecor #homecafe"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong Shopee Video concept with an effective A/B comparison hook ('Trắng gỗ vs Xanh rêu') tailored for the 1.1 New Year refresh campaign. The copy smartly anchors specific use cases (bỉm sữa/desk setup vs home cafe) and highlights key conversion drivers for VN furniture shoppers—especially 'lắp sẵn 100%' (pre-assembled). Note on Guardian issue: The '100%' in copy refers to assembly status ('lắp sẵn 100%'), not a promotional discount, making it compliant.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-18",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -5683,6 +5764,19 @@
    "aspect": "9:16",
    "kind": "video",
    "prompt": "A photorealistic vertical 9:16 lifestyle photo of a 3-tier wooden rolling cart by Living Furniture positioned neatly beside a cozy beige fabric sofa in a modern apartment living room. The cart measures 43x30x81 cm with a natural light wood frame, clean white MDF trays, and small black caster wheels. The top shelf holds a minimalist ceramic teapot and two teacups on a cork coaster. The middle shelf neatly stores two clear glass jars filled with cookies and nuts. The bottom shelf holds folded linen napkins and neatly stacked snack packs. Soft natural morning sunlight, clean wooden floor, cozy and festive New Year holiday atmosphere, realistic textures, no text or logos.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-1231-SHsk",
+   "ch": "local",
+   "title": "Đón năm mới 1.1 muốn F5 lại nhà: Nên chọn xe đẩy Trắng gỗ nhã nhặn hay Xanh rêu vintage độc lạ?",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A bright, photorealistic lifestyle photo of two matching 3-tier wooden rolling carts side-by-side in a cozy modern apartment. Dimensions 43x30x81 cm, natural solid wood frame with round smooth edges, 360-degree caster wheels. Left cart has clean white MDF trays styled with neatly stacked books, notebooks, and a neutral cream baby blanket. Right cart has rich moss green MDF trays styled as a home cafe station with a clear glass coffee carafe, ceramic mugs, and a small potted fern. Soft natural morning sunlight streaming from a sheer curtain window, cozy New Year aesthetic, clean composition.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -6887,7 +6981,8 @@
    "format": "Value post (seeding)",
    "theme": "New Year — Get Organized Month — Hosting / bar cart",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-1231-RE75"
   },
   {
    "id": "S-L-2026-12-31",
@@ -6897,7 +6992,8 @@
    "format": "Shopee Video",
    "theme": "1.1 — Chọn màu trắng/xanh",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-1231-SHsk"
   },
   {
    "id": "S-G-2027-01-01",
