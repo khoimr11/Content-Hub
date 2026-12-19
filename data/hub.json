@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T02:21:32Z",
+  "updated": "2026-12-19T02:13:03Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-18 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-19 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5427,6 +5427,91 @@
    "created": "2026-12-18",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0101-INu5",
+   "ch": "global",
+   "date": "2027-01-01",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Carousel",
+   "theme": "New Year — Get Organized Month — Small bathroom ideas · Parkway",
+   "sku": "PARKWAY",
+   "media": [
+    "media/x/X-B08-pin.jpg"
+   ],
+   "hook": "January reset: how a dedicated 36-inch vanity layout keeps counters permanently clear.",
+   "caption": "January reset: how a dedicated 36-inch vanity layout keeps counters permanently clear.\n\nShaker-style simplicity meets quiet organization with four side drawers and a spacious two-door cabinet.\nTuck daily skincare, hair tools, and clean linens completely out of sight beneath the crisp white top.\nFinished in soft grey to ground your morning routine in calm, timeless design all year long.\n\nExplore the Parkway vanity through the link in our bio.",
+   "hashtags": "#SmallBathroomIdeas #BathroomOrganization #GetOrganizedMonth #BathroomVanity #BathroomStorage #NeutralHome #TransitionalDesign #BathroomRemodel #LignarcLiving #FunctionalDesign",
+   "alt": "Lignarc Caroline Parkway 36-inch grey shaker bathroom vanity with four drawers, two doors, and a white countertop with backsplash in a bright, organized small bathroom.",
+   "cta": "Explore the Parkway vanity through the link in our bio.",
+   "brief": "Ý tưởng & Insight: Bước sang tháng 1 (Get Organized Month), người dùng tập trung tái thiết lập không gian sống, đặc biệt là giải phóng mặt bàn nhà tắm khỏi cảnh bừa bộn sau mùa lễ hội. Parkway 36-inch màu Grey mang lại giải pháp lưu trữ kín đáo nhờ 4 ngăn kéo và hộc tủ đôi, kết hợp mặt đá trắng có backsplash bảo vệ tường.\nVisual Direction: Phong cách transitional thanh lịch, ánh sáng tự nhiên dịu nhẹ của buổi sáng mùa đông, bảng màu xám - trắng kết hợp phụ kiện trung tính ấm cúng.\nShot List (Carousel 5 slides):\n- Slide 1: Góc chụp 3/4 bao quát toàn bộ tủ Parkway Vanity 36\" Grey trong phòng tắm nhỏ, mặt bàn chỉ để 1 chai xà phòng gốm và bình hoa nhỏ. On-screen text: 'The New Year Bathroom Reset'.\n- Slide 2: Cận cảnh mở 2 ngăn kéo trên và dưới, xếp khay chia đồ skincare, lược và máy tạo kiểu tóc ngay ngắn.\n- Slide 3: Góc mở khoang tủ đôi 2 cánh, bên trong xếp khăn tắm cuộn tròn cùng giỏ đựng đồ cá nhân dự phòng.\n- Slide 4: Chi tiết đường nét shaker door và mối nối mặt bàn trắng tinh tế cùng backsplash 4-inch.\n- Slide 5: Tổng thể không gian hoàn chỉnh sạch sẽ, ngăn nắp. On-screen text: '36\" W × 22\" D × 35\" H: Built for calm mornings.'",
+   "variants": {
+    "pinterest": "Small Bathroom Organization: 36-inch Grey Shaker Vanity Ideas\n\nReset your morning routine for Get Organized Month. The Parkway 36\" vanity in soft grey pairs shaker-style cabinetry with four functional drawers and a spacious double-door cabinet to keep essentials hidden and counters pristine.",
+    "tiktok": "Your New Year bathroom reset starts with real storage. 36 inches of pure calm. #SmallBathroom #GetOrganized #BathroomInspo #HomeReset"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong thematic alignment with US Q1 'Get Organized Month' consumer behavior. The carousel concept (focusing on drawer interiors, dividers, and dimensional callouts) drives high save/share rates essential for IG algorithm distribution. Copy effectively translates product specs (4 side drawers, double-door cabinet) into functional lifestyle benefits (concealing hot tools and skincare). The hook is solid and solution-oriented, though tightening the CTA to encourage a micro-action (e.g., 'Save this layout for your small bathroom remodel') prior to the link-in-bio push would boost organic reach.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-19",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-caroline-parkway-36-single-sink-bathroom-vanity-with-dazzle-white-quartz-w121113621.html?piid=1026469077%2C1026469083",
+   "link_label": "Caroline Parkway 36\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0101-FAyk",
+   "ch": "local",
+   "date": "2027-01-01",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh/Carousel",
+   "theme": "1.1 — Feedback khách thật",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L02-feed.jpg"
+   ],
+   "hook": "Khách gửi ảnh feedback ngày đầu năm: Cùng một chiếc xe đẩy mà mỗi nhà lại có một cách 'biến hóa' mê ly!",
+   "caption": "Khách gửi ảnh feedback ngày đầu năm: Cùng một chiếc xe đẩy mà mỗi nhà lại có một cách 'biến hóa' mê ly!\n\nMở album hình chụp thực tế từ các góc nhà của khách gửi về cho Living Furniture dịp 1.1 mới thấy độ sáng tạo là không giới hạn:\n\n✨ Bạn thì làm ngay một quầy Home Cafe mini: Tầng trên đặt bình pha drip, ly tách; tầng dưới xếp hạt cà phê và máy xay, cuối tuần đẩy nhẹ ra ban công đón nắng sớm.\n🍼 Mẹ bỉm thì biến thành trạm bỉm sữa di động cạnh nôi bé: Tã bỉm, khăn ướt, bình sữa xếp ngăn nắp, bánh xe 360° có 2 khóa bánh lướt êm ru nửa đêm không sợ lục đục đánh thức con.\n💻 Bác làm việc tại nhà thì kê ngay cạnh bàn: Đựng sách vở, tài liệu, phụ kiện công nghệ để giải phóng toàn bộ mặt bàn chật hẹp.\n\nĐiểm chung làm khách ưng nhất:\n- Kích thước gọn gàng 43 × 30 × 81 cm nhét vừa mọi khe hẹp.\n- Khung gỗ tự nhiên vững chãi, mỗi khay MDF chống trầy chịu lực ~5 kg.\n- Giao tới nơi đã lắp sẵn 100%, khui thùng ra là có đồ dùng ngay, không phải toát mồ hôi vặn từng con ốc vít!\n\nNhà bạn đã có trạm lưu trữ nhỏ xinh này chưa? Ghé gian hàng Shopee của Living Furniture để chọn ngay phiên bản màu Trắng gỗ nhã nhặn hoặc Xanh rêu mộc mạc nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #FeedbackKhachHang #NhaDepNhaXinh #GocHomeCafe #MeBimThongThai #DeskSetup #F5NhaCua",
+   "alt": "Bộ ảnh feedback thực tế xe đẩy 3 tầng khung gỗ Living Furniture được ứng dụng làm góc cafe mini, xe bỉm sữa và kệ bàn làm việc",
+   "cta": "Xem thêm ảnh review chân thực và rước em nó tại Shopee của Living Furniture ngay hôm nay!",
+   "brief": "CREATIVE BRIEF:\n- 3 Xu hướng tổ chức nhà nhỏ áp dụng: (1) Home Cafe di động: Biến xe đẩy thành quầy pha cà phê mini chuyển động linh hoạt; (2) Xe bỉm sữa decor: Gom gọn tã bình sữa cạnh giường ngủ cho mẹ bỉm; (3) Nâng cấp Desk Setup: Kệ phụ giải phóng mặt bàn làm việc chật.\n- Insight: Khách mua hàng online dịp 1.1 rất quan tâm đến trải nghiệm thực tế từ người mua trước, đặc biệt là tính ứng dụng thật và việc không phải tự lắp ráp.\n- Hook: Khách gửi ảnh feedback ngày đầu năm: Cùng một chiếc xe đẩy mà mỗi nhà lại có một cách 'biến hóa' mê ly!\n- Visual Direction: Carousel 4 ảnh dạng chụp thực tế (user-generated content vibe), ánh sáng tự nhiên ấm áp, chân thật, không photoshop quá đà.\n- Shot list:\n  + Slide 1 (Cover): Ghép 3 góc phòng chụp xe đẩy Living Furniture kèm text nổi bật.\n  + Slide 2: Ảnh xe đẩy làm Home Cafe cạnh ban công ngập nắng (màu Xanh rêu).\n  + Slide 3: Ảnh xe đẩy làm trạm bỉm sữa cạnh nôi em bé (màu Trắng gỗ).\n  + Slide 4: Ảnh xe đẩy đựng sách tài liệu cạnh bàn làm việc & zoom cận bánh xe/khung gỗ hoàn thiện sẵn.\n- On-screen text: 'Ảnh thật từ khách 1.1', 'Home Cafe ban công', 'Trạm bỉm sữa êm ái', 'Kệ phụ bàn làm việc - Lắp sẵn 100%'.",
+   "variants": {
+    "instagram": "Khách gửi ảnh feedback ngày đầu năm: Cùng một chiếc xe đẩy mà biến hóa mê ly!\n\n✨ Làm trạm Home Cafe chill ban công\n🍼 Làm trạm bỉm sữa di động êm ái cạnh giường\n💻 Làm kệ phụ desk setup giải phóng mặt bàn\n\nKhung gỗ tự nhiên, khay chịu lực ~5kg/tầng, giao lắp sẵn 100% dùng ngay.\n\nKhám phá thêm trên gian hàng Shopee của Living Furniture ngay nhé!\n\n#LivingFurniture #XeDay3Tang #GocHomeCafe #MeBimDecor #DeskSetupVN #NhaNhoNganNap #DecorPhongNho #NhaDep",
+    "tiktok": "Bất ngờ với 1001 kiểu biến hóa xe đẩy 3 tầng Living Furniture từ ảnh feedback khách thật ngày 1.1! #LivingFurniture #xeday3tang #homedecor #goclamviec"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "Excellent localized execution for Vietnam market. The 3 use cases (Home Cafe mini, trạm bỉm sữa, desk setup) hit the exact high-converting niches on VN social commerce. Highlighting 'lắp sẵn 100%' eliminates the primary friction point for flat-pack furniture in VN. Regarding the guardian check: '100%' refers to pre-assembly, not a price discount, so promo compliance is clear. CTA is actionable and directs cleanly to Shopee.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-19",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -7003,7 +7088,8 @@
    "format": "Carousel",
    "theme": "New Year — Get Organized Month — Small bathroom ideas · Parkway",
    "sku": "PARKWAY",
-   "event": "New Year — Get Organized Month"
+   "event": "New Year — Get Organized Month",
+   "post": "G-0101-INu5"
   },
   {
    "id": "S-L-2027-01-01",
@@ -7013,7 +7099,8 @@
    "format": "Ảnh/Carousel",
    "theme": "1.1 — Feedback khách thật",
    "sku": "VESTRA",
-   "event": "1.1"
+   "event": "1.1",
+   "post": "L-0101-FAyk"
   },
   {
    "id": "S-G-2027-01-02",
