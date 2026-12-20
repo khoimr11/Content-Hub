@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T02:13:03Z",
+  "updated": "2026-12-20T02:02:10Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-14"
   },
-  "lastRun": "2026-12-19 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-20 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5512,6 +5512,89 @@
    "created": "2026-12-19",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0102-PIc1",
+   "ch": "global",
+   "date": "2027-01-02",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x2",
+   "theme": "Craft & hobby cart",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V01-pin.jpg"
+   ],
+   "hook": "Roll your creative projects wherever the daylight hits best—without cluttering the dining table.",
+   "title": "Aesthetic Craft & Hobby Cart Organization | Solid Wood Rolling Cart",
+   "caption": "A dedicated craft cart keeps your yarn, sketchbooks, and art supplies organized and ready to roll wherever inspiration strikes. Built with a solid wood frame, scratch-resistant trays with raised edges, and smooth 360° casters. Arrives fully assembled right to your door. Discover the Lignarc Vestra cart on Amazon.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Keep creative supplies within reach without letting projects take over your living space. The Lignarc Vestra 3-Tier Rolling Cart features solid wood craftsmanship, deep-lip scratch-resistant trays, and 360° locking casters—arriving completely assembled. Perfect for art studios, knitting corners, and hobby spaces. Save this Pin for your small-space studio organization!",
+   "hashtags": "#CraftRoomOrganization #HobbyCart #StudioOrganization #ArtCart #CraftStorage #SmallSpaceLiving #WarmMinimalism #LignarcVestra",
+   "alt": "Lignarc Vestra 3-tier natural wood rolling cart styled as a craft caddy with watercolor supplies, sketchbooks, and yarn skeins beside a sunlit window.",
+   "cta": "Save this Pin to inspire your craft space reset.",
+   "brief": "Insight: Đầu tháng 1 là thời điểm người dùng bắt đầu các sở thích sáng tạo mới (đan len, vẽ màu nước, viết journal), nhưng căn hộ nhỏ dễ biến bàn ăn thành bãi chiến trường bừa bộn.\nVisual Direction: Phong cách Warm Japandi / Soft Minimalist. Ánh sáng xiên buổi sáng dịu nhẹ qua rèm linen, sàn gỗ tự nhiên, mood ấm cúng và sáng tạo.\nShot List (2 Pins):\n- Pin 1 (Full Studio Setup): Góc chụp 45 độ ngang tầm mắt, xe đẩy Vestra (Natural wood) đứng cạnh bàn vẽ và ghế bọc vải boucle. Tầng 1: ống gốm đựng cọ, hộp màu nước; Tầng 2: sổ tay bìa cứng và cuộn len màu be; Tầng 3: giỏ cói đựng dụng cụ cắt dán. On-screen text: 'The movable studio caddy'.\n- Pin 2 (Macro & Texture): Cận cảnh bàn tay nhẹ nhàng gạt bánh xe khóa (locking caster) và di chuyển xe về phía ánh sáng. Nhấn mạnh viền khay chống trượt đồ và kết cấu khung gỗ tự nhiên nguyên khối. On-screen text: 'Solid wood. Zero assembly.'",
+   "variants": {
+    "instagram": "Roll your creative flow wherever the morning light hits.\n\nKeep sketchbooks, yarn, and brushes organized on deep scratch-resistant trays.\nSolid wood frame with smooth 360° locking casters.\nArrives completely assembled so your hobby weekend starts immediately.\n\nTap the link in bio to explore the Vestra rolling cart on Amazon.\n\n#CraftOrganization #ArtStudioSpace #HobbyCart #CreativeStorage #StudioInspiration #WarmMinimalism #WoodRollingCart #SmallSpaceSolutions",
+    "tiktok": "Roll your creative projects right to the window ✨ Solid wood craft cart, zero assembly needed. #craftorganization #artstudio #hobbycart #cozystudio"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 94,
+    "notes": "Exceptional execution for US Pinterest. The hook tackles an exact, relatable friction point for craft hobbyists ('cluttering the dining table') while highlighting mobility and natural light. Key DTC US conversion drivers—'solid wood' and 'zero assembly'—directly differentiate this from ubiquitous cheap steel carts (e.g., IKEA Råskog). Visual brief and warm Japandi aesthetic fit Q1 Pinterest search trends perfectly.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-20",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0102-TI3d",
+   "ch": "local",
+   "date": "2027-01-02",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Video 9:16",
+   "theme": "Trước & sau",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Kỳ nghỉ lễ vừa xong, nhìn góc phòng bừa bộn ngập đồ mà 'chữa lành' hẳn sau màn biến hình này!",
+   "caption": "Góc bừa hóa góc chill sau 3s! Xe gỗ tự nhiên giao lắp sẵn, kéo đi đâu cũng tiện.\n#livingfurniture #xeday3tang #donnhacungtiktok #f5nhacua\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#livingfurniture #xeday3tang #donnhacungtiktok #f5nhacua",
+   "alt": "Video trước và sau khi dọn góc phòng bừa bộn bằng xe đẩy 3 tầng khung gỗ Living Furniture",
+   "cta": "F5 lại góc nhà ngăn nắp đón năm mới, ghé giỏ hàng Shopee Living Furniture chốt ngay chiếc xe lắp sẵn tiện lợi nhé!",
+   "brief": "Visual Direction: Video ngắn 9:16 tiết tấu nhanh, biến hình 'Trước & Sau' giải tỏa tâm lý bừa bộn ngày 2/1. \nShot list:\n- 0-2s: Cận cảnh góc phòng bừa bãi sau kỳ nghỉ (cốc trà, vỏ hộp, sách vở ngổn ngang). Text: 'Góc phòng ngày 2/1... bế tắc!'\n- 2-3s: Hiệu ứng chuyển cảnh (búng tay hoặc đẩy camera). Nhấc chiếc xe đẩy 3 tầng Living Furniture ra khỏi thùng carton nguyên vẹn (nhấn mạnh lắp sẵn 100%, không tốn công vặn ốc).\n- 3-6s: Tua nhanh xếp đồ thành trạm Home Cafe / Desk setup: khay trên để máy pha cafe & cốc, khay giữa để hộp trà bánh, tầng đáy xếp tạp chí. Cận cảnh bánh xe xoay 360 độ và thao tác gạt chốt khoá 2 bánh.\n- 6-8s: Toàn cảnh góc nhà bừng sáng, gọn gàng với xe đẩy màu Trắng gỗ nhỏ gọn (43x30cm). Text: 'Biến hình xong góc chill di động!'\n\n*3 xu hướng ứng dụng:\n1. Home Cafe di động: Gom trọn máy pha, ly tách thành quầy bar mini đẩy ra ban công đón nắng.\n2. Xe bỉm sữa decor: Xếp gọn tã, khăn, bình sữa hỗ trợ mẹ chăm bé linh hoạt trong phòng ngủ.\n3. Nâng cấp Desk Setup: Kê sát mép bàn làm việc làm kệ phụ đựng tài liệu, giải phóng mặt bàn.",
+   "variants": {
+    "instagram": "Kỳ nghỉ lễ vừa qua để lại cho bạn một góc phòng bừa bộn ngổn ngang?\n\nChỉ cần 3 giây biến hình là không gian lại tinh tươm như mới.\nKhung gỗ tự nhiên kèm khay MDF chống trầy, giao tới là dùng ngay vì lắp sẵn 100%.\nKích thước 43x30cm gọn gàng, bánh xe 360 độ khoá linh hoạt đẩy đi đâu cũng tiện.\n\nF5 góc phòng ngay đầu năm cùng Living Furniture bạn nhé!\n\n#livingfurniture #xeday3tang #xedaydanang #trangtrinhacua #f5phongngu #homeorganization #minimalisthome #decorphongtro #homecafe #goclamviec",
+    "pinterest": "Màn biến hình trước & sau cực đỉnh cho góc phòng nhỏ với xe đẩy 3 tầng khung gỗ Living Furniture. Kích thước 43x30x81cm nhỏ gọn, khung gỗ tự nhiên khay MDF chống trầy chịu lực 5kg/tầng, giao hàng lắp sẵn 100% mở thùng dùng ngay. Giải pháp hoàn hảo làm quầy home cafe, góc làm việc hoặc xe bỉm sữa gọn gàng."
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong execution tailored to the Vietnamese market. Emphasizing 'lắp sẵn 100%' directly tackles a primary purchase barrier for flat-pack furniture on Shopee/TikTok Shop VN. The 8-second visual brief with snappy before-and-after pacing aligns well with current TikTok retention mechanics. The post-holiday clean-up angle (Jan 2) creates immediate relevance. For future iterations, tighten the spoken hook text to be even more urgent and punchy (e.g., 'Góc bừa 3 nốt nhạc thành góc chill').",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-20",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
   }
  ],
  "studio": [
@@ -5862,6 +5945,19 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "A bright, photorealistic lifestyle photo of two matching 3-tier wooden rolling carts side-by-side in a cozy modern apartment. Dimensions 43x30x81 cm, natural solid wood frame with round smooth edges, 360-degree caster wheels. Left cart has clean white MDF trays styled with neatly stacked books, notebooks, and a neutral cream baby blanket. Right cart has rich moss green MDF trays styled as a home cafe station with a clear glass coffee carafe, ceramic mugs, and a small potted fern. Soft natural morning sunlight streaming from a sheer curtain window, cozy New Year aesthetic, clean composition.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0102-TI3d",
+   "ch": "local",
+   "title": "Kỳ nghỉ lễ vừa xong, nhìn góc phòng bừa bộn ngập đồ mà 'chữa lành' hẳn sau màn biến hình này!",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A photorealistic vertical 9:16 interior shot of a cozy aesthetic apartment corner. A neatly organized 3-tier rolling cart from Living Furniture with a solid natural wood frame and scratch-resistant white MDF shelves (43x30x81 cm) stands in a tight space beside a soft cream-colored wall. The top shelf features a minimalist coffee dripper set and a glass cup. The middle shelf holds neat white ceramic jars. The bottom shelf stores a few rolled neutral linen napkins and design magazines. Soft morning sunlight streams from an adjacent sheer curtain window, casting gentle shadows. Clean Scandinavian aesthetic, ultra-detailed textures of natural wood grain and matte trays, unbranded props, 8k resolution.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -7110,7 +7206,8 @@
    "format": "Pins x2",
    "theme": "Craft & hobby cart",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0102-PIc1"
   },
   {
    "id": "S-L-2027-01-02",
@@ -7120,7 +7217,8 @@
    "format": "Video 9:16",
    "theme": "Trước & sau",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0102-TI3d"
   },
   {
    "id": "S-G-2027-01-03",
