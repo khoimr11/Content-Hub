@@ -1,23 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-20T02:02:10Z",
+  "updated": "2026-12-21T02:15:22Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
   "trends": {
    "global": [
-    "Compact Coffee & Matcha Station: Free up kitchen counters by staging an espresso machine up top, syrups in the middle, and mugs below.",
-    "Mobile Bathroom Spa Caddy: Solve small-vanity storage by organizing daily skincare on top, rolled towels in the middle, and hair tools underneath.",
-    "WFH 'Desk Sidekick' Caddy: Keep micro-workspaces clutter-free by storing tech gear, chargers, and notebooks right beside the desk."
+    "Mobile Coffee Bar: Style the top shelf with a compact espresso maker and lower shelves with syrups, mugs, and beans.",
+    "Spa-Style Bathroom Caddy: Store rolled waffle towels, skincare essentials, and bath soaks to add warmth and functional storage to small bathrooms.",
+    "Biophilic Mobile Plant Stand: Arrange small houseplants, trailing vines, and misters across tiers to easily wheel them toward natural sunlight."
    ],
    "local": [
-    "Home Cafe di động: Biến kệ thành quầy pha cà phê mini phong cách Hàn Quốc, dễ dàng đẩy ra ban công hoặc phòng khách.",
-    "Xe bỉm sữa decor cho mẹ hiện đại: Sắp xếp tã, sữa và đồ chăm bé gọn gàng, kéo theo tiện lợi khắp phòng ngủ.",
-    "Nâng cấp góc Desk Setup nhỏ: Đặt cạnh bàn làm việc làm kệ phụ đựng sách vở, tài liệu và máy móc để giải phóng mặt bàn."
+    "Home Cafe di động: Biến xe đẩy thành quầy pha cà phê mini thẩm mỹ, tiết kiệm tối đa diện tích phòng khách nhỏ.",
+    "Xe bỉm sữa aesthetic: Sắp xếp tã, sữa, khăn ướt gọn gàng theo phong cách Hàn Quốc, dễ dàng kéo theo quanh phòng ngủ.",
+    "Trạm skincare/makeup mini: Giải pháp thay thế bàn trang điểm cồng kềnh, cực kỳ tiện lợi cho các bạn trẻ ở phòng trọ."
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-21"
   },
-  "lastRun": "2026-12-20 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-21 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5595,6 +5595,90 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-0103-FAio",
+   "ch": "global",
+   "date": "2027-01-03",
+   "channel": "facebook-group",
+   "also": [
+    "reddit",
+    "pinterest"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Size & fit guide · Calix-Float",
+   "sku": "CALIX-FLOAT",
+   "media": [
+    "media/x/X-B06-square.jpg"
+   ],
+   "hook": "Before you commit to a floating vanity for a compact bathroom, here is the exact sizing breakdown between 18, 24, and 30 inches.",
+   "title": "Floating Vanity Sizing Guide: 18 vs 24 vs 30 Inches for Small Bathrooms",
+   "caption": "Hey everyone! Disclosing upfront: I'm on the product design team at Lignarc. When planning a bathroom remodel, one of the trickiest decisions is balancing storage, sink size, and door clearance—especially when wall-mounting.\n\nHere is a quick visual and measurement guide based on our Calix floating vanity dimensions to help you map your layout:\n\n1. 18-Inch Width: Best for ultra-compact powder rooms or narrow half-baths (under 35 sq ft). The wall-hung clearance visually expands floor tile, and having an integrated side towel bar saves you from sacrificing limited drywall space for hardware.\n\n2. 24-Inch Width: The standard small-bath sweet spot. Ideal for apartment guest bathrooms or older home revamps where you need full daily washing functionality without blocking the swing radius of a shower door or entry door.\n\n3. 30-Inch Width: Best for full primary baths where you want usable counter landing area around the white ceramic sink for daily essentials, while the fluted front adds tactile depth without looking bulky.\n\nPro-tip when measuring: Always factor in 2.5 to 3 inches of side clearance for the integrated towel bar, and verify your wall studs and plumbing line heights before setting mounting brackets. Hope this helps anyone mapping out their renovation plans this season!\n\n🛒 Shop: https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-24-wall-mounted-single-vanity-w119497954.html?piid=1712794509",
+   "description": "Planning a bathroom renovation? Learn how to choose between 18-inch, 24-inch, and 30-inch floating vanities for powder rooms, guest baths, and primary suites. Sizing and layout tips for wall-mounted vanities.",
+   "hashtags": "#BathroomRemodel #BathroomDesign #SmallBathroomIdeas #VanitySizeGuide #FloatingVanity #HomeRenovation #InteriorDesignTips",
+   "alt": "Graphic layout showing three wall-mounted Calix floating vanities in 18-inch, 24-inch, and 30-inch widths in Light Oak, Dark Oak, and Black Oak finishes against neutral tiled bathroom walls.",
+   "cta": "Check your wall measurements, and save this guide for your upcoming remodel.",
+   "brief": "Visual Direction: Hướng dẫn kỹ thuật kết hợp decor thanh lịch, tối giản. Thiết kế định dạng carousel 4 slide hoặc ảnh ghép so sánh trực quan kích thước.\n- Slide 1 (Cover): Cả 3 kích thước 18\", 24\", 30\" của Calix Floating Vanity đặt cạnh nhau hoặc sơ đồ mặt bằng trực quan. On-screen text: 'Calix Floating Vanity: Size & Fit Guide'.\n- Slide 2: Bản 18\" (Light Oak) trong không gian powder room nhỏ, chỉ rõ kích thước và khoảng hở thanh treo khăn bên hông. On-screen text: '18\" Powder Room Fit: Maximize Floor Space'.\n- Slide 3: Bản 24\" (Dark Oak) trong phòng tắm tiêu chuẩn, minh họa bán kính mở cửa không bị vướng. On-screen text: '24\" Guest Bath: Balanced Everyday Clearance'.\n- Slide 4: Bản 30\" (Black Oak) trong master bath rộng hơn, làm nổi bật mặt chậu ceramic và không gian mặt bàn. On-screen text: '30\" Primary Suite: Elegant Proportion & Counter Landing'.",
+   "variants": {
+    "reddit": "Sizing breakdown for small bathroom floating vanities (18\" vs 24\" vs 30\")\n\nFull disclosure: I work on the design side at Lignarc. When helping people map out bathroom renovations, vanity width mistakes usually come down to two overlooked factors: door swing interference and side towel bar clearance.\n\nHere is how to pick between standard compact widths:\n\n- 18-inch: Designed for powder rooms and narrow half-baths. It keeps plumbing compact and lifts off the floor to expose tile, which makes tight quarters feel twice as open. The integrated side towel bar eliminates the need for separate wall-mounted rings.\n- 24-inch: Ideal for standard condo or secondary full baths. You get a comfortable wash basin size while retaining perimeter clearance for a wastebasket or narrow floor storage.\n- 30-inch: Works best in primary baths where you have a straight run of wall and want dedicated counter landing space for toiletries beside the ceramic sink.\n\nRule of thumb before mounting: Check your rough-in plumbing height (aim for 34–36 inches finished rim height) and leave at least 3 inches on the towel bar side so your hand doesn't graze the adjacent wall.",
+    "pinterest": "How to choose the right floating vanity size for your bathroom renovation. Compare 18-inch, 24-inch, and 30-inch widths featuring the Calix wall-mounted vanity with fluted wood fronts and integrated towel bars. Perfect layout inspiration for small bathrooms, powder rooms, and modern ensuites."
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent community-first approach for US renovation Facebook groups. Upfront disclosure of brand affiliation prevents mod bans, while the technical specificity (plumbing rough-in heights, 2.5-3 inch towel bar clearances, door swing radius) delivers high-utility value rather than generic DTC fluff. The Reddit and Pinterest variants are properly adapted to their respective platform cultures. To squeeze even more engagement, end the FB caption with a question prompting members to share their current powder room square footage or layout pain points.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-21",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-24-wall-mounted-single-vanity-w119497954.html?piid=1712794509",
+   "link_label": "Calix 24\" wall-mounted · Wayfair"
+  },
+  {
+   "id": "L-0103-SHxu",
+   "ch": "local",
+   "date": "2027-01-03",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Live/Video",
+   "theme": "Mẹo dọn nhà",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Mẹo dọn dẹp cho người lười: Thay vì đi cất từng món, mình gom hết vào một trạm di động kéo đi khắp nhà!",
+   "caption": "Mẹo dọn nhà siêu tốc cuối tuần cho ai lười đi lại nhiều: cứ gom hết đồ lặt vặt lên chiếc xe đẩy 3 tầng khung gỗ của Living Furniture này là xong! Xe kích thước 43 × 30 × 81 cm nhỏ gọn, khay MDF chống trầy để đồ thoải mái, chịu lực ~5kg mỗi tầng. Đặc biệt nhất là mở thùng ra dùng được ngay vì shop đã lắp sẵn 100%, có bánh xe xoay 360 độ kèm 2 bánh khóa cố định tiện cực kỳ. Nhà bác nào bừa bộn nghía ngay giỏ hàng góc trái nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #meodonnha #xeday3tang #xedaykhunggo #xedaydanang #donnhangondang #decorphongnho",
+   "alt": "Xe đẩy 3 tầng khung gỗ tự nhiên của Living Furniture màu Trắng gỗ được sắp xếp đồ đạc gọn gàng cạnh sofa phòng khách",
+   "cta": "Bấm vào góc trái màn hình để sắm ngay xe đẩy lắp sẵn về dọn nhà đón năm mới thật gọn gàng nhé!",
+   "brief": "Insight: Sau kỳ nghỉ, nhà cửa dễ rơi vào cảnh đồ đạc bừa bộn khắp các mặt phẳng, ngại nhất là việc đi dọn từng phòng hoặc phải lắp ráp đồ kệ phức tạp.\nVisual Direction: Nhịp dựng dứt khoát phong cách ASMR dọn dẹp, ánh sáng sáng sủa, ấm áp, tập trung vào công năng gom đồ tức thì.\nShot List:\n- Shot 1 (0-3s): Góc máy ngang sàn thấy đồ đạc vương vãi trên bàn trà, host đẩy xe 3 tầng Living Furniture lướt nhẹ vào khung hình.\n- Shot 2 (3-6s): Quay cảnh unbox nhấc nguyên chiếc xe hoàn chỉnh ra khỏi thùng giấy, text nổi bật 'Lắp sẵn 100%'.\n- Shot 3 (6-10s): Thao tác gom đồ theo tầng: Tầng dưới để sách và bình nước nặng, tầng giữa để mỹ phẩm/đồ skincare, tầng trên để ly tách và sổ tay; khay MDF sạch sẽ, chịu lực ~5kg/tầng.\n- Shot 4 (10-13s): Cận cảnh chân bánh xe xoay 360 độ cực êm, gạt chốt khóa bánh cố định vào góc tường hẹp.\n- Shot 5 (13-15s): Toàn cảnh phòng khách thoáng đãng, host vẫy tay chỉ xuống giỏ hàng Shopee.\nOn-screen text: 'Mẹo dọn nhà 3 phút' | 'Lắp sẵn 100% khui thùng dùng ngay' | 'Khung gỗ tự nhiên, chịu lực ~5kg/tầng'.",
+   "variants": {
+    "tiktok": "Mẹo dọn nhà siêu tốc cho hội lười: gom hết lên xe đẩy 3 tầng Living Furniture lắp sẵn 100%! #meodonnha #xeday3tang #livingfurniture #decorphong",
+    "instagram": "Mẹo dọn nhà siêu tốc cuối tuần không tốn sức:\n\nGom trọn đồ lặt vặt lên xe đẩy 3 tầng khung gỗ nhỏ gọn.\nBánh xe xoay 360° đẩy êm ru khắp phòng, khay MDF chịu lực ~5kg/tầng.\nGiao đến là dùng ngay vì Living Furniture đã lắp sẵn 100%!\n\nLưu lại ngay mẹo này và ghé Shopee sắm xe nhé!\n\n#LivingFurniture #meodonnha #xeday3tang #decorphongnho #nhadep #nghiendecor #homeliving #sapxepnhacua #noithatthongminh #xedaygo"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Excellent market-fit for Shopee Video Vietnam. The 'lắp sẵn 100%' (pre-assembled) angle directly targets the primary consumer friction point with flat-pack Shopee furniture, driving high conversion intent. Hook and visual pacing align seamlessly with high-retention ASMR cleaning trends. Guardian flag note: The post does NOT contain a price discount; the '100%' refers to pre-assembly ('lắp sẵn 100%'), which is safe and compliant, not a price promotion.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-21",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -5958,6 +6042,19 @@
    "aspect": "9:16",
    "kind": "video",
    "prompt": "A photorealistic vertical 9:16 interior shot of a cozy aesthetic apartment corner. A neatly organized 3-tier rolling cart from Living Furniture with a solid natural wood frame and scratch-resistant white MDF shelves (43x30x81 cm) stands in a tight space beside a soft cream-colored wall. The top shelf features a minimalist coffee dripper set and a glass cup. The middle shelf holds neat white ceramic jars. The bottom shelf stores a few rolled neutral linen napkins and design magazines. Soft morning sunlight streams from an adjacent sheer curtain window, casting gentle shadows. Clean Scandinavian aesthetic, ultra-detailed textures of natural wood grain and matte trays, unbranded props, 8k resolution.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0103-SHxu",
+   "ch": "local",
+   "title": "Mẹo dọn dẹp cho người lười: Thay vì đi cất từng món, mình gom hết vào một trạm di động kéo đi khắp nhà!",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A bright and cozy living room scene shot on eye-level. A 3-tier rolling cart featuring natural wood upright frames and white scratch-resistant MDF trays, sized 43x30x81 cm, with visible 360-degree wheels and brake locks. Top tray neatly holds a neutral ceramic mug and a small notebook; middle tray holds folded soft towels and small neutral toiletries; bottom tray holds a few heavy hardcover books. Soft morning natural light coming through a sheer curtain window, clean wooden floor, Scandinavian minimalist aesthetic, realistic interior photography, highly detailed, photorealistic.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -7228,7 +7325,8 @@
    "format": "Value post (seeding)",
    "theme": "Size & fit guide · Calix-Float",
    "sku": "CALIX-FLOAT",
-   "event": null
+   "event": null,
+   "post": "G-0103-FAio"
   },
   {
    "id": "S-L-2027-01-03",
@@ -7238,7 +7336,8 @@
    "format": "Live/Video",
    "theme": "Mẹo dọn nhà",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0103-SHxu"
   },
   {
    "id": "S-G-2027-01-04",
