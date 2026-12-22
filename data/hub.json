@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T02:15:22Z",
+  "updated": "2026-12-22T04:02:19Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-21"
   },
-  "lastRun": "2026-12-21 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-22 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -5679,6 +5679,91 @@
    "created": "2026-12-21",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0104-IN88",
+   "ch": "global",
+   "date": "2027-01-04",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Single image / carousel",
+   "theme": "Size & fit guide · Zena",
+   "sku": "ZENA",
+   "media": [
+    "media/x/X-B02-square.jpg"
+   ],
+   "hook": "Choosing your vanity size comes down to more than just your wall width.",
+   "caption": "Choosing your vanity size comes down to more than just your wall width.\n\nOur 36\" and 48\" single-basin layouts give compact baths clean breathing room paired with textured chevron door panels.\nStep up to 60\" or 72\" for dual undermount sinks anchored by three dedicated center drawers for effortless shared routines.\nEach footprint is topped with a resilient stone-look counter and matching backsplash in calm Light Oak or grounded Dark Oak.\n\nFind your perfect layout via the link in bio.",
+   "hashtags": "#bathroomvanity #bathroomdesign #sizeandfitguide #herringbonewood #bathroomremodel #naturalwoodvanity #warmminimalism #bathroomrenovation #doublevanity",
+   "alt": "Carousel graphic showing sizing diagrams and styled views of the Lignarc Zena vanity in Light Oak across 36-inch, 48-inch, 60-inch, and 72-inch dimensions.",
+   "cta": "Find your perfect layout via the link in bio.",
+   "brief": "Insight: Khách hàng thường bối rối giữa việc chọn vanity 1 lavabo (36\"/48\") hay cố nâng lên 2 lavabo (60\"/72\"), dẫn đến đo sai khoảng cách mở cửa và lối đi.\n\nVisual Direction: Phong cách Warm Minimalism, tone be sáng kết hợp gỗ sồi tự nhiên, ánh sáng ban ngày dịu nhẹ. Carousel 4 slide rõ ràng, đồ hoạ kích thước tối giản, thanh lịch.\n\nShot List:\n- Slide 1 (Cover): Cận cảnh góc nghiêng Zena Vanity (Light Oak), thể hiện vân gỗ chevron sắc nét và mặt đá stone-look có backsplash. Text: 'Zena Fit Guide: 36\" to 72\"'.\n- Slide 2: Graphic/render mô phỏng bản 36\" và 48\" (single sink). Đánh dấu rõ vị trí mở cánh tủ và khoảng hở tường phù hợp cho phòng tắm nhỏ/vừa.\n- Slide 3: Bản 60\" và 72\" (double sink), zoom vào 3 ngăn kéo ở giữa. Ghi chú luồng di chuyển cho 2 người dùng song song.\n- Slide 4: Bảng so sánh 2 màu hoàn thiện (Light Oak vs Dark Oak) cùng thông số chi tiết và gợi ý đo lường lối đi.\n\nOn-screen text: 'Single vs Double Sink', '3 Center Drawers on 60\" & 72\"', 'Chevron texture detail'.",
+   "variants": {
+    "pinterest": "Zena Bathroom Vanity Size & Fit Guide (36\", 48\", 60\", 72\") | Compare single-sink and double-sink layouts with chevron wood doors and stone-look tops.",
+    "tiktok": "Finding the right vanity size for your morning routine. Full breakdown of our 36\" to 72\" layouts at the link in bio. #vanitysize #bathroommakeover #woodvanity #homeupgrade"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 85,
+    "notes": "Solid, commercially grounded execution for US DTC home renovators. Sizing taxonomy (36/48/60/72-inch with single vs. dual basin splits) reflects exact US buyer behavior. The visual brief and carousel structure do the heavy lifting for high-ticket conversion. Minor critique: the caption hook could be punchier by directly calling out door swing or plumbing clearance mistakes before introducing product specs.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-22",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-zena-60-bathroom-vanity-with-statuario-countertop-w119459242.html?piid=939554784",
+   "link_label": "Zena 60\" Walnut · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0104-FAwd",
+   "ch": "local",
+   "date": "2027-01-04",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh 4:5",
+   "theme": "Đồ cho bé / mẹ bỉm",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L01-story.jpg"
+   ],
+   "hook": "Đêm hôm con quấy khóc đòi sữa, có chiếc 'trạm bỉm sữa di động' ngay cạnh giường mẹ mới thấy đỡ cực biết bao nhiêu!",
+   "caption": "Đêm hôm con quấy khóc đòi sữa, có chiếc 'trạm bỉm sữa di động' ngay cạnh giường mẹ mới thấy đỡ cực biết bao nhiêu!\n\nSau kỳ nghỉ lễ quay lại nhịp chăm bé, mẹ bỉm nào cũng thấu cảnh tối tăm vừa bế con vừa quờ quạng tìm khăn xô, núm ti, tã dán. Thay vì để đồ lộn xộn khắp đầu giường hay phải lục tục chạy ra ngoài lấy nước, gom gọn hết vào xe đẩy 3 tầng Living Furniture là nhẹ gánh hẳn:\n\n✨ Tầng 1 (trên cùng): Đặt máy hâm sữa, bình nước ấm, khăn khô đa năng tiện tay lấy ngay trong 3 giây.\n✨ Tầng 2: Ngăn chia bỉm tã, khăn ướt, kem hăm gọn gàng, vệ sinh.\n✨ Tầng 3: Xếp quần áo sơ sinh, chăn ủ thay dự phòng lúc nửa đêm.\n\nĐiểm cộng cưng nhất cho các mẹ bỉm:\n- Kích thước 43 × 30 × 81 cm nhỏ gọn, nép gọn vào khe cạnh nôi hoặc mép giường mà không choán lối đi.\n- Bánh xe 360° lướt êm ru không gây tiếng động làm bé giật mình, có sẵn 2 bánh khoá cố định an toàn tuyệt đối.\n- Khung gỗ tự nhiên vững chãi chịu lực ~5 kg/tầng, khay MDF chống trầy lau sạch vết sữa ố cực dễ.\n- Đặc biệt: Giao tới tay là đã lắp sẵn 100%, mẹ vừa sinh xong hay bố bận rộn khui thùng carton ra là dùng ngay, chẳng cần lỉnh kỉnh ốc vít!\n\nĐầu năm sắm một món đồ giúp việc chăm con thảnh thơi và thẩm mỹ hơn bao giờ hết, mẹ ghé Shopee tham khảo ngay nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #TramBimSua #DoDungChoBe #PhongNguChoBe #MeBimThongThai #NhaDepNhoGon",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ được setup làm trạm bỉm sữa aesthetic gọn gàng đặt cạnh nôi em bé trong phòng ngủ.",
+   "cta": "Mẹ ghé gian hàng Shopee của Living Furniture rinh ngay chiếc xe đẩy tiện lợi về để nhàn tênh chăm bé nha!",
+   "brief": "CREATIVE BRIEF:\n1. 3 Xu hướng bài trí nhà nhỏ / tổ chức không gian:\n- Xe bỉm sữa aesthetic: Sắp xếp đồ sơ sinh tinh tế theo phong cách Hàn Quốc, kéo linh hoạt từ phòng ngủ sang phòng khách.\n- Home Cafe di động: Tối ưu góc giải trí mini cho bố mẹ những phút thảnh thơi hiếm hoi.\n- Trạm skincare/makeup mini: Gom gọn đồ chăm sóc cá nhân cho mẹ bỉm cạnh giường ngủ mà không tốn diện tích bàn.\n2. Insight: Mẹ bỉm sau sinh rất kiệt sức về đêm khi phải bế con và tìm đồ lỉnh kỉnh. Cần một giải pháp trạm lưu trữ đồ bé cơ động, không ồn ào, không mất công lắp ráp.\n3. Visual direction: Phong cách warm nursery/aesthetic Hàn Quốc. Ánh sáng tự nhiên dịu nhẹ hoặc đèn ngủ vàng ấm, tạo cảm giác thư thái, sạch sẽ, an toàn.\n4. Shot list (Ảnh 4:5):\n- Góc chụp chính diện hơi nghiêng 45 độ: Xe đẩy 3 tầng Living Furniture (bản Trắng gỗ) đặt cạnh cũi em bé bằng gỗ mộc. Tầng 1 xếp bình sữa, khăn xô; tầng 2 khay đựng tã cuộn tròn; tầng 3 quần áo em bé.\n- Chi tiết cận cảnh: Bánh xe xoay êm ái có khoá chốt bên dưới sàn gỗ sáng màu.\n5. On-screen text: 'TRẠM BỈM SỮA 0 GIÂY LẮP RÁP - ĐỠ CỰC ĐÊM HÔM CHO MẸ BỈM'.",
+   "variants": {
+    "instagram": "Nửa đêm con khóc đòi ti, có 'trạm bỉm sữa' ngay mép giường là cứu cánh lớn nhất của mẹ 🍼\n\nXe đẩy 3 tầng khung gỗ Living Furniture giúp mẹ gom trọn bỉm, sữa, khăn xô vào 3 tầng ngăn nắp.\nBánh xe 360° êm ru không ồn, có 2 khoá an toàn và khay MDF chống trầy lau sạch thoáng.\nĐặc biệt lắp sẵn 100%, khui thùng là dùng ngay.\n\nGhé Shopee Living Furniture sắm góc bỉm sữa xinh xắn mẹ nha!\n\n#LivingFurniture #XeDay3Tang #MeBim #PhongEmBe #TramBimSua #DecorPhongNgu #DoChoBe #ToChucNhaCua",
+    "tiktok": "Trạm bỉm sữa di động cứu tinh cho mẹ bỉm đêm hôm: khung gỗ tự nhiên, bánh xe êm ru, giao tới lắp sẵn 100%! #LivingFurniture #xeday3tang #trambimsua #mebim"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent resonance with Vietnamese millennial/Gen Z mothers. The hook immediately targets a visceral nighttime pain point. Highlighting 'pre-assembled 100%' directly removes the major friction point of flat-pack furniture for exhausted postpartum parents. The tier-by-tier utility breakdown and silent-wheel feature address practical daily use, differentiating the solid wood frame from cheap plastic alternatives on Shopee. Note: '100%' refers to full assembly, not a discount.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-22",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -7347,7 +7432,8 @@
    "format": "Single image / carousel",
    "theme": "Size & fit guide · Zena",
    "sku": "ZENA",
-   "event": null
+   "event": null,
+   "post": "G-0104-IN88"
   },
   {
    "id": "S-L-2027-01-04",
@@ -7357,7 +7443,8 @@
    "format": "Ảnh 4:5",
    "theme": "Đồ cho bé / mẹ bỉm",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0104-FAwd"
   },
   {
    "id": "S-G-2027-01-05",
