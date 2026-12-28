@@ -1,23 +1,23 @@
 {
  "meta": {
-  "updated": "2026-12-23T03:34:32Z",
+  "updated": "2026-12-28T03:18:39Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
   "trends": {
    "global": [
-    "Mobile Coffee Bar: Style the top shelf with a compact espresso maker and lower shelves with syrups, mugs, and beans.",
-    "Spa-Style Bathroom Caddy: Store rolled waffle towels, skincare essentials, and bath soaks to add warmth and functional storage to small bathrooms.",
-    "Biophilic Mobile Plant Stand: Arrange small houseplants, trailing vines, and misters across tiers to easily wheel them toward natural sunlight."
+    "Mobile Coffee & Matcha Bar: Consolidate drinkware and syrups into a rollaway morning brew station for tight kitchens.",
+    "Compact WFH Companion: Keep work laptops, notebooks, and cables organized and easily rolled away after hours in shared spaces.",
+    "Rolling Plant & Propagation Hub: Maximize limited window light by wheeling your indoor herb and houseplant collection throughout the day."
    ],
    "local": [
-    "Home Cafe di động: Biến xe đẩy thành quầy pha cà phê mini thẩm mỹ, tiết kiệm tối đa diện tích phòng khách nhỏ.",
-    "Xe bỉm sữa aesthetic: Sắp xếp tã, sữa, khăn ướt gọn gàng theo phong cách Hàn Quốc, dễ dàng kéo theo quanh phòng ngủ.",
-    "Trạm skincare/makeup mini: Giải pháp thay thế bàn trang điểm cồng kềnh, cực kỳ tiện lợi cho các bạn trẻ ở phòng trọ."
+    "Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.",
+    "Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.",
+    "Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn."
    ],
-   "at": "2026-12-21"
+   "at": "2026-12-28"
   },
-  "lastRun": "2026-12-23 · 0 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-28 · 8 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -5764,6 +5764,336 @@
    "created": "2026-12-22",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0105-PI35",
+   "ch": "global",
+   "date": "2027-01-05",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x3 (2:3)",
+   "theme": "Customer Q&A (dimensions)",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V04-pin.jpg"
+   ],
+   "hook": "Wondering if it actually fits that awkward 12-inch gap beside your counter?",
+   "title": "Small Space Storage: Exact Dimensions of the Lignarc Vestra Rolling Cart",
+   "caption": "Will it fit your space? Here is the exact breakdown for the Lignarc Vestra 3-Tier Rolling Cart: 16.9\" W × 11.9\" D × 31.9\" H. With a depth under 12 inches, it slides cleanly into tight pantry gaps, narrow bathroom corners, and bedside spaces. Solid wood frame, scratch-resistant trays holding ~11 lbs per tier, and zero assembly needed.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Wondering if the Lignarc Vestra 3-Tier Rolling Cart will fit your space? Here is the exact dimension breakdown: 16.9\" W × 11.9\" D × 31.9\" H. Designed with an ultra-slim 11.9-inch depth to tuck neatly into tight kitchen gaps, small bathroom corners, or beside a compact work-from-home desk. Crafted with a solid wood frame, scratch-resistant MDF trays with protective raised edges (~11 lb capacity per tier), and smooth 360° casters (2 locking). Arrives fully assembled out of the box. Available in Natural wood and White on Amazon (ASIN: B0HJQQ3MY4).",
+   "hashtags": "#smallspaceliving #apartmentorganization #rollingcart #kitchenstorage #homestorageideas #storagesolutions #organizationtips #wfhorganization",
+   "alt": "Infographic style lifestyle photo showing the natural wood Lignarc Vestra 3-Tier Rolling Cart with dimensional callouts indicating 16.9 inches width, 11.9 inches depth, and 31.9 inches height tucked into a modern kitchen nook.",
+   "cta": "Tap to check full dimensions and shop the Vestra cart on Amazon.",
+   "brief": "Ý tưởng & Định hướng hình ảnh:\n- Mục tiêu: Trả lời câu hỏi phổ biến của khách hàng về kích thước ('Liệu có vừa góc hẹp nhà tôi không?') dưới dạng bộ 3 Pin Pinterest (tỉ lệ 2:3) kết hợp lifestyle và overlay thông số đồ hoạ tinh tế.\n- Xu hướng tích hợp: (1) Mobile Coffee & Matcha Bar (tận dụng độ sâu 11.9\" kẹp vào khe bếp nhỏ), (2) Compact WFH Companion (chiều cao 31.9\" vừa tầm tay mặt bàn làm việc), (3) Rolling Plant & Propagation Hub (dễ di chuyển đón nắng).\n\nShot List (Bộ 3 Pins):\n- Pin 1 (Hero Q&A - Kích thước tổng thể): Ảnh xe đẩy Vestra bản Natural Wood đặt cạnh đảo bếp/khe tủ bếp. Text overlay tối giản, đường line chỉ rõ: Rộng 16.9\" | Sâu 11.9\" | Cao 31.9\". Callout: 'Arrives fully assembled'.\n- Pin 2 (Sức chứa & Khay đồ): Cận cảnh khay tầng 2 và 3, hiển thị các vật dụng pha chế/sách vở. Text overlay: 'Khay MDF chống trầy có gờ giữ đồ | Tải trọng ~11 lb/tầng'.\n- Pin 3 (Góc làm việc WFH / Đa năng): Xe đẩy màu White đặt cạnh bàn làm việc nhỏ, để laptop và sổ tay, bánh xe 360° có chốt khoá. Text overlay: 'Lướt êm 360° - 2 bánh khoá cố định'.\n\nOn-screen text: 'Customer Q&A: Will it fit?', '16.9\" W × 11.9\" D × 31.9\" H', 'Zero assembly required'. Tone màu: Ấm áp, gỗ tự nhiên, ánh sáng ban ngày trong trẻo.",
+   "variants": {
+    "instagram": "Wondering if it actually fits that awkward 12-inch gap beside your counter?\n\n16.9\" W × 11.9\" D × 31.9\" H.\nSolid wood frame with scratch-resistant trays holding ~11 lbs per tier.\nArrives fully assembled—just wheel it into place.\n\nFind your fit via link in bio.\n\n#smallspacestorage #apartmentorganization #rollingcart #kitchenorganization #homeorganizationideas #storagedesign #functionaldesign #organizationhacks",
+    "tiktok": "Customer Q&A: exact cart dimensions! 16.9\" W × 11.9\" D × 31.9\" H. Under 12\" depth fits anywhere. Arrives fully assembled! #smallspaces #organization #homestorage #kitchenhacks"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Solid Pinterest execution for US DTC home goods. The hook zeroes in on a high-intent pain point ('awkward 12-inch gap beside your counter'), which aligns perfectly with Pinterest search behavior around small-space problem-solving. Strong feature-to-benefit translation (11.9-inch depth, zero assembly, weight capacity). The brief's visual overlay direction (infographic lines, dimensional callouts, warm Japandi/Scandi styling) matches native Pinterest save-and-click drivers. Minor optimization: The Pinterest description mentions 'ASIN: B0HJQQ3MY4', which is clunky and non-clickable metadata on Pinterest—keep the CTA strictly focused on outbound click to Amazon rather than displaying raw ASIN strings in public copy.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0105-TIlc",
+   "ch": "local",
+   "date": "2027-01-05",
+   "channel": "tiktok",
+   "also": [
+    "instagram"
+   ],
+   "format": "Video 9:16",
+   "theme": "Bếp chung cư gọn",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Bếp chung cư nhỏ tí mà lọ gia vị chiếm hết chỗ nấu nướng, xử lý sao cho thoáng mắt?",
+   "caption": "Bếp chung cư nhỏ mà gia vị chiếm hết mặt bàn, gom gọn lên xe đẩy Living Furniture là thoáng ngay!\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#bepchungcu #xedaydanang #livingfurniture #meonhabep",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture chứa gia vị gọn gàng trong góc bếp chung cư",
+   "cta": "Bấm vào giỏ hàng Shopee bên dưới để giải phóng mặt bếp ngay nhé!",
+   "brief": "Visual Direction: Video 9:16 phong cách ASMR/vlog thực tế, nhịp điệu dứt khoát mang lại cảm giác thỏa mãn (satisfying organization).\n\nShot list:\n- Shot 1 (0-2s): Góc quay cận mặt bàn bếp chung cư chật chội, đầy chai lọ mắm muối khiến người nấu loay hoay không có chỗ đặt thớt.\n- Shot 2 (2-5s): Đẩy xe 3 tầng Living Furniture (bản Trắng gỗ) từ góc hẹp 43cm ra, quay cận bánh xe 360° xoay mượt và thao tác gạt chốt khóa bánh cố định.\n- Shot 3 (5-9s): Thao tác chuyển đồ từ mặt bếp sang xe đẩy (âm thanh ASMR cộc cạch dễ chịu): Tầng trên để gia vị thường dùng; tầng giữa đặt hũ đồ khô, gia vị dự phòng; tầng dưới xếp khăn lau bếp và khay đựng hành tỏi. Nhấn mạnh khay MDF chống trầy và khung gỗ tự nhiên chịu lực ~5kg/tầng.\n- Shot 4 (9-12s): Toàn cảnh mặt bàn bếp trống trải, sạch bóng. Xe đẩy nép gọn cạnh tủ bếp, mở thùng là dùng ngay vì lắp sẵn 100%.\n\nOn-screen text:\n- Bếp chật không có chỗ nấu?\n- Gom hết gia vị vào xe đẩy 3 tầng\n- Khung gỗ tự nhiên - Lắp sẵn 100%\n- Mặt bếp rộng thênh thang!",
+   "variants": {
+    "instagram": "Bếp chung cư nhỏ không sợ thiếu chỗ, chỉ sợ chưa biết cách giải phóng mặt bàn!\n\nGom trọn chai lọ gia vị, hũ đồ khô lên xe đẩy 3 tầng Living Furniture để trả lại mặt bếp phẳng phiu nấu nướng thảnh thơi.\nKích thước 43x30cm nép gọn vào mọi góc kẹp, khung gỗ tự nhiên bền đẹp, khay MDF chống trầy chịu lực ~5kg mỗi tầng.\nBánh xe 360° kèm 2 khóa cố định linh hoạt di chuyển, mở thùng là dùng liền tay không tốn công lắp ráp.\n\nNhắn tin hoặc ghé gian hàng Shopee của Living Furniture để sắm ngay chiếc xe đẩy tiện ích này nhé!\n\n#bepchungcu #nhabepgon #livingfurniture #xedaykhunggo #xeday3tang #trangtrinhacua #meovatnhabep #toigianhoakhonggian"
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent localized execution for TikTok VN. The pain point (cramped condo kitchen counter) hits urban millennials directly. Visual brief leverages the high-performing ASMR/organization trend with a tight 12-second pacing and strong before/after contrast. Highlighting 'lắp sẵn 100%' and specific dimensions (43cm) eliminates key friction points for Vietnamese shoppers. CTA is clear and conversion-focused.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.7-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-0106-TIzp",
+   "ch": "global",
+   "date": "2027-01-06",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest_title"
+   ],
+   "format": "Reel 9:16",
+   "theme": "Material close-up · Calix-Float",
+   "sku": "CALIX-FLOAT",
+   "media": [],
+   "hook": "The tactile finish your morning routine has been missing.",
+   "caption": "Feel the warm texture of rich fluted wood. The Calix Floating Vanity elevates small bathrooms effortlessly. Link in bio!",
+   "hashtags": "#floatingvanity #flutedwood #bathroomdecor #modernhome",
+   "alt": "Extreme close-up shot of the fluted wood front and smooth white ceramic sink of the Lignarc Calix Floating Vanity in Light Oak.",
+   "cta": "Tap the link in bio to shop the Calix Floating Vanity.",
+   "brief": "BRIEF SÁNG TẠO - MATERIAL CLOSE-UP (CALIX-FLOAT)\n\n1. Insight: Người chủ nhà hiện đại tìm kiếm sự tinh tế và cảm giác thư thái từ chất liệu tự nhiên để biến phòng tắm nhỏ thành không gian thư giãn chuẩn spa.\n2. Hook: 'The tactile finish your morning routine has been missing.'\n3. Visual Direction: Cận cảnh (macro) ánh sáng ấm tự nhiên, tập trung vào kết cấu gỗ lam sóng (fluted front) và bề mặt chậu sứ trắng ceramic láng mịn.\n4. Shot List:\n- Shot 1 (0-2s): Macro glide lướt mượt qua đường rãnh gỗ fluted màu Light Oak.\n- Shot 2 (2-4s): Nón tay lướt nhẹ qua bề mặt vân gỗ, thể hiện rõ cảm giác chân thực của vật liệu.\n- Shot 3 (4-6s): Chuyển cảnh sang độ bóng mịn của chậu sứ ceramic trắng và thanh treo khăn kim loại tích hợp bên hông.\n- Shot 4 (6-8s): Góc máy lùi nhẹ ra xa lộ diện thiết kế tủ treo tường Calix (24 inch) gọn gàng, thanh thoát.\n5. On-screen Text: 'Fluted wood detail. Smooth ceramic sink. Elevated small-space living.'",
+   "variants": {
+    "instagram": "The tactile finish your morning routine has been missing.\n\nRich fluted wood details.\nSleek white ceramic sink.\nSpace-saving wall-mounted design.\n\nTap the link in bio to find your perfect fit in 18\", 24\", or 30\".\n\n#floatingvanity #flutedwood #bathroomdesign #smallspacesolutions #lignarc #powderroom #homeinterior #bathroomrenovation #modernvanity #minimalisthome",
+    "pinterest_title": "Tactile Fluted Wood Floating Vanity for Small Bathrooms | Lignarc Calix"
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 86,
+    "notes": "Strong trend alignment with current US HomeTok aesthetics (fluted wood, tactile ASMR, small bathroom solutions). The shot list and image prompt provide clear, high-converting visual direction. The hook is solid, though slightly editorial for TikTok—making the visual/audio ASMR element front and center in the first 2 seconds will ensure maximum retention.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-24-wall-mounted-single-vanity-w119497954.html?piid=1712794509",
+   "link_label": "Calix 24\" wall-mounted · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0106-FA9a",
+   "ch": "local",
+   "date": "2027-01-06",
+   "channel": "facebook-group",
+   "also": [
+    "tiktok",
+    "reddit"
+   ],
+   "format": "Seeding",
+   "theme": "Phòng trọ sinh viên",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L01-square.jpg"
+   ],
+   "hook": "Ở trọ phòng hẹp mà chủ nhà không cho khoan tường, sách vở đồ đạc tràn ra cả giường thì sắp xếp sao cho ngăn nắp?",
+   "caption": "Góc chia sẻ cho team ở trọ phòng nhỏ 🏠\n\nỞ trọ diện tích khiêm tốn mà bàn học vừa phải để laptop, vừa chất đống sách vở với ly tách thì cực kỳ bí bách. Muốn làm kệ treo tường thì chủ nhà lại không cho khoan đục.\n\nMình mới giải phóng không gian thành công nhờ chiếc xe đẩy 3 tầng khung gỗ của Living Furniture, ngoi lên chia sẻ kinh nghiệm cho các bạn sinh viên:\n- Ưu điểm lớn nhất là hàng giao đến đã lắp sẵn 100%, bóc thùng ra là xài luôn chứ không cần mày mò vặn ốc đục đẽo.\n- Kích thước gọn gàng 43 × 30 × 81 cm, chỉ chiếm đúng một ô gạch nhỏ sát mép bàn.\n- Khung gỗ tự nhiên cứng cáp kết hợp khay MDF chống trầy. Mỗi tầng chịu tải ~5 kg nên thoải mái xếp sách vở, tài liệu hay đồ trang điểm.\n- Bánh xe 360° có 2 bánh khoá cố định, ngày học thì đẩy sát bàn, tối kéo về cạnh giường nằm đọc sách siêu tiện.\n\nMình chọn màu Trắng gỗ nhìn căn phòng sáng hẳn ra (hãng còn có màu Xanh rêu nữa). Bạn nào đang tìm giải pháp cơi nới phòng trọ thì tham khảo thử nhen!\n\nLink sản phẩm mình để dưới phần bình luận cho ai cần nè.\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#phongtrosinhvien #meodonnha #livingfurniture #xeday3tang #decorphongtro #toiuukhonggian #xe_day_khung_go #reviewphongtro",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đặt cạnh bàn học trong phòng trọ sinh viên gọn gàng",
+   "cta": "Link sản phẩm mình để dưới phần bình luận cho ai cần tham khảo nhé!",
+   "brief": "INSIGHT: Sinh viên ở trọ phòng hẹp (10-15m²) thường thiếu không gian lưu trữ nhưng không được phép khoan tường và ngại lắp ráp phức tạp.\nHOOK: Chiếc kệ di động 'cứu cánh' góc học tập phòng trọ không cần khoan đục.\nVISUAL DIRECTION: Tông màu ấm áp, sáng sủa chuẩn phong cách phòng trọ Gen Z nhã nhặn. Quay góc quay cận thực tế từ lúc mở thùng carton đến khi xếp đồ lên xe.\nSHOT LIST:\n- Shot 1 (0-3s): Góc bàn học chật chội, sách vở ngổn ngang.\n- Shot 2 (3-6s): Mở thùng carton khui ngay xe đẩy 3 tầng Living Furniture (nhấn mạnh lắp sẵn 100%).\n- Shot 3 (6-10s): Đẩy nhẹ xe vào khoảng hẹp 43cm cạnh bàn, xếp sách vở (~5kg/tầng) và đồ cá nhân lên khay MDF chống trầy.\n- Shot 4 (10-15s): Thao tác khoá bánh xe cố định và đẩy xe nhẹ nhàng sang cạnh giường ngủ.\nON-SCREEN TEXT: Giải pháp giải phóng góc học tập phòng trọ · Xe đẩy khung gỗ Living Furniture (Lắp sẵn 100%).\n\n3 TRENDS NỔI NỔI CHO XE ĐẨY KHUNG GỖ:\n1. Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.\n2. Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.\n3. Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn.",
+   "variants": {
+    "tiktok": "Phòng trọ 12m² không cho khoan tường thì cơi nới kiểu gì? Xe đẩy 3 tầng khung gỗ Living Furniture lắp sẵn 100% cực tiện! #decorphongtro #livingfurniture #xeday3tang #meodonnha",
+    "reddit": "Chia sẻ giải pháp cơi nới góc học tập cho sinh viên ở trọ (không cần khoan tường)\n\nPhòng trọ mình khá nhỏ, bàn học chật ních nên mình dùng chiếc xe đẩy 3 tầng khung gỗ của Living Furniture để làm kệ phụ. Kích thước 43 x 30 x 81 cm đặt vừa khít khe hở cạnh bàn, chịu tải khoảng 5kg/tầng đủ đựng đống giáo trình và laptop. Điểm cộng lớn là giao đến đã lắp sẵn 100%, bánh xe 360 độ kéo đi kéo lại rất nhẹ. Bạn nào ở trọ phòng hẹp có thể tham khảo mẹo này để giữ phòng gọn gàng."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Xử lý insight vô cùng xuất sắc và gãi đúng chỗ ngứa của sinh viên ở trọ VN: phòng nhỏ, chủ nhà cấm khoan tường, và sợ khâu lắp ráp phức tạp. Điểm cộng lớn nhất là đưa được USP 'lắp sẵn 100%' vào bài để xóa bỏ rào cản mua hàng. Giọng văn tự nhiên đúng chuẩn seeding FB Group năng động, CTA dẫn link dưới bình luận chuẩn bài. Rất đáng duyệt.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0107-REj4",
+   "ch": "global",
+   "date": "2027-01-07",
+   "channel": "reddit",
+   "also": [
+    "instagram"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "UGC / creator repost",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V03-square.jpg"
+   ],
+   "hook": "How a simple 12-inch rollaway cart solved our daily 'dining table turns into WFH desk' headache.",
+   "title": "A simple trick for reclaiming your dining table at 5 PM when WFH in a small apartment (featuring the Lignarc Vestra cart)",
+   "caption": "Living in a studio or smaller space usually means your dining table doubles as your office desk. By 5 PM, packing up laptop chargers, notebooks, and monitors into drawers or tote bags gets exhausting fast.\n\nWe shifted to a mobile WFH setup using a compact 3-tier rolling cart (specifically the Lignarc Vestra in Natural Wood/White, measuring 16.9\" W × 11.9\" D × 31.9\" H). Here is how we structured it for quick daily transitions:\n\n1. Top Tier: Active items—laptop, notepad, and daily mug.\n2. Middle Tier: Planner, tech accessories, and headphones tucked into small felt organizers.\n3. Bottom Tier: Power strip, larger cables, and reference books.\n\nBecause the frame uses 360° casters (with two locking wheels to keep it steady while working), we can literally wheel the entire office into a closet or unused corner when dinner starts. The solid wood frame and scratch-resistant MDF trays with raised edges keep things from sliding off during rollaway. Plus, it arrives fully assembled, which is a major win for quick setups.\n\nHere are 3 small-space trends this approach works great for:\n- Compact WFH Companion: Keep work gear organized and rolled out of sight after hours.\n- Mobile Coffee & Matcha Bar: Consolidate drinkware and syrups into a rollaway morning brew station for tight kitchens.\n- Rolling Plant Hub: Maximize light by wheeling indoor plants across rooms throughout the day.\n\nFull disclosure: We work with Lignarc, but this physical boundary trick has genuinely restored our evening unwind routine.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "hashtags": "",
+   "alt": "A white and natural solid wood 3-tier rolling cart neatly organizing a WFH laptop, notebooks, and cables beside a wooden dining table in a bright apartment.",
+   "cta": "If you're struggling to create physical boundaries between work and home in a tight layout, try turning your gear mobile.",
+   "brief": "TỔNG QUAN YÊU CẦU CHO CREATIVE TEAM (IN-HOUSE):\n- Insight: Người làm việc tại nhà (WFH) trong căn hộ nhỏ luôn gặp khó khăn khi thu dọn thiết bị làm việc trên bàn ăn vào cuối ngày.\n- Visual Hook: Cảnh chuyển đổi tức thì từ bàn ăn bộn bề đồ công nghệ sang mặt bàn trống hoàn toàn chỉ bằng cách thu gọn vào xe đẩy và đẩy đi.\n- Phong cách hình ảnh: Ấm áp, gọn gàng, ánh sáng tự nhiên dịu nhẹ (Japandi / Scandinavian style).\n- Shot List:\n  1. (0-2s) Close-up: Đóng nắp laptop, xếp sổ tay và tai nghe vào khay trên của xe đẩy Lignarc Vestra.\n  2. (2-4s) Medium shot: Góc quay cho thấy xe đẩy (khung gỗ tự nhiên, khay MDF trắng có gờ nhấc cao) đứng cạnh bàn ăn.\n  3. (4-6s) Full shot: Đẩy nhẹ xe đẩy bằng bánh xe 360° cất vào góc phòng, khóa 2 bánh xe lại. Bàn ăn lập tức sẵn sàng cho bữa tối.\n- Text trên màn hình: '5 PM WFH reset: Roll your desk away in 10 seconds.'",
+   "variants": {
+    "instagram": "Clear the dining table at 5 PM without carrying five separate armfuls of work gear.\n\n- Dedicated 3-tier storage for laptops, cables, and notebooks\n- Solid wood frame with scratch-resistant trays and raised edges\n- Smooth 360° casters that glide out of sight instantly\n\nCreate your ideal WFH rollaway station. Link in bio."
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "Excellent Reddit-native execution. The problem-solution angle (WFH dining table reset at 5 PM) hits the exact pain point for US apartment dwellers. Providing full disclosure at the end aligns perfectly with Reddit etiquette and prevents native ad backlash. The soft CTA and versatile secondary use cases (coffee station, plant hub) add genuine value. To optimize even further, consider dropping the brand name from the post title to make it feel 100% organic, leaving product identification to the body text or comments.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0107-SH7m",
+   "ch": "local",
+   "date": "2027-01-07",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Shopee Video",
+   "theme": "Không cần lắp ráp",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Trải nghiệm mua đồ decor sướng nhất đời: Khui thùng ra là xài liền, không tốn lấy 1 giây vặn ốc hay mò sơ đồ lắp ráp!",
+   "caption": "Trải nghiệm mua đồ decor sướng nhất đời: Khui thùng ra là xài liền, không tốn lấy 1 giây vặn ốc hay mò sơ đồ lắp ráp!\n\nXe đẩy 3 tầng khung gỗ nhà Living Furniture được giao đến tay bạn đã lắp sẵn 100%, không lo xước tay hay thiếu dụng cụ. Khung gỗ tự nhiên chắc chắn, khay MDF chống trầy chịu lực 5kg/tầng, bánh xe 360° có khóa cố định cực mượt.\n\nĐẩy làm góc cafe, kệ bỉm sữa hay kệ bàn làm việc đều xinh đỉnh!\n\n👉 Bấm vào giỏ hàng Shopee Video để sắm ngay chiếc xe đẩy siêu tiện này nhé!\n\n#LivingFurniture #xeday3tang #xedaykhunggo #khongcanlaprap #decorphong #shopeevideo\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #xeday3tang #xedaykhunggo #khongcanlaprap #decorphong #shopeevideo #dodecor #xedaydanang",
+   "alt": "Xe đẩy 3 tầng khung gỗ tự nhiên Living Furniture màu Trắng gỗ được khui ra từ thùng carton nguyên chiếc lắp sẵn 100%",
+   "cta": "Bấm vào giỏ hàng Shopee Video bên góc trái để rinh ngay xe đẩy nguyên khối về nhà!",
+   "brief": "CREATIVE BRIEF (Shopee Video - Theme: Không cần lắp ráp)\n\n1. 3 Content Trends ứng dụng:\n- Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.\n- Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.\n- Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn.\n\n2. Insight: Khách hàng mua đồ nội thất online rất ngại khâu tự vặn ốc, rắc rối sơ đồ lắp ráp, dễ làm trầy xước đồ hoặc thiếu dụng cụ.\n3. Visual Direction: Tone màu sáng, tự nhiên, nhịp dựng nhanh gọn (fast-cut) thể hiện sự sung sướng khi 'unbox là dùng ngay'.\n4. Shot List:\n- Scene 1 (0-3s): Unbox thùng hàng carton to, nhấc nguyên chiếc xe đẩy 3 tầng khung gỗ (màu Trắng gỗ) ra ngoài hoàn chỉnh. Không cần tô vít, không bộ ốc rời.\n- Scene 2 (3-6s): Zoom cận khung gỗ tự nhiên vững chãi, khay MDF chống trầy xước. Búng tay nhẹ một cái, đẩy xe xoay 360° mượt mà.\n- Scene 3 (6-10s): Biến hóa nhanh trong 3 nốt nhạc: Xếp máy pha cafe + ly tách (Trend Home Cafe) -> Xếp bỉm sữa (Trend Mẹ bỉm) -> Xếp sách vở bàn làm việc.\n- Scene 4 (10-15s): Khóa 2 bánh xe cố định chắc chắn cạnh bàn. Tay chỉ vào giỏ hàng góc trái màn hình Shopee Video.\n5. On-screen Text: 'Khui thùng dùng luôn 100%' · 'Khung gỗ tự nhiên - Chịu tải 5kg/tầng' · 'Bánh xe 360° có khóa' · 'Sắm ngay trên Shopee Video'",
+   "variants": {
+    "tiktok": "Nỗi ám ảnh mua kệ về ngồi vặn ốc 2 tiếng chính thức khép lại! Khui thùng là xài ngay chiếc xe đẩy 3 tầng khung gỗ này nè 🪵✨ #LivingFurniture #xeday3tang #decorphong #homedecor",
+    "instagram": "Khui thùng dùng ngay - Không tốn 1 giây lắp ráp! 🪵✨\n\nXe đẩy 3 tầng khung gỗ Living Furniture giao nguyên chiếc 100%:\n- Khung gỗ tự nhiên + khay MDF chống trầy (chịu lực ~5kg/tầng)\n- Bánh xe 360° linh hoạt có khóa an toàn\n- Tiết kiệm diện tích với kích thước 43 × 30 × 81 cm\n\n👇 Nhấp link ở bio để chốt đơn trên Shopee nha!\n\n#LivingFurniture #xeday3tang #xedaykhunggo #homedecor #decortoithieu #noithattienloi #dodecor #unboxing #roomdecor #homeorganization"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Excellent execution tailored specifically for Vietnamese Shopee Video users. Hit a sharp, relatable pain point (hate assembling flat-pack furniture) with a clear visual hook ('unbox and use immediately'). The brief's 15-second shot list leverages high-performing short-form video trends (Home Cafe, Bỉm sữa, Workstation), and the CTA correctly references the Shopee Video bottom-left shopping cart. Note: Ensure creator voice emphasizes '100% pre-assembled' clearly in voiceover to prevent customers from confusing '100%' with a price discount.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0108-INzx",
+   "ch": "global",
+   "date": "2027-01-08",
+   "channel": "instagram",
+   "also": [
+    "tiktok",
+    "pinterest"
+   ],
+   "format": "Carousel",
+   "theme": "Double-sink couple routine · Zena",
+   "sku": "ZENA",
+   "media": [
+    "media/x/X-B02-story.jpg"
+   ],
+   "hook": "Shared bathroom, zero morning collisions: how 60 inches of dedicated space changed our routine.",
+   "caption": "Shared bathroom, zero morning collisions: how 60 inches of dedicated space changed our routine.\n\nBuilt with dual sinks and warm herringbone door panels, the Zena Vanity creates an effortless balance for two.\nThree spacious center drawers keep daily essentials completely separated yet easily within reach.\nThe stone-look top with matching backsplash brings a serene, elevated feel to every shared morning.\n\nTap the link in bio to shop the Zena collection on Wayfair under Ebern Designs.",
+   "hashtags": "#BathroomDesign #DoubleVanity #HomeDesign #BathroomInspo #InteriorStyling #CouplesRoutine #BathroomStorage #ModernOrganic #Lignarc #WayfairFinds",
+   "alt": "A 60-inch Light Oak double-sink Zena bathroom vanity featuring textured chevron door panels and a stone-look top in a bright modern bathroom.",
+   "cta": "Tap the link in bio to shop the Zena collection on Wayfair.",
+   "brief": "Carousel 4 ảnh dành cho Instagram:\n- Slide 1: Go góc rộng toàn cảnh phòng tắm sáng mỏng. Cặp đôi đứng chuẩn bị buổi sáng 2 bên 2 bồn rửa của tủ Zena 60 inch màu Light Oak. On-screen text: 'His side, her side, zero morning chaos.'\n- Slide 2: Near close-up mở 3 ngăn kéo trung tâm, cho thấy các ngăn đựng đồ chăm sóc da/cạo râu ngăn nắp. On-screen text: 'Three center drawers for total boundary harmony.'\n- Slide 3: Close-up chi tiết họa tiết gỗ herringbone (chevron) trên cánh tủ và bề mặt vân đá stone-look kèm backsplash. On-screen text: 'Warm herringbone texture meets serene stone-look surfaces.'\n- Slide 4: Góc chụp trung cảnh thấy hình ảnh phản chiếu cặp đôi mỉm cười qua gương, không gian gọn gàng ấm cúng. On-screen text: 'Design-led utility for seamless shared routines.'",
+   "variants": {
+    "tiktok": "Shared routines without the morning chaos. Upgrade to the 60-inch double-sink Zena vanity. #BathroomDesign #HomeOrganization #DoubleVanity #Lignarc",
+    "pinterest": "Double Sink Bathroom Vanity Layout for Couples | Zena Collection"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Excellent execution for the US DTC home market. The hook effectively targets a universal couple pain point ('zero morning collisions') while grounding it in product specs ('60 inches'). The 4-slide visual carousel strategy builds a clear narrative from broad routine to fine tactile details (herringbone, stone top), which drives high engagement on Instagram. Mentioning the exact channel to buy ('Wayfair under Ebern Designs') directly addresses US search and conversion behavior.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-zena-60-bathroom-vanity-with-statuario-countertop-w119459242.html?piid=939554784",
+   "link_label": "Zena 60\" Walnut · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0108-FAbi",
+   "ch": "local",
+   "date": "2027-01-08",
+   "channel": "facebook",
+   "also": [
+    "tiktok",
+    "reddit"
+   ],
+   "format": "Ảnh/Carousel",
+   "theme": "Sale giữa tháng — Góc làm việc",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L04-story.jpg"
+   ],
+   "hook": "Mỗi lần ngồi vào bàn làm việc là thấy ngột ngạt vì đống tài liệu, dây sạc với ly nước chiếm hết chỗ?",
+   "caption": "Mỗi lần ngồi vào bàn làm việc là thấy ngột ngạt vì đống tài liệu, dây sạc với ly nước chiếm hết chỗ?\n\nGiải phóng tối đa không gian làm việc chỉ bằng một thao tác đẩy nhẹ chiếc xe 3 tầng Living Furniture ngay sát mép bàn!\n\n✨ Kích thước gọn gàng 43 × 30 × 81 cm, vừa vặn chèn vào góc trống bên cạnh bàn học/làm việc.\n✨ Khung gỗ tự nhiên vững chãi kết hợp khay MDF chống trầy, chịu tải ~5 kg/tầng thoải mái để sách vở, máy in nhỏ hay đồ decor.\n✨ Bánh xe xoay 360° có 2 bánh khóa cố định, đẩy kéo nhẹ nhàng khi cần di chuyển.\n✨ Tiết kiệm thời gian tuyệt đối: Sản phẩm giao tới nơi đã lắp sẵn 100%, khui thùng ra là xài ngay!\n\nĐợt Sale giữa tháng này trên Shopee, sắm ngay chiếc kệ phụ di động màu Trắng gỗ nhã nhặn hoặc Xanh rêu độc đáo để F5 lại nguồn cảm hứng làm việc nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #GocLamViec #SaleGiuaThang #ShopeeVN #DecorPhongLamViec #NoiThatThongMinh #NhaGonGang",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đặt cạnh bàn làm việc gọn gàng",
+   "cta": "Săn deal Sale giữa tháng tại gian hàng Living Furniture trên Shopee ngay hôm nay!",
+   "brief": "INSIGHT: Góc làm việc nhỏ hẹp dễ bị bừa bộn bởi nhiều phụ kiện, tài liệu khiến không gian ngột ngạt, giảm tập trung.\nHOOK: Mỗi lần ngồi vào bàn làm việc là thấy ngột ngạt vì đống tài liệu, dây sạc với ly nước chiếm hết chỗ?\nVISUAL DIRECTION: Phong cách Minimalist hiện đại, ánh sáng ban ngày tự nhiên dịu mát chiếu qua cửa sổ vào góc làm việc ngăn nắp.\nSHOT LIST (CAROUSEL 4 ÂNH):\n- Ảnh 1 (Cover): Toàn cảnh góc làm việc thoáng đãng, chiếc xe đẩy 3 tầng màu Trắng gỗ đặt ngay cạnh chân bàn.\n- Ảnh 2: Cận cảnh các tầng kệ chứa laptop, tai nghe, sổ tay ngăn nắp, giải phóng mặt bàn.\n- Ảnh 3: Cận cảnh bánh xe 360° linh hoạt có 2 chốt khóa an toàn.\n- Ảnh 4: Góc chụp khay MDF chống trầy và khung gỗ tự nhiên chắc chắn, thể hiện tính năng khui thùng dùng liền (lắp sẵn 100%).\nON-SCREEN TEXT:\n- Ảnh 1: Biến góc làm việc chật chội thành tối giản trong 30 giây!\n- Ảnh 2: Thêm 3 tầng lưu trữ – Mặt bàn luôn thoáng rộng\n- Ảnh 3: Bánh xe 360° linh hoạt có chốt khóa\n- Ảnh 4: Lắp sẵn 100% – Mua về xài ngay!",
+   "variants": {
+    "tiktok": "Biến góc làm việc chật chội thành tối giản với xe đẩy 3 tầng khung gỗ Living Furniture! Lắp sẵn 100%, săn Sale giữa tháng Shopee ngay! #LivingFurniture #GocLamViec #XeDay3Tang #ShopeeVN",
+    "reddit": "Góc làm việc nhỏ chật chội thì thêm một chiếc kệ phụ di động sát mép bàn là chân chân lý luôn các bác ạ. Mình vừa sắm chiếc xe đẩy 3 tầng khung gỗ của Living Furniture (kích thước 43 × 30 × 81 cm, chịu lực ~5 kg/tầng, khay MDF chống trầy). Thích nhất là shop giao tới đã lắp sẵn 100%, chỉ việc khui thùng ra dùng luôn không cần loay hoay vặn ốc. Bánh xe xoay 360° đẩy đi đẩy lại rất tiện. Đợt này Shopee đang có Sale giữa tháng, bác nào cần giải phóng mặt bàn làm việc thì lên tìm gian chính hãng của Living Furniture tham khảo thử nhé."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 91,
+    "notes": "Strong execution tailored for the Vietnamese market. The hook addresses an immediate, relatable pain point (cluttered home office desk). Highlights key conversion drivers in VN market—specifically the '100% pre-assembled' feature which significantly lowers purchase friction. Excellent carousel structure, visual brief, and clear platform-specific CTA (Shopee Mid-Month Sale).",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-28",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6140,6 +6470,45 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "A bright and cozy living room scene shot on eye-level. A 3-tier rolling cart featuring natural wood upright frames and white scratch-resistant MDF trays, sized 43x30x81 cm, with visible 360-degree wheels and brake locks. Top tray neatly holds a neutral ceramic mug and a small notebook; middle tray holds folded soft towels and small neutral toiletries; bottom tray holds a few heavy hardcover books. Soft morning natural light coming through a sheer curtain window, clean wooden floor, Scandinavian minimalist aesthetic, realistic interior photography, highly detailed, photorealistic.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0105-TIlc",
+   "ch": "local",
+   "title": "Bếp chung cư nhỏ tí mà lọ gia vị chiếm hết chỗ nấu nướng, xử lý sao cho thoáng mắt?",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A photorealistic bright compact modern Scandinavian condo kitchen. Standing neatly beside a light-colored kitchen counter and a refrigerator is an exact 3-tier wooden rolling cart (natural solid wood frame, clean white MDF trays, 43 x 30 x 81 cm, small caster wheels). The top shelf holds glass spice jars with wooden lids and olive oil bottles. The middle shelf holds ceramic storage canisters. The bottom shelf holds neatly folded neutral linen kitchen towels. Bright daylight streaming in, clean uncluttered countertops in the background, cozy minimalist lifestyle aesthetic, high detail, photorealistic.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-G-0106-TIzp",
+   "ch": "global",
+   "title": "The tactile finish your morning routine has been missing.",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A cinematic macro close-up photo of the Calix Floating Vanity in Light Oak. The shot captures the warm natural texture of the vertical fluted wood front panels in sharp focus. Sunlight gently grazes the textured ridges and spills onto a seamless white ceramic sink above. A clean white textured hand towel rests on the sleek side towel bar. Warm, calm, high-end design aesthetic, architectural home digest photography style, photorealistic.",
+   "refs": [
+    "media/ref/float24-black.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0107-SH7m",
+   "ch": "local",
+   "title": "Trải nghiệm mua đồ decor sướng nhất đời: Khui thùng ra là xài liền, không tốn lấy 1 giây vặn ốc hay mò sơ đồ lắp ráp!",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A clean, photorealistic lifestyle photo of a 3-tier rolling utility cart with a natural light wood frame and smooth white MDF tray shelves (size around 43x30x81 cm). The cart is being pulled straight out of a large opened cardboard shipping box in a brightly lit modern Scandinavian living room with wooden flooring. No loose screws or tools around, emphasizing ready-to-use condition. Soft natural light, aesthetic home setup, warm atmospheric cozy tones, shot on 35mm lens, high resolution.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -7454,7 +7823,8 @@
    "format": "Pins x3 (2:3)",
    "theme": "Customer Q&A (dimensions)",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0105-PI35"
   },
   {
    "id": "S-L-2027-01-05",
@@ -7464,7 +7834,8 @@
    "format": "Video 9:16",
    "theme": "Bếp chung cư gọn",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0105-TIlc"
   },
   {
    "id": "S-G-2027-01-06",
@@ -7474,7 +7845,8 @@
    "format": "Reel 9:16",
    "theme": "Material close-up · Calix-Float",
    "sku": "CALIX-FLOAT",
-   "event": null
+   "event": null,
+   "post": "G-0106-TIzp"
   },
   {
    "id": "S-L-2027-01-06",
@@ -7484,7 +7856,8 @@
    "format": "Seeding",
    "theme": "Phòng trọ sinh viên",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0106-FA9a"
   },
   {
    "id": "S-G-2027-01-07",
@@ -7494,7 +7867,8 @@
    "format": "Value post (seeding)",
    "theme": "UGC / creator repost",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0107-REj4"
   },
   {
    "id": "S-L-2027-01-07",
@@ -7504,7 +7878,8 @@
    "format": "Shopee Video",
    "theme": "Không cần lắp ráp",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0107-SH7m"
   },
   {
    "id": "S-G-2027-01-08",
@@ -7514,7 +7889,8 @@
    "format": "Carousel",
    "theme": "Double-sink couple routine · Zena",
    "sku": "ZENA",
-   "event": null
+   "event": null,
+   "post": "G-0108-INzx"
   },
   {
    "id": "S-L-2027-01-08",
@@ -7524,7 +7900,8 @@
    "format": "Ảnh/Carousel",
    "theme": "Sale giữa tháng — Góc làm việc",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0108-FAbi"
   },
   {
    "id": "S-G-2027-01-09",
