@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-28T03:18:39Z",
+  "updated": "2026-12-29T05:06:10Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-28"
   },
-  "lastRun": "2026-12-28 · 8 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-29 · 6 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -6094,6 +6094,256 @@
    "created": "2026-12-28",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0109-PItz",
+   "ch": "global",
+   "date": "2027-01-09",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x2",
+   "theme": "Small-space hack",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V03-pin.jpg"
+   ],
+   "hook": "Transform a tight apartment corner into a fully functional mobile matcha and coffee bar.",
+   "title": "Small Space Kitchen Hack: Mobile Coffee & Matcha Rolling Cart Bar",
+   "caption": "Small kitchen counters don't have to limit your morning routine. The Lignarc Vestra 3-Tier Rolling Cart creates a dedicated brew station without taking up permanent counter space. Built with a solid wood frame, scratch-resistant trays with raised edges, and smooth 360° casters (2 locking), it rolls effortlessly wherever you need it. Plus, it arrives fully assembled right out of the box.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Maximize tight apartment kitchen space with the Lignarc Vestra 3-Tier Rolling Cart. Perfect as a mobile coffee bar, compact WFH organizer, or plant stand. Features a solid wood frame, scratch-resistant trays with raised edges, and 360° casters. Fully assembled. Available on Amazon.",
+   "hashtags": "#smallspacehacks #kitchenorganization #coffeestation #matchabar #rollingcart #lignarc #homeorganization #apartmentdecor #woodencart #organizationideas",
+   "alt": "Lignarc Vestra natural wood 3-tier rolling cart styled as a mobile coffee and matcha station in a bright minimalist apartment kitchen.",
+   "cta": "Save this pin for your small-space organization setup, or click the link to shop on Amazon.",
+   "brief": "Ý tưởng & Hướng dẫn hình ảnh cho Pins x2 (Chủ đề: Small-space hack):\n\n3 xu hướng ứng dụng cho xe đẩy 3 tầng Lignarc Vestra:\n1. Mobile Coffee & Matcha Bar: Gom gọn dụng cụ pha chế, hũ trà/cà phê vào một trạm di động cho căn bếp hẹp.\n2. Compact WFH Companion: Lưu trữ laptop, sổ tay, cáp sạc và dễ dàng đẩy cất sau giờ làm việc.\n3. Rolling Plant Hub: Đẩy chậu cây cảnh/thảo mộc di chuyển theo luồng ánh sáng mặt trời trong ngày.\n\nHướng dẫn quay/chụp cho team creative (Tiếng Việt):\n- Pin 1 (Coffee Bar Hack): Cảnh góc rộng và cận cảnh xe đẩy Lignarc Vestra (màu Natural Wood). Tầng 1 đặt bình đun/pha cà phê, tầng 2 xếp hũ đựng matcha và mút đánh trà, tầng 3 xếp ly sứ. Bối cảnh bếp căn hộ nhỏ tràn ngập ánh sáng tự nhiên.\n- Pin 2 (WFH & Flex Storage): Góc quay ngang hông thể hiện thao tác kéo đẩy xe mượt mà nhờ bánh xe 360 độ từ góc bếp sang bàn làm việc.\n- Phong cách: Ấm áp, thư thái, chuẩn nhận diện Lignarc (warm, calm, design-led). Tông màu gỗ tự nhiên và mdf trắng sạch sẽ.",
+   "variants": {
+    "instagram": "Small kitchen counters running out of room? ☕✨\n\nRoll your morning brew station anywhere with the Lignarc Vestra 3-Tier Cart.\nSolid wood frame with scratch-resistant trays.\nArrives 100% fully assembled.\n360° casters with 2 locking wheels.\n\nTap the link in bio to bring calm order to your space.",
+    "tiktok": "Small kitchen hack: turn 17 inches of space into a rollaway matcha & coffee bar ☕✨ Solid wood & fully assembled! Link in bio. #smallspacehacks #coffeestation #lignarc #homeorganization"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Strong Pinterest strategy tailored for US DTC home goods. The hook effectively leverages trending visual themes (matcha and coffee bars) paired with high-intent keywords for Pinterest SEO ('small space kitchen hack'). Highlights 'fully assembled' right upfront, which is a key conversion driver for US furniture buyers. Excellent dual CTA combining saves (algorithm boost) and outbound clicks to Amazon. Image prompt matches high-performing aesthetic standards.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0109-TI4q",
+   "ch": "local",
+   "date": "2027-01-09",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "reddit"
+   ],
+   "format": "Video 9:16",
+   "theme": "Sale giữa tháng — Góc cà phê ban công",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Chỉ cần đúng một ô gạch ngoài ban công là có ngay quán cafe chill ngắm trời mây!",
+   "caption": "Tận dụng đợt Sale giữa tháng sắm ngay xe đẩy 3 tầng khung gỗ Living Furniture. Đặt máy pha, ly tách đẩy thẳng ra ban công chill liền. Khui thùng dùng ngay, lắp sẵn 100%!\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#xeđẩy3tầng #livingfurniture #goccafebancong #salegiuathang",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture biến ban công thành quầy cà phê di động tiện lợi",
+   "cta": "Lướt Shopee săn deal Sale giữa tháng gom ngay chiếc xe đẩy đa năng này nha!",
+   "brief": "BRIEF CONTENT & SHOT LIST (Video 9:16):\n\n1. Insight: Dân sống ở nhà nhỏ/chung cư rất thích ngồi chill ban công nhưng ngại mỗi lần pha cafe phải bưng bê ly tách, hũ đường lặt vặt ra vào nhiều lần.\n2. Visual Direction: Màu sắc ấm áp, sáng tự nhiên ban mai. Không gian ban công gọn gàng, xanh mát.\n3. Shot List:\n- Scene 1 (0-2s): Hook - Quay toàn cảnh góc ban công ngập nắng, chiếc xe đẩy 3 tầng khung gỗ (màu Trắng gỗ) biến thành quầy cafe mini gọn đẹp.\n- Scene 2 (2-5s): Cận cảnh khui thùng carton - Nhấn mạnh tính năng giao tới nơi lắp sẵn 100%, không cần vặn ốc hay mò sơ đồ.\n- Scene 3 (5-8s): Sắp xếp đồ cafe - Tầng trên để ấm pha/máy mini, tầng giữa xếp ly sứ & hũ cà phê, tầng dưới cùng đựng khăn lau & chậu cây nhỏ. Cận cảnh khay MDF chống trầy và khung gỗ tự nhiên chắc chắn (~5kg/tầng).\n- Scene 4 (8-11s): Thao tác đẩy xe từ phòng bếp ra ban công cực nhẹ nhàng nhờ bánh xe 360°, ấn nhẹ khóa 2 bánh xe giúp xe đứng vững ngoài ban công.\n- Scene 5 (11-15s): Rót cà phê chill ngắm cảnh + Text overlay CTA săn deal Sale giữa tháng trên Shopee.\n\n3 TRENDS NỔI BẬT ÁP DỤNG:\n1. Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.\n2. Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.\n3. Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn.",
+   "variants": {
+    "instagram": "Biến ban công nhỏ thành góc cà phê chill đợt Sale giữa tháng này cực dễ!\n\nChiếc xe đẩy 3 tầng khung gỗ tự nhiên giúp gom trọn đồ pha chế gọn gàng.\nKhay MDF chống trầy, bánh xe 360° đẩy nhẹ nhàng từ bếp ra ban công.\nĐặc biệt hàng giao đến đã lắp sẵn 100%, khui thùng là dùng ngay!\n\nSắm ngay chiếc xe đẩy Living Furniture trên Shopee đợt Sale giữa tháng này nhé!\n\n#livingfurniture #xeday3tang #goccafebancong #khunggotunhien #salegiuathang #trangtrinhacua #tiendichonha #homedecor",
+    "reddit": "Chia sẻ kinh nghiệm làm góc cà phê chill ngoài ban công chung cư mà không cần đóng kệ cố định. Mình dùng chiếc xe đẩy 3 tầng khung gỗ của Living Furniture (kích thước khoảng 43x30x81cm). Tầng trên để bình pha cafe, tầng giữa để ly tách và tầng dưới để hũ cà phê với khăn lau. Loại này khung gỗ tự nhiên khá chắc, khay MDF dễ lau chùi mà bánh xe xoay 360° có khóa cố định nên đẩy ra ban công rất êm. Đợt này đang có đợt Sale giữa tháng trên Shopee, bác nào thích góc decor di động gọn nhà thì tham khảo thử."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Thiết kế nội dung cực kỳ xuất sắc cho thị trường Việt Nam. Hook 'Chỉ cần đúng một ô gạch' đánh trúng tâm lý không gian nhỏ/chung cư của giới trẻ urban VN. Pain point 'lắp sẵn 100%' giải quyết rào cản mua đồ gỗ tự lắp ráp. Brief video 9:16 chi tiết, chuyển đổi cao qua Shopee Sale giữa tháng. Yếu tố '100%' được dùng đúng ngữ cảnh lắp ráp (không vi phạm policy giảm giá).",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-0110-FA2h",
+   "ch": "global",
+   "date": "2027-01-10",
+   "channel": "facebook-group",
+   "also": [
+    "instagram",
+    "reddit"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Powder room makeover · Parkway",
+   "sku": "PARKWAY",
+   "media": [
+    "media/x/X-B08-story.jpg"
+   ],
+   "hook": "Upgrading a small powder room usually comes down to one tricky balance: keeping it feeling spacious while making sure guest essentials actually fit.",
+   "caption": "When remodeling a compact powder room, every inch counts. A common mistake is going too small with a pedestal sink, which leaves zero storage for extra paper, clean hand towels, or cleaning supplies.\n\nHere are three practical rules for a functional powder room makeover:\n\n1. Stick to a 36-inch width if space allows: It gives you generous counter surface without overwhelming a small footprint.\n2. Choose full-extension drawers over open shelves: Concealed storage keeps clutter completely hidden from guests.\n3. Incorporate a built-in backsplash: Protects dry walls from daily water splashes while adding a finished architectural look.\n\n(Full disclosure: I work with Lignarc!) For this setup, we used the 36-inch Parkway Vanity in Grey. It features classic shaker-style doors, four full drawers, a two-door cabinet, and a clean white top with a backsplash (found on Wayfair under Ebern Designs). \n\nWhat is your biggest storage challenge in guest bathrooms?\n\n🛒 Shop: https://www.wayfair.com/home-improvement/pdp/ebern-designs-caroline-parkway-36-single-sink-bathroom-vanity-with-dazzle-white-quartz-w121113621.html?piid=1026469077%2C1026469083",
+   "hashtags": "",
+   "alt": "Modern powder room featuring a 36-inch grey shaker style vanity with a white top and backsplash against a warm neutral wall.",
+   "cta": "Drop your powder room layout questions below!",
+   "brief": "INSIGHT: Gia chủ muốn sửa phòng vệ sinh nhỏ (powder room) vừa sang trọng khi đón khách vừa tối ưu chỗ để đồ mà không làm chật chội không gian.\nHOOK: Upgrading a small powder room usually comes down to one tricky balance: keeping it feeling spacious while making sure guest essentials actually fit.\nVISUAL DIRECTION: Tông màu ấm áp, thanh lịch, phong cách thiết kế tinh tế. Tập trung vào các chi tiết lưu trữ thông minh và bề mặt hoàn thiện sắc nét của tủ Parkway màu Grey 36 inch.\nSHOT LIST:\n- Shot 1 (Góc rộng): Cảnh toàn thể powder room đã hoàn thiện, tủ Parkway 36 inch màu Grey đứng uy nghi bên tường trung tính.\n- Shot 2 (Cận cảnh): Bàn tay mở ngăn kéo kéo mượt mà, bên trong xếp sẵn khăn lau tay và đồ dùng vệ sinh gọn gàng.\n- Shot 3 (Chi tiết): Cận cảnh bề mặt mặt đá màu trắng và đường nét tấm chắn nước (backsplash) tinh tế.\nON-SCREEN TEXT: Powder Room Makeover: 36\" Parkway Vanity in Grey\n\n3 RISING SMALL-SPACE TRENDS (3-tier wooden rolling cart):\n1. Mobile Coffee & Matcha Bar: Consolidate drinkware and syrups into a rollaway morning brew station for tight kitchens.\n2. Compact WFH Companion: Keep work laptops, notebooks, and cables organized and easily rolled away after hours in shared spaces.\n3. Rolling Plant & Propagation Hub: Maximize limited window light by wheeling your indoor herb and houseplant collection throughout the day.",
+   "variants": {
+    "instagram": "Upgrading a small powder room comes down to finding storage that doesn't overwhelm the room.\n\nThe 36\" Parkway Vanity in Grey features 4 drawers, a cabinet, and a clean white top with a backsplash.\nSleek shaker design keeps guest essentials organized.\nFound on Wayfair under Ebern Designs.\n\nCheck the link in bio for room design details.\n\n#powderroom #homeinteriors #bathroomdesign #vanityunit #homeorganization #smallspacesolutions #interiortips #renovationideas",
+    "reddit": "Key layout rules when remodeling a small powder room (36-inch vanity setup)\n\nWhen redoing a small powder room, people often default to pedestal sinks to save space, but end up regretting the complete lack of storage for spare linens and toiletries.\n\nIf you have at least 36 inches of wall space, a full vanity is usually a much better long-term choice. A few takeaways from our recent refresh:\n\n- 36\" W x 22\" D is the sweet spot: It provides ample counter space without crowding the doorway.\n- Vertical drawer split: Having side drawers alongside a main cabinet allows you to separate guest items (top drawer) from bulk cleaning supplies (bottom cabinet).\n- Backsplash integration: A integrated white backsplash protects painted drywall from moisture over time.\n\nDiscloser: I work with Lignarc. The unit shown in this layout is our Parkway 36-inch vanity in Grey (listed on Wayfair under Ebern Designs, measures 36\" W x 22\" D x 35\" H with a white top and 4 drawers + 2 doors). \n\nHappy to answer any questions on sizing or layout clearances for compact bathrooms!"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 86,
+    "notes": "Solid, community-appropriate copy for US home improvement Facebook groups. The hook addresses a genuine pain point (storage vs space in compact powder rooms), and positioning a 36-inch vanity against a pedestal sink creates good debate value. The disclosure is transparent, complying with group rules against hidden promotional posts, while the CTA effectively prompts comments to boost organic reach.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-caroline-parkway-36-single-sink-bathroom-vanity-with-dazzle-white-quartz-w121113621.html?piid=1026469077%2C1026469083",
+   "link_label": "Caroline Parkway 36\" · Wayfair"
+  },
+  {
+   "id": "L-0110-SHar",
+   "ch": "local",
+   "date": "2027-01-10",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Live/Video",
+   "theme": "Sale giữa tháng — Kệ cây xanh",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Trồng cây trong nhà nhỏ mà sợ thiếu nắng với bẩn sàn, sao không thử mốt làm vườn di động chỉ tốn đúng 1 ô gạch?",
+   "caption": "Săn deal Sale Giữa Tháng F5 không gian sống cực chill! 🌿 Xe đẩy 3 tầng khung gỗ Living Furniture biến góc phòng chật hẹp thành vườn cây di động xanh mát.\n\n✨ Khung gỗ tự nhiên chắc chắn, khay MDF chống trầy chống thấm nhẹ cực dễ lau chùi khi tưới cây.\n✨ Bánh xe 360° có 2 bánh khóa: Sáng đẩy ra cửa sổ đón nắng, chiều kéo về góc làm việc ngắm thư giãn.\n✨ Nhỏ gọn 43 × 30 × 81 cm, chịu lực ~5 kg/tầng, giao đến nơi là xài ngay 100% không cần lắp ráp.\n\n👇 Nhấp ngay chốt deal ưu đãi Sale giữa tháng trên Shopee thôi nào!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #KeCayXanh #DecorPhongNho #ShopeeVideo #SaleGiuaThang",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Xanh rêu đặt nhiều chậu cây cảnh nhỏ xanh mát bên cửa sổ đón nắng",
+   "cta": "Lướt Shopee Video săn voucher Sale Giữa Tháng và rước xe đẩy Living Furniture ngay!",
+   "brief": "INSIGHT: Người ở phòng nhỏ thích trồng cây cảnh indoor nhưng ngại cây thiếu nắng hoặc nước tưới vung vãi làm bẩn sàn nhà.\nHOOK: Trồng cây trong nhà nhỏ mà sợ thiếu nắng với bẩn sàn, sao không thử mốt làm vườn di động chỉ tốn đúng 1 ô gạch?\nVISUAL DIRECTION: Tone màu xanh lá - gỗ tự nhiên tươi mát, ngập tràn ánh nắng tự nhiên. Phong cách gọn gàng, hiện đại, mang lại cảm giác chữa lành.\nSHOT LIST:\n- Shot 1 (0-3s): Quay cận tay kéo chiếc xe đẩy 3 tầng màu Xanh rêu chất đầy chậu cây cảnh từ góc tối ra sát cửa sổ đầy nắng.\n- Shot 2 (3-7s): Zoom cận khay MDF chống trầy màu rêu chùi sạch vết nước tưới dễ dàng; xoay nhẹ bánh xe 360° mượt mà rồi gạt chốt khóa cố định.\n- Shot 3 (7-12s): Toàn cảnh góc làm việc/đọc sách bên cạnh vườn cây di động gọn gàng, đẹp mắt.\nON-SCREEN TEXT: Xe đẩy 3 tầng khung gỗ Living Furniture - Mở thùng dùng ngay, góc xanh di động cho nhà gọn đẹp!\n\nTRENDS ỨNG DỤNG:\n1. Home Cafe di động: Tầng trên để máy pha cà phê mini, các tầng dưới xếp ly tách và hũ hạt decor góc chill.\n2. Xe bỉm sữa đa năng: Sắp xếp gọn tã, sữa, khăn ướt đẩy nhẹ nhàng chăm bé ngay sát giường ngủ.\n3. Kệ phụ góc làm việc tối giản: Đặt cạnh bàn làm việc chứa sách, tài liệu, chậu cây nhỏ giúp mặt bàn luôn ngăn nắp.",
+   "variants": {
+    "tiktok": "Biến góc phòng chật thành vườn cây di động cực chill với xe đẩy 3 tầng Living Furniture 🌿 Khui thùng xài liền! #LivingFurniture #KeCayXanh #DecorPhongNho #ShopeeNhaCua",
+    "instagram": "Trồng cây góc phòng nhỏ mà sợ bẩn sàn hay thiếu nắng? 🌿\n\nXe đẩy 3 tầng khung gỗ Living Furniture chính là giải pháp:\n- Khung gỗ tự nhiên, khay MDF chống trầy thấm.\n- Bánh xe 360° đẩy ra đón nắng dễ dàng.\n- Lắp sẵn 100%, nguyên kiện giao tới nơi.\n\n👉 Sắm ngay trên Shopee trong đợt Sale Giữa Tháng này nhé! #LivingFurniture #KeCayXanh #DecorNoiThat #PhongCachSong #GocLamViec #NhaGonGang #ShopeeVN"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Xuất sắc! Post đánh trúng insight khách hàng chung cư/phòng nhỏ ở VN (thiếu nắng, sợ bẩn sàn, ngại lắp ráp). Hook tự nhiên, sáng tạo với khái niệm 'làm vườn di động 1 ô gạch'. Điểm cộng lớn ở tính năng 'nguyên kiện xài ngay không cần lắp ráp' - đây là killer feature kích thích conversion cao trên Shopee Video. Kịch bản video và gợi ý đa dạng trend (xe bỉm sữa, home cafe) giúp tăng khả năng cắn xu hướng cực tốt.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0111-INmn",
+   "ch": "global",
+   "date": "2027-01-11",
+   "channel": "instagram",
+   "also": [
+    "pinterest"
+   ],
+   "format": "Single image / carousel",
+   "theme": "Remodel tips (value) · Calix",
+   "sku": "CALIX",
+   "media": [
+    "media/x/X-B05-pin.jpg"
+   ],
+   "hook": "The exact spacing rule to check before choosing between a 60-inch and 72-inch double vanity.",
+   "caption": "The exact spacing rule to check before choosing between a 60-inch and 72-inch double vanity.\n\nIf your wall space is under 70 inches total, a 60-inch double vanity leaves required clearance for towel bars and side walls without feeling cramped.\nIf you have 72+ inches of wall length, stepping up to a 72-inch vanity maximizes center storage with three deep drawers right between the sinks.\nBoth sizes feature fluted fronts and a sleek stone-look top to elevate your bathroom remodel while eliminating daily counter clutter.\n\nTap the link in bio to explore the Calix collection for your bathroom update.",
+   "hashtags": "#BathroomRemodel #BathroomDesign #DoubleVanity #HomeRenovation #InteriorDesignTips #Lignarc #BathroomStorage #ModernBathroom #VanityDesign #FlutedFurniture",
+   "alt": "A modern master bathroom featuring a light oak double vanity with fluted cabinet fronts, three center drawers, black hardware, and a smooth stone-look top under warm lighting.",
+   "cta": "Tap the link in bio to explore the Calix collection for your bathroom update.",
+   "brief": "INSIGHT:\nChủ nhà khi cải tạo phòng tắm Master thường băn khoăn giữa kích thước vanity 60-inch và 72-inch, dễ chọn sai làm không gian bị chật chội hoặc lãng phí diện tích lưu trữ.\n\nHOOK:\nThe exact spacing rule to check before choosing between a 60-inch and 72-inch double vanity.\n\nVISUAL DIRECTION:\n- Định dạng: Carousel 3 ảnh (Single image/Carousel).\n- Phong cách: Kiến trúc hiện đại, tối giản, ánh sáng tự nhiên ban ngày kết hợp đèn hắt gương ấm áp.\n- Bảng màu: Tông màu gỗ sồi sáng (Light Oak), mặt đá trắng/xám nhẹ, điểm nhấn kim loại đen nhám.\n\nSHOT LIST:\n- Slide 1 (Cover): Shot toàn cảnh góc chính diện 60-inch Calix Light Oak Vanity đặt trong không gian phòng tắm vừa vặn, hiển thị rõ mặt bàn stone-look và đường nan gỗ fluted mượt mà.\n- Slide 2: Góc chụp 45 độ so sánh không gian lưu trữ với 3 ngăn kéo ở trung tâm đang mở nhẹ, minh họa cách phân bổ đồ dùng sinh hoạt cá nhân.\n- Slide 3: Cận cảnh (Extreme close-up) đường nét nan sóng fluted, góc hoàn thiện tỉ mỉ và tay nắm màu đen nhám tinh tế.\n\n3 XU HƯỚNG LƯU TRỮ KHÔNG GIAN NHỎ (XE ĐẨY GỖ 3 TẦNG):\n1. Mobile Coffee & Matcha Bar: Gom gọn ly tách và chai syrup thành trạm pha chế di động cho bếp hẹp.\n2. Compact WFH Companion: Cất gọn laptop, sổ tay và dây cáp để dễ dàng đẩy đi sau giờ làm trong không gian sống chung.\n3. Rolling Plant & Propagation Hub: Tối ưu ánh sáng bên cửa sổ bằng cách di chuyển bộ sưu tập cây cảnh và thảo mộc theo hướng nắng trong ngày.",
+   "variants": {
+    "pinterest": "Title: How to Choose Between a 60-inch and 72-inch Double Vanity\nDescription: Planning a bathroom remodel? Follow this spacing guideline to pick the right double vanity size for your wall, featuring fluted fronts and three center storage drawers."
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Strong execution for US home remodelers. The hook is high-intent and actionable, utilizing exact dimensional specs (60\" vs 72\") which drives strong click-through and save rates on Instagram/Pinterest. Fluted oak and arched mirrors align perfectly with current US DTC interior design trends. Minor cleanup needed on internal brief notes (leftover rolling cart copy), but customer-facing copy and visual direction are publication-ready.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "link_label": "Calix 72\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0111-FAoe",
+   "ch": "local",
+   "date": "2027-01-11",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh 4:5",
+   "theme": "Sale giữa tháng — Kệ mỹ phẩm phòng tắm",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L04-square.jpg"
+   ],
+   "hook": "Skincare chai lớn chai nhỏ xếp kín lavabo dễ dính nước bẩn đáy? Sắm ngay chiếc xe đẩy này gom gọn phòng tắm liền!",
+   "caption": "Skincare chai lớn chai nhỏ xếp kín lavabo vừa bừa bộn vừa dễ ướt đáy chai? Đợt Sale giữa tháng này, sắm ngay chiếc xe đẩy 3 tầng khung gỗ từ Living Furniture để giải phóng không gian phòng tắm nhé!\n\nVới kích thước gọn gàng 43 × 30 × 81 cm, chiếc xe đẩy dễ dàng nhét vừa các góc hẹp cạnh bồn rửa:\n✨ Tầng 1: Đặt các chai serum, kem dưỡng, nước hoa hồng hay dùng hằng ngày.\n✨ Tầng 2: Cất máy sấy tóc, máy rửa mặt, lược chải.\n✨ Tầng 3: Gấp gọn khăn tắm, xà phòng reserves.\n\nĐiểm cộng cực lớn cho hội chị em:\n- Lắp sẵn 100%: Nhận hàng khui thùng dùng liền, không cần loay hoay vặn ốc.\n- Khung gỗ tự nhiên chắc chắn, khay MDF chống trầy chịu lực ~5 kg/tầng.\n- Bánh xe xoay 360° linh hoạt có 2 bánh khóa cố định an toàn, không lo trượt đổ.\n- 2 tông màu nhã nhặn: Trắng gỗ và Xanh rêu.\n\nSăn ngay deals Sale giữa tháng cho góc phòng tắm chuẩn spa gọn gàng nhé cả nhà! Ghé gian hàng Living Furniture trên Shopee ngay hôm nay.\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #GocPhongTam #SkincareStation #SaleGiuaThang #DecorPhongTam #NoiThatGongTang #ShopeeVN",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ đựng đồ mỹ phẩm skincare ngăn nắp cạnh bồn rửa mặt trong phòng tắm",
+   "cta": "Sắm ngay xe đẩy 3 tầng Living Furniture chính hãng trên Shopee dịp Sale giữa tháng này!",
+   "brief": "CREATIVE BRIEF:\n- Insight: Nhu cầu lưu trữ mỹ phẩm, thiết bị làm đẹp trong phòng tắm rất lớn nhưng mặt lavabo chật hẹp, ẩm ướt dễ làm bẩn đáy chai lọ và gây bừa bộn.\n- Hook visual: Cảnh biến hình góc lavabo phòng tắm đang ngập chai lọ skincare thành một không gian cực gọn gàng, sang xịn mịn nhờ xe đẩy 3 tầng.\n- Visual direction: Ảnh chụp thực tế 4:5 phong cách hiện đại, ánh sáng tự nhiên sáng thoáng. Xe đẩy màu Trắng gỗ đặt cạnh bồn rửa, tầng 1 xếp lọ skincare aesthetics, tầng 2 đặt máy sấy tóc, tầng 3 xếp khăn tắm gấp gọn.\n- Shot list:\n  + Shot 1 (Focus toàn cảnh 4:5): Xe đẩy đứng cạnh lavabo, khoe trọn kiểu dáng 3 tầng 43cm tiết kiệm diện tích.\n  + Shot 2 (Cận tầng trên): Khay MDF chống trầy để chai lọ skincare ngăn nắp.\n  + Shot 3 (Cận tầng dưới): Khăn tắm cuốn tròn ngăn nắp.\n  + Shot 4 (Chi tiết): Bánh xe 360° đang khoá cố định trên sàn gạch phòng tắm.\n- On-screen text: Sale Giữa Tháng — Trạm Skincare Phòng Tắm Di Động (Khung gỗ tự nhiên · Khui thùng dùng ngay)",
+   "variants": {
+    "instagram": "Skincare chai lớn chai nhỏ xếp kín lavabo dễ dính nước bẩn đáy? Sắm ngay chiếc xe đẩy 3 tầng này gom gọn phòng tắm liền!\n\n🪞 Nhỏ gọn 43x30cm nhét vừa góc hẹp phòng tắm.\n✨ Khung gỗ tự nhiên + Khay MDF chống trầy chịu tải ~5kg/tầng.\n⚡ Bánh xe 360° kéo đẩy nhẹ nhàng, khui thùng xài ngay 100%.\n\nSăn ưu đãi Sale giữa tháng cho nhà gọn đẹp cùng Living Furniture nhé!\n\n#LivingFurniture #XeDay3Tang #GocPhongTam #SkincareStation #DecorPhongTam #NoiThatGocHep #ShopeeSale #SaleGiuaThang #HomeOrganization",
+    "tiktok": "Trạm skincare phòng tắm siêu gọn với xe đẩy 3 tầng khung gỗ Living Furniture! Khui thùng xài liền, săn ngay Sale giữa tháng trên Shopee nè #LivingFurniture #XeDay3Tang #DecorPhongTam #SaleGiuaThang"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong localized execution for the Vietnamese market. The hook hits a very real, relatable pain point for skincare lovers (wet/dirty bottle bottoms on lavabo surfaces). Highly practical bullet points highlighting '100% pre-assembled' directly overcome a major online furniture conversion friction point in VN. Clear Shopee Mid-Month Sale tie-in and well-structured visual brief.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-29",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6509,6 +6759,32 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "A clean, photorealistic lifestyle photo of a 3-tier rolling utility cart with a natural light wood frame and smooth white MDF tray shelves (size around 43x30x81 cm). The cart is being pulled straight out of a large opened cardboard shipping box in a brightly lit modern Scandinavian living room with wooden flooring. No loose screws or tools around, emphasizing ready-to-use condition. Soft natural light, aesthetic home setup, warm atmospheric cozy tones, shot on 35mm lens, high resolution.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0109-TI4q",
+   "ch": "local",
+   "title": "Chỉ cần đúng một ô gạch ngoài ban công là có ngay quán cafe chill ngắm trời mây!",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A photorealistic 9:16 vertical lifestyle photo of a cozy apartment balcony. A 3-tier wooden rolling cart with a natural wood frame and matte white MDF trays (sized 43x30x81 cm) stands next to a small wooden balcony chair. The top tray holds a pour-over coffee dripper and a steaming ceramic mug. The middle tray holds neat glass jars filled with coffee beans and stacked ceramic saucers. The bottom tray features a small potted succulent. Bright warm morning sunlight, aesthetic aesthetic, unbranded props.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0110-SHar",
+   "ch": "local",
+   "title": "Trồng cây trong nhà nhỏ mà sợ thiếu nắng với bẩn sàn, sao không thử mốt làm vườn di động chỉ tốn đúng 1 ô gạch?",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "Photorealistic aesthetic lifestyle photo of a 3-tier wooden rolling cart with a natural wood frame and moss green MDF trays (size 43x30x81 cm) used as a mobile indoor plant stand. The cart holds various small potted plants like monstera, pothos, and succulents. Positioned next to a sunlit window in a cozy, minimalist Asian apartment living room with light wood floors. Warm morning natural sunlight, clear focus, high details, no logos or text.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -7911,7 +8187,8 @@
    "format": "Pins x2",
    "theme": "Small-space hack",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0109-PItz"
   },
   {
    "id": "S-L-2027-01-09",
@@ -7921,7 +8198,8 @@
    "format": "Video 9:16",
    "theme": "Sale giữa tháng — Góc cà phê ban công",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0109-TI4q"
   },
   {
    "id": "S-G-2027-01-10",
@@ -7931,7 +8209,8 @@
    "format": "Value post (seeding)",
    "theme": "Powder room makeover · Parkway",
    "sku": "PARKWAY",
-   "event": null
+   "event": null,
+   "post": "G-0110-FA2h"
   },
   {
    "id": "S-L-2027-01-10",
@@ -7941,7 +8220,8 @@
    "format": "Live/Video",
    "theme": "Sale giữa tháng — Kệ cây xanh",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0110-SHar"
   },
   {
    "id": "S-G-2027-01-11",
@@ -7951,7 +8231,8 @@
    "format": "Single image / carousel",
    "theme": "Remodel tips (value) · Calix",
    "sku": "CALIX",
-   "event": null
+   "event": null,
+   "post": "G-0111-INmn"
   },
   {
    "id": "S-L-2027-01-11",
@@ -7961,7 +8242,8 @@
    "format": "Ảnh 4:5",
    "theme": "Sale giữa tháng — Kệ mỹ phẩm phòng tắm",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0111-FAoe"
   },
   {
    "id": "S-G-2027-01-12",
