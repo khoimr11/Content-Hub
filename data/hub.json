@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-29T05:06:10Z",
+  "updated": "2026-12-30T03:43:18Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-28"
   },
-  "lastRun": "2026-12-29 · 6 bài mới · gemini-3.6-flash"
+  "lastRun": "2026-12-30 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -6344,6 +6344,87 @@
    "created": "2026-12-29",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0112-PI1m",
+   "ch": "global",
+   "date": "2027-01-12",
+   "channel": "pinterest",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Pins x3 (2:3)",
+   "theme": "Bathroom caddy",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V02-pin.jpg"
+   ],
+   "hook": "Turn an awkward pedestal sink corner into a calm, spa-level bath station.",
+   "title": "Small Bathroom Storage Ideas: 3-Tier Rolling Wood Bathroom Caddy",
+   "caption": "Turn an awkward pedestal sink corner into a calm, spa-level bath station. The Lignarc Vestra 3-tier rolling cart brings warm wood tones and functional tiered organization to compact powder rooms and master baths alike. Arrives fully assembled and ready to roll.\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "description": "Maximize small bathroom storage with the Lignarc Vestra 3-Tier Rolling Cart. Crafted with a solid wood frame, scratch-resistant white MDF trays with raised spill-guard edges, and smooth 360° locking casters. Sized at 16.9\" W × 11.9\" D × 31.9\" H to slip neatly beside a clawfoot tub or floating vanity. Holds up to 11 lbs per tier of folded waffle towels, bath salts, and daily skincare. Available on Amazon.",
+   "hashtags": "#bathroomorganization #smallbathroomideas #rollingcart #bathroomcaddy #neutralbathroom #organizinghacks #spabathroom #homeorganization",
+   "alt": "Lignarc Vestra 3-tier wooden rolling cart styled as a bathroom caddy with rolled waffle towels and amber bottles next to a freestanding tub.",
+   "cta": "Save this pin for your bathroom organization reset.",
+   "brief": "CREATIVE BRIEF (Pinterest 3-Pin Carousel / 2:3 Vertical):\n\n1. Xu hướng small-space liên quan (tham khảo áp dụng):\n- Mobile Coffee & Matcha Bar: Gom dụng cụ pha chế, siro thành trạm đồ uống đẩy gọn cho bếp hẹp.\n- Compact WFH Companion: Cất laptop, sổ tay, dây sạc đẩy cất sau giờ làm việc tại không gian chung.\n- Rolling Plant & Propagation Hub: Đón nắng linh hoạt bằng cách di chuyển cây cảnh trong nhà suốt cả ngày.\n\n2. Insight & Visual Direction:\n- Vấn đề: Phòng tắm nhỏ hoặc bồn rửa chân đứng (pedestal sink) thường thiếu ngăn kéo, dẫn đến chai lọ và khăn để lộn xộn.\n- Giải pháp: Xe đẩy Lignarc Vestra (11.9\" chiều sâu) lọt vừa các khe hẹp cạnh bồn tắm hoặc bồn rửa, gỗ tự nhiên mang lại cảm giác spa ấm áp.\n- Tone mood: Wabi-sabi/Scandi bath, gạch men zellige/terrazzo sáng màu, ánh sáng tự nhiên qua rèm lanh, khăn tắm waffle dệt thô màu be/kem, bình thủy tinh màu hổ phách.\n\n3. Shot List (3 pins/slides 2:3):\n- Pin 1 (Hero/Beauty): Toàn cảnh xe Lignarc Vestra đặt cạnh bồn tắm ngâm/pedestal sink. Tầng trên: khay đựng nến, xơ mướp, bình amber xà phòng. Tầng giữa: 3 cuộn khăn tắm waffle cuộn tròn gọn gàng. Tầng dưới: giỏ cói đựng muối tắm.\n- Pin 2 (Detail/Functional Close-up): Góc máy cận 45 độ làm nổi bật viền khay MDF chống tràn, vân gỗ sồi tự nhiên của khung xe, chi tiết bánh xe xoay 360 độ khóa chốt an toàn trên sàn gạch sáng.\n- Pin 3 (Before/After hoặc Cách sắp xếp): Chia 3 tầng với text overlay rõ ràng về công năng từng khay.\n\n4. On-screen Text (EN):\n- Slide 1: 'Small bath, zero storage? The 12\" rollaway fix.'\n- Slide 2: 'Solid wood frame + spill-proof tray edges.'\n- Slide 3: 'Fully assembled. Ready to roll.'",
+   "variants": {
+    "instagram": "Turn an awkward pedestal sink corner into a calm, spa-level bath station.\n\nCrafted with a solid wood frame and scratch-resistant trays, the Vestra cart slips into narrow bathroom nooks.\n\nThree tiers hold folded waffle towels, apothecary jars, and daily rituals with ease.\n\nTap the link in bio to explore the Vestra collection on Amazon.\n\n#bathroomorganization #neutralhome #smallspaceliving #bathroominspo #rollingcart #homeorganization #minimalhome #storagesolutions",
+    "tiktok": "Transform tight bathroom corners into a functional spa caddy with zero assembly needed ✨ #bathroomorganization #smallspacehacks #neutralhome #homereset"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 93,
+    "notes": "Exceptional execution for US Pinterest. The hook addresses an exact, relatable US pain point (pedestal sinks with zero built-in storage) and pairs it with aspirational styling ('spa-level bath station'). The specifications (exact imperial dimensions, 11-lb tier limit, pre-assembled callout) eliminate friction for DTC buyers. Text overlays for slides 1-3 are punchy and Pinterest-native. To push conversion even higher, test adding search-intent keywords like 'apartment bathroom hacks' and an explicit callout to tap the product pin link directly to Amazon.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-30",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0112-TI12",
+   "ch": "local",
+   "date": "2027-01-12",
+   "channel": "tiktok",
+   "also": [
+    "instagram"
+   ],
+   "format": "Video 9:16",
+   "theme": "Sale giữa tháng — Xe đồ ăn vặt / trà",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Tín đồ cày phim đêm cần gì? Một trạm ăn vặt di động kéo sát sofa là đủ chill hết nấc!",
+   "caption": "Gom cả tiệm trà bánh cạnh sofa cày phim cực đã cùng xe đẩy Living Furniture. Sale giữa tháng rinh liền tay! #livingfurniture #xeday3tang #trangtrinhacua #xedoanvat\n\n🔗 Link Shopee ở bio",
+   "hashtags": "#livingfurniture #xeday3tang #trangtrinhacua #xedoanvat",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu trắng gỗ đựng trà bánh và đồ ăn vặt đặt cạnh sofa phòng khách",
+   "cta": "Lướt Shopee rinh ngay xe đẩy Living Furniture dịp sale giữa tháng này nhé!",
+   "brief": "Định dạng: Video 9:16, thời lượng 15-20s. Tone màu ấm cúng, thư giãn buổi tối.\n- Shot 1 (0-3s): Mở đầu bằng cảnh kéo chiếc xe đẩy 3 tầng (màu Trắng gỗ) lướt êm ái trên sàn gạch tiến sát mép ghế sofa. Trên xe đã bày biện đầy đủ trà ấm và snack. Text: 'Trạm ăn vặt di động cho hội cày phim'.\n- Shot 2 (3-7s): Cận cảnh từng tầng sắp xếp gọn gàng: Tầng trên cùng để bình trà, tách sứ; tầng giữa xếp các hũ hạt, bánh quy; tầng đáy để bịch snack lớn và khăn giấy. Text: 'Khung gỗ tự nhiên, khay MDF chống trầy chứa ~5kg/tầng'.\n- Shot 3 (7-11s): Bàn chân gạt nhẹ 2 chốt khoá bánh xe 360° để cố định vị trí, tay với lấy ly trà và túi bánh mà không cần rời mắt khỏi màn hình TV. Text: 'Bánh xe 360° lướt mượt, có khoá đứng yên chắc chắn'.\n- Shot 4 (11-15s): Toàn cảnh góc sofa gọn gàng, kích thước 43x30cm vừa vặn không chiếm diện tích. Text: 'Nhận hàng lắp sẵn 100% xài liền - Săn deal giữa tháng tại Shopee Living Furniture'.",
+   "variants": {
+    "instagram": "Cày phim tại gia mà lười đứng lên lấy đồ ăn thức uống?\nKéo ngay chiếc xe 3 tầng Living Furniture làm trạm trà bánh mini sát sofa:\n- 3 tầng rộng rãi gom trọn bình trà nóng, ly tách và đủ loại snack khoái khẩu.\n- Khung gỗ tự nhiên chắc chắn, bánh xe 360° xoay mượt mà kèm khoá cố định.\n- Giao tới nơi đã lắp sẵn 100%, bóc hộp là có ngay góc ăn vặt sang xịn mịn.\nGhé Shopee Living Furniture sắm xe đẩy dịp sale giữa tháng để nâng cấp góc chill bạn nhé!\n#livingfurniture #xeday3tang #xeanvat #trangtrinhacua #gocchill #homedecorvietnam #decorphongkhach #noithatxinh #salephukien"
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Strong execution tailored for the Vietnamese market. The 'trạm ăn vặt di động' angle resonates deeply with Gen Z/Millennial urban apartment dwellers who binge-watch content. Highlighting 'lắp sẵn 100%' in the storyboard effectively removes the primary friction point for buying furniture online in Vietnam. The foot-brake demonstration at Shot 3 shows sharp product-market fit. Minor optimization: If running purely organic on TikTok, avoid explicitly writing 'Shopee' in the caption/CTA to prevent platform shadow-banning; use 'ghé bio' or integrate TikTok Shop instead.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-30",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee",
+   "link_where": "dán vào bio / link sticker"
   }
  ],
  "studio": [
@@ -6785,6 +6866,19 @@
    "aspect": "4:5",
    "kind": "video",
    "prompt": "Photorealistic aesthetic lifestyle photo of a 3-tier wooden rolling cart with a natural wood frame and moss green MDF trays (size 43x30x81 cm) used as a mobile indoor plant stand. The cart holds various small potted plants like monstera, pothos, and succulents. Positioned next to a sunlit window in a cozy, minimalist Asian apartment living room with light wood floors. Warm morning natural sunlight, clear focus, high details, no logos or text.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0112-TI12",
+   "ch": "local",
+   "title": "Tín đồ cày phim đêm cần gì? Một trạm ăn vặt di động kéo sát sofa là đủ chill hết nấc!",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "A vertical 9:16 photorealistic lifestyle scene of a modern cozy living room in the evening with warm ambient lighting. Beside a comfortable grey fabric sofa stands an exact 3-tier rolling cart with a natural light-toned wood frame and white shelves, measuring 43 x 30 x 81 cm, with 360-degree caster wheels at the bottom. The top shelf holds a ceramic teapot, a steaming teacup, and a small glass jar of cookies. The middle shelf neatly displays two small ceramic bowls of dried fruit and mixed nuts. The bottom shelf holds neatly organized snack packs and paper napkins. Cinematic warm interior lighting, soft shadows, cozy home cafe atmosphere, shallow depth of field, high-end photography.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
    ],
@@ -8253,7 +8347,8 @@
    "format": "Pins x3 (2:3)",
    "theme": "Bathroom caddy",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0112-PI1m"
   },
   {
    "id": "S-L-2027-01-12",
@@ -8263,7 +8358,8 @@
    "format": "Video 9:16",
    "theme": "Sale giữa tháng — Xe đồ ăn vặt / trà",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0112-TI12"
   },
   {
    "id": "S-G-2027-01-13",
