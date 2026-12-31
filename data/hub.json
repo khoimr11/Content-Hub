@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30T03:43:18Z",
+  "updated": "2026-12-31T03:55:24Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-28"
   },
-  "lastRun": "2026-12-30 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2026-12-31 · 2 bài mới · gemini-3.6-flash"
  },
  "products": {
   "global_": {
@@ -6425,6 +6425,87 @@
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee",
    "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "G-0113-TI1v",
+   "ch": "global",
+   "date": "2027-01-13",
+   "channel": "tiktok",
+   "also": [
+    "instagram",
+    "pinterest"
+   ],
+   "format": "Reel 9:16",
+   "theme": "Style match: herringbone vs fluted · Parkway",
+   "sku": "PARKWAY",
+   "media": [],
+   "hook": "Team Herringbone or Team Fluted? Don't pick until you see this.",
+   "caption": "Team Herringbone or Team Fluted? Tell us in the comments 👇 Find the Parkway 36” vanity via link in bio.",
+   "hashtags": "#bathroomdesign #vanitystyling #bathroomrenovation #homeinspo",
+   "alt": "Split screen design comparison featuring the 36-inch grey Parkway bathroom vanity paired against white herringbone tile versus fluted wall paneling.",
+   "cta": "Tap the link in bio to shop the Parkway on Wayfair.",
+   "brief": "Định dạng: Reel 9:16 (TikTok), thời lượng 10-12s. Nhịp dựng dứt khoát theo beat nhạc xu hướng debate/aesthetic.\n- Mục tiêu: Kích thích tranh luận 'Herringbone vs Fluted' trong phần bình luận trước khi dẫn dắt CTA vào link bio mua trên Wayfair.\n- Visual Direction: Tone màu trung tính, ánh sáng ban ngày tự nhiên, tập trung vào chi tiết cánh shaker xám và mặt đá trắng có backsplash của Parkway 36\".\n\nShot list:\n1. 0:00 - 0:03 (Hook): Split cut nhanh hoặc zoom-in trực diện tủ Parkway 36\" màu xám. On-screen text: 'Team Herringbone or Team Fluted? Don't pick until you see this.'\n2. 0:03 - 0:06 (Option A - Herringbone): Cận cảnh góc 45 độ tủ Parkway đặt trên nền tường ốp gạch subway herringbone trắng. Nhấn mạnh đường nét hình học cổ điển tương phản với mặt đá trắng. On-screen text: 'A: Classic Herringbone'\n3. 0:06 - 0:09 (Option B - Fluted): Chuyển cảnh mượt sang góc tủ Parkway phối cùng vách ốp lam sóng (fluted paneling) ấm áp, hiện đại. On-screen text: 'B: Warm Fluted Textures'\n4. 0:09 - 0:12 (Call to Action): Khung hình chia đôi (Split-screen) so sánh song song cả 2 phong cách với trọn vẹn form dáng tủ Parkway 36\" (4 ngăn kéo, 2 cánh mở). On-screen text: 'Which one are you choosing? Drop your vote 👇 | Link in bio to shop'.\n\n*Ghi chú xu hướng bối cảnh nhỏ (rolling cart cross-styling ideas tham khảo cho studio): Mobile Coffee & Matcha Bar (xe đẩy góc sáng), Compact WFH Companion (xe đẩy tài liệu cạnh bàn), Rolling Plant Hub (xe đẩy cây xanh đón nắng).* ",
+   "variants": {
+    "instagram": "Team Herringbone or Team Fluted? Don’t pick until you see this.\n\nClassic herringbone tile brings geometric movement to clean shaker lines.\nVertical fluted panels add subtle warmth and modern texture to grey cabinetry.\nBoth pair effortlessly with the 36-inch Parkway vanity—which one belongs in your space?\n\nTap the link in bio to shop the Parkway collection on Wayfair.\n\n#bathroomdesign #bathroomremodel #vanitystyling #modernbathroom #herringbonetile #flutedpaneling #bathroomvanity #homeinspo #interiordetail #neutralhome",
+    "pinterest": "Can't decide between herringbone tile or fluted wall paneling for your bathroom remodel? See how both pairings elevate the 36-inch Parkway shaker vanity in grey with a clean white top. Find your perfect aesthetic and shop this look on Wayfair via the link."
+   },
+   "status": "needs-asset",
+   "review": {
+    "by": "director",
+    "score": 85,
+    "notes": "Strong execution of the classic 'A vs B' comparison format, which consistently drives comment engagement and algorithm distribution on US design TikTok. Trend-fit is spot on (fluted paneling vs classic herringbone tile). Audience fit for US DIYers/renovators is clean. To improve conversion, consider adding the specific Wayfair SKU or search phrase directly in the caption to lower search friction.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2026-12-31",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-caroline-parkway-36-single-sink-bathroom-vanity-with-dazzle-white-quartz-w121113621.html?piid=1026469077%2C1026469083",
+   "link_label": "Caroline Parkway 36\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0113-FAv9",
+   "ch": "local",
+   "date": "2027-01-13",
+   "channel": "facebook-group",
+   "also": [
+    "reddit"
+   ],
+   "format": "Seeding",
+   "theme": "Sale giữa tháng — Hỏi đáp kích thước",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L04-feed.jpg"
+   ],
+   "hook": "Có bác nào đang tính hốt chiếc xe đẩy khung gỗ Living Furniture đợt Sale giữa tháng mà lo không biết có vừa khe hẹp nhà mình không?",
+   "caption": "Có bác nào đang tính hốt chiếc xe đẩy khung gỗ Living Furniture đợt Sale giữa tháng mà lo không biết có vừa khe hẹp nhà mình không?\n\nNhân tiện đợt này Shopee đang có Sale giữa tháng, em làm luôn bài tổng hợp kích thước thực tế kèm gợi ý công năng cho bác nào đang đắn đo nhé:\n\n1. Thông số thực tế:\n- Kích thước 3 chiều: Chiều dài 43cm × Chiều rộng 30cm × Chiều cao 81cm. Diện tích chiếm sàn chỉ khoảng 1 ô gạch nhỏ (30x40cm), chui vừa hầu hết các khe hẹp cạnh bàn làm việc, tủ lạnh hay đầu giường.\n- Khả năng chịu lực: ~5 kg/tầng, khay MDF chống trầy đựng đồ vô tư.\n- Khung gỗ tự nhiên chắc chắn, bánh xe xoay 360° (có 2 bánh khóa gạt cố định).\n- Điểm cộng lớn nhất: Hàng giao tới là lắp sẵn 100%, khui thùng ra dùng luôn không cần vặn vít loay hoay.\n\n2. Gợi ý 3 kiểu lên đồ siêu gọn cho góc nhỏ:\n- Home Cafe di động: Tầng trên để máy pha cà phê mini, 2 tầng dưới xếp syrup, ly tách.\n- Xe bỉm sữa đa năng: Gom tã, sữa, khăn ướt đẩy qua lại giữa giường mẹ và nôi bé.\n- Kệ phụ bàn làm việc: Đặt sát mép bàn chứa sách vở, laptop, dây sạc để giải phóng mặt bàn.\n\nXe có 2 tone màu nhã nhặn là Trắng gỗ và Xanh rêu. Bác nào cần hỏi góc nhà mình kê có vừa không thì thả số đo bên dưới em tính giúp cho nha!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #DecorPhongNho #SaleGiuaThang #GocLamViec #HomeCafe #MeVaBe #SapXepNhaCua",
+   "alt": "Xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ kích thước 43x30x81cm đặt gọn gàng ở khe hẹp cạnh bàn làm việc.",
+   "cta": "Bác nào cần tham khảo link mua chính hãng trên Shopee đợt Sale giữa tháng này thì xem dưới phần bình luận nhé!",
+   "brief": "CREATIVE BRIEF:\n- Insight: Tín đồ decor phòng nhỏ dịp Sale giữa tháng trên Shopee muốn mua xe đẩy kệ phụ nhưng ngại mua về không vừa khe hẹp hoặc sợ phải tự lắp ráp phức tạp.\n- Hook: Đặt câu hỏi trực diện về nỗi lo kích thước khi săn Sale giữa tháng cho chiếc xe đẩy khung gỗ Living Furniture.\n- Visual Direction: Ảnh chụp đời thường góc hẹp (giữa bàn làm việc và tường hoặc cạnh sofa), dùng thước dây đo thực tế chiều ngang 43cm và chiều sâu 30cm để người xem hình dung rõ ràng.\n- Shot List:\n  Shot 1: Toàn cảnh góc làm việc/góc phòng hẹp có chiếc xe đẩy 3 tầng Living Furniture màu Trắng gỗ.\n  Shot 2: Cận cảnh thước đo chiều ngang 43cm và chiều rộng 30cm trên kệ.\n  Shot 3: Thao tác khóa bánh xe và đẩy nhẹ nhàng bằng bánh xe 360°.\n- On-screen Text: 'Số đo thực tế: 43 x 30 x 81 cm - Vừa vặn mọi khe hẹp!'\n\n3 TRENDS ỨNG DỤNG:\n1. Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.\n2. Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.\n3. Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn.",
+   "variants": {
+    "reddit": "Dành cho ai đang lăn tăn kích thước xe đẩy 3 tầng khung gỗ Living Furniture đợt Sale giữa tháng này.\n\nMình mới đo đạc thực tế chiếc xe đẩy 3 tầng khung gỗ của bên Living Furniture cho bạn nào tính săn Sale Shopee giữa tháng mà sợ không vừa phòng hẹp:\n- Dimensions: 43 x 30 x 81 cm (chiếm diện tích sàn đúng bằng 1 ô gạch nhỏ 30x40cm).\n- Tải trọng: ~5kg/tầng, khay MDF chống trầy, khung gỗ tự nhiên.\n- Tính năng: Bánh xe xoay 360 độ (có 2 bánh khóa), giao hàng nguyên kiện đã lắp sẵn 100% không cần vặn ốc.\n- Màu sắc: Trắng gỗ & Xanh rêu.\n\nMình hay dùng làm kệ phụ cạnh bàn làm việc chứa tài liệu hoặc trạm bỉm sữa di động kéo quanh phòng rất tiện. Bạn nào cần check góc nhà mình có vừa không cứ comment số đo nhé."
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 92,
+    "notes": "Bài viết làm rất tốt văn phong Seeding Group Facebook tại Việt Nam (dùng từ thân mật 'bác nào', 'hốt', 'thả số đo'). Giải quyết trực diện rào cản lớn nhất khi mua nội thất online là lo ngại về kích thước và việc lắp ráp (khen điểm cộng giao nguyên kiện). CTA kéo tương tác comment thông minh để đẩy reach thuật toán Facebook. Không vi phạm lỗi nhắc phần trăm giảm giá.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.6-flash (agents)",
+   "created": "2026-12-31",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6881,6 +6962,19 @@
    "prompt": "A vertical 9:16 photorealistic lifestyle scene of a modern cozy living room in the evening with warm ambient lighting. Beside a comfortable grey fabric sofa stands an exact 3-tier rolling cart with a natural light-toned wood frame and white shelves, measuring 43 x 30 x 81 cm, with 360-degree caster wheels at the bottom. The top shelf holds a ceramic teapot, a steaming teacup, and a small glass jar of cookies. The middle shelf neatly displays two small ceramic bowls of dried fruit and mixed nuts. The bottom shelf holds neatly organized snack packs and paper napkins. Cinematic warm interior lighting, soft shadows, cozy home cafe atmosphere, shallow depth of field, high-end photography.",
    "refs": [
     "media/ref/vestra-green-angle.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-G-0113-TI1v",
+   "ch": "global",
+   "title": "Team Herringbone or Team Fluted? Don't pick until you see this.",
+   "aspect": "9:16",
+   "kind": "video",
+   "prompt": "Photorealistic modern bathroom interior, 9:16 vertical composition. Centered is a 36-inch wide by 22-inch deep grey shaker-style vanity featuring four side drawers and a two-door center cabinet, topped with a crisp white engineered stone surface with a matching low backsplash. The backdrop is split symmetrically: the left side showcases clean white ceramic herringbone subway tile, while the right side features soft vertical fluted neutral wood paneling. Minimalist matte black faucet and handles, soft natural morning window light, high-end editorial interior design photography.",
+   "refs": [
+    "media/ref/parkway36-grey.jpg"
    ],
    "status": "todo",
    "tool": "Gemini app (Pro)"
@@ -8369,7 +8463,8 @@
    "format": "Reel 9:16",
    "theme": "Style match: herringbone vs fluted · Parkway",
    "sku": "PARKWAY",
-   "event": null
+   "event": null,
+   "post": "G-0113-TI1v"
   },
   {
    "id": "S-L-2027-01-13",
@@ -8379,7 +8474,8 @@
    "format": "Seeding",
    "theme": "Sale giữa tháng — Hỏi đáp kích thước",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0113-FAv9"
   },
   {
    "id": "S-G-2027-01-14",
