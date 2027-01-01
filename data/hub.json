@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T03:55:24Z",
+  "updated": "2027-01-01T03:58:59Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-28"
   },
-  "lastRun": "2026-12-31 · 2 bài mới · gemini-3.6-flash"
+  "lastRun": "2027-01-01 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -6506,6 +6506,89 @@
    "created": "2026-12-31",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0114-RE8p",
+   "ch": "global",
+   "date": "2027-01-14",
+   "channel": "reddit",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Value post (seeding)",
+   "theme": "Styling 3 ways",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-V02-square.jpg"
+   ],
+   "hook": "We tested 3 functional micro-setups to fix awkward 12-inch dead spaces in small apartments—here is what actually worked.",
+   "title": "We tested 3 functional micro-setups to fix awkward 12-inch dead spaces in small apartments—here is what actually worked.",
+   "caption": "Living in a small apartment forces constant trade-offs with surface space. Countertops get swallowed by drink gear, dining tables stay cluttered with laptops after hours, and plants sit in dark corners because window sills are too narrow.\n\nWhen developing our slim utility cart, our design focus was testing whether a compact under-12-inch footprint could solve functional bottlenecks across different rooms rather than just becoming a catch-all for random clutter. Here are the three practical setups that tested best:\n\n1. The Rollaway Morning Brew Station: Moving the kettle, pour-over stand, matcha bowl, and ceramic canisters off the primary counter reclaimed crucial meal prep room. The raised-edge trays keep items secure, while front-locking casters keep it anchored during use.\n\n2. The WFH Transition Station: If your dining table doubles as your desk, the mental switch at 5 PM is tough. Staging laptop, notebook, and cords on lower tiers lets you roll work completely out of sight at the end of the day to reclaim your living space.\n\n3. The Sunlight Chaser for Houseplants: Many apartments only get direct light for a couple of hours. A dedicated 3-tier mobile stand lets you wheel potted herbs and propagation jars across the room to track shifting window light without carrying individual pots.\n\nFull disclosure: I work on the product team at Lignarc (we make the Vestra 3-Tier Cart). Happy to answer any questions about tight-clearance layouts, tray depths, or utility setup tips!\n\n🛒 Shop: https://www.amazon.com/dp/B0HJQQ3MY4",
+   "hashtags": "",
+   "alt": "Lignarc Vestra 3-tier natural solid wood rolling cart styled neatly as a mobile matcha and coffee station beside a sunlit apartment window.",
+   "cta": "Which of these spatial bottlenecks is the most frustrating in your current floor plan?",
+   "brief": "Bối cảnh & Insight: Cư dân căn hộ Mỹ thường gặp tình trạng thiếu bề mặt sử dụng (countertop chật chội, bàn ăn kiêm bàn làm việc bừa bộn, thiếu bệ cửa sổ đón nắng). Reddit cần hình ảnh thực tế, ánh sáng tự nhiên, góc chụp chân thực (không dàn dựng quá bóng bẩy kiểu catalogue thương mại).\nHướng dẫn hình ảnh: Chụp 3 góc sinh hoạt thực tế tương ứng 3 công năng của xe đẩy Vestra (Gỗ tự nhiên / Trắng):\n- Shot 1 (Brew Bar): Xe đặt sát góc bếp nhỏ, tầng trên cùng là bình đun gốm, cối xay tay và bộ pha matcha; tầng 2 là hũ hạt cà phê thủy tinh; tầng 3 là khăn linen gấp gọn.\n- Shot 2 (WFH Setup): Xe đặt cạnh bàn ăn gỗ, khay trên mở để laptop 13-inch, sổ tay bìa da, tầng dưới để sạc và phụ kiện, cho thấy thao tác chuẩn bị đẩy xe cất vào góc phòng.\n- Shot 3 (Plant Hub): Xe đứng gần cửa sổ ngập nắng, các tầng bày chậu cây trầu bà, sen đá nhỏ và bình chiết cành thủy tinh.\nOn-screen text (nếu làm ảnh ghép/carousel): '1. Dedicated Morning Brew', '2. Post-5PM WFH Reset', '3. Mobile Sunlight Chaser'.\nYêu cầu sản phẩm: Giữ nguyên tỷ lệ 16.9 x 11.9 x 31.9 inch, khung gỗ tự nhiên, viền khay chống rơi, bánh xe có chốt khóa.",
+   "variants": {
+    "instagram": "Three ways to reclaim square footage when your apartment has zero spare surfaces.\n\n1. Rollaway coffee & matcha bar\n2. 5 PM work-from-home reset cart\n3. Mobile window-light plant hub\n\nWhich corner in your space needs this most?\nTap link in bio to explore Vestra.\n\n#smallspaceliving #apartmentorganization #homeorganization #minimalhome #coffeestation #wfhsetup #indoorplantsdecor #smartstorage #functionaldesign #interiorutility",
+    "tiktok": "Testing 3 small-space setups in one compact rolling cart. Which room needs this reset? Link in bio. #smallspaceliving #apartmenttherapy #homeorganization #wfhstation"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 90,
+    "notes": "Excellent Reddit execution for US DTC. The title/hook avoids corporate fluff and hooks into high-intent search behavior ('awkward 12-inch dead spaces'). The three use cases (morning brew, 5 PM WFH teardown, sunlight chaser) directly solve real pain points for urban renters rather than pushing aesthetic filler. The upfront disclosure ('Full disclosure: I work on the product team...') is essential on Reddit to preempt downvote brigades and build credibility. Conversion intent is properly balanced as an AMA-style product discussion, keeping subreddit self-promotion rules intact while driving brand recall.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2027-01-01",
+   "link": "https://www.amazon.com/dp/B0HJQQ3MY4",
+   "link_label": "Vestra 3-Tier Cart · Amazon"
+  },
+  {
+   "id": "L-0114-SHid",
+   "ch": "local",
+   "date": "2027-01-14",
+   "channel": "shopee-video",
+   "also": [
+    "tiktok",
+    "instagram"
+   ],
+   "format": "Shopee Video",
+   "theme": "Sale giữa tháng — Chọn màu trắng/xanh",
+   "sku": "VESTRA",
+   "media": [],
+   "hook": "Sale giữa tháng tính sắm xe đẩy gỗ mà lăn tăn giữa 2 tone màu: Nhà bạn thuộc team Trắng gỗ hiện đại hay Xanh rêu vintage?",
+   "caption": "Sale giữa tháng này rinh xe đẩy 3 tầng khung gỗ của Living Furniture thì chọn màu nào ta?\n\n✨ Team Trắng gỗ: Hợp không gian sáng sủa, phong cách Hàn Quốc tối giản, làm trạm home cafe hay kệ phụ bàn làm việc đều cực mướt mắt.\n🌿 Team Xanh rêu: Dành riêng cho ai mê gu mộc mạc, retro ấm cúng, làm góc đọc sách hay trạm để chậu cây nhỏ xinh hết ý.\n\nCả 2 bản đều dùng khung gỗ tự nhiên chắc nịch, khay MDF chống trầy chịu lực ~5kg/tầng, bánh xe 360° có 2 bánh khoá cố định, khui thùng là xài liền 100% không cần vặn một con ốc. Bạn chấm màu nào cho góc phòng của mình? Thả bình luận bên dưới nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#livingfurniture #xeday3tang #xedaykhunggo #saleduathang #decorphongngu #homecafe #goclamviec #trangtrinhacua",
+   "alt": "So sánh hai mẫu xe đẩy 3 tầng khung gỗ Living Furniture màu Trắng gỗ và Xanh rêu trong không gian phòng khách hiện đại",
+   "cta": "Bấm vào giỏ hàng Shopee Video góc trái để chọn màu bạn thích ngay nhé!",
+   "brief": "Insight: Người mua nội thất đợt Sale giữa tháng thường phân vân không biết tone màu nào sẽ tiệp với phong cách hiện có của căn phòng, đặc biệt là giữa màu sáng hiện đại và màu trầm cá tính.\n\nVisual Direction: Phong cách so sánh trực quan (split screen / match cut) giữa 2 tone màu Trắng gỗ và Xanh rêu trong 2 bối cảnh decor thực tế, ánh sáng tự nhiên ấm áp, nhịp dựng sinh động.\n\nShot List:\n- Shot 1 (0-3s): Mở màn cận cảnh 2 chiếc xe đẩy Trắng gỗ và Xanh rêu trượt vào khung hình song song, chèn hook text.\n- Shot 2 (3-7s): Bối cảnh 1 - Bản Trắng gỗ được decor làm kệ phụ góc làm việc (laptop, sổ tay, chậu sen đá) và trạm cafe sáng ngập nắng.\n- Shot 3 (7-11s): Chuyển cảnh gạt tay sang Bản Xanh rêu: Setup phong cách ấm cúng cạnh ghế bành thư giãn (sách vintage, nến thơm, tách trà).\n- Shot 4 (11-15s): Cận cảnh chi tiết công năng: Đẩy xe êm ái trên sàn nhờ 4 bánh xoay 360 độ, gạt nhẹ 2 khóa bánh; zoom vào khay MDF láng mịn chống trầy; nhấc nhẹ chiếc xe nhấn mạnh sản phẩm đã lắp ráp sẵn 100% khi mở thùng.\n- Shot 5 (15-18s): Chia đôi khung hình hai màu xe, xuất hiện nhãn bình chọn màu yêu thích và mũi tên chỉ xuống góc trái giỏ hàng.\n\nOn-screen Text:\n- 'Sale giữa tháng: Chọn Trắng gỗ hay Xanh rêu?'\n- 'Trắng gỗ: Tối giản & Tươi sáng'\n- 'Xanh rêu: Vintage & Ấm áp'\n- 'Khung gỗ tự nhiên - Mở hộp dùng ngay!'\n\n3 xu hướng ứng dụng không gian nhỏ:\n1. Home Cafe di động: Biến xe đẩy thành quầy cà phê mini thẩm mỹ, tầng trên để máy pha, tầng dưới để ly tách và nguyên liệu.\n2. Kệ phụ cho góc làm việc tối giản: Đặt cạnh bàn học/làm việc để chứa sách vở, laptop và đồ decor giúp giải phóng tối đa mặt bàn.\n3. Xe bỉm sữa đa năng: Sắp xếp tã, sữa, khăn ướt gọn gàng thành trạm chăm sóc di động tiện lợi cho mẹ và bé quanh phòng ngủ.",
+   "variants": {
+    "tiktok": "Sale giữa tháng phân vân Trắng gỗ hay Xanh rêu? Xe đẩy khung gỗ Living Furniture mở hộp dùng ngay, bạn chọn team nào? #livingfurniture #xeday3tang #decorphong #homecafe",
+    "instagram": "Sale giữa tháng: Team Trắng gỗ tối giản hay Xanh rêu vintage sẽ chiếm trọn tim bạn?\n\nKích thước gọn gàng 43 × 30 × 81 cm đặt đâu cũng vừa vặn.\nKhay MDF chống trầy, bánh xe xoay 360° di chuyển khắp mọi ngóc ngách.\n100% lắp sẵn, mở thùng là decor góc nhà được ngay.\n\nInbox hoặc nhấn link bio sắm ngay chiếc xe đẩy chuẩn gu bạn nhé!\n\n#livingfurniture #xedaykhunggo #xeday3tang #noithattienich #homedecorvietnam #gocnhochill #homecafe #decorcanho"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 90,
+    "notes": "Strong execution tailored for Shopee Video Vietnam. The A/B color comparison hook effectively drives comment engagement, while calling out '100% pre-assembled' directly tackles the major friction point of flatpack furniture in VN. CTA correctly targets the bottom-left cart. Minor recommendation: explicitly prompt viewers to apply Shopee Video vouchers (voucher video) to maximize mid-month sales conversion.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2027-01-01",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -6975,6 +7058,19 @@
    "prompt": "Photorealistic modern bathroom interior, 9:16 vertical composition. Centered is a 36-inch wide by 22-inch deep grey shaker-style vanity featuring four side drawers and a two-door center cabinet, topped with a crisp white engineered stone surface with a matching low backsplash. The backdrop is split symmetrically: the left side showcases clean white ceramic herringbone subway tile, while the right side features soft vertical fluted neutral wood paneling. Minimalist matte black faucet and handles, soft natural morning window light, high-end editorial interior design photography.",
    "refs": [
     "media/ref/parkway36-grey.jpg"
+   ],
+   "status": "todo",
+   "tool": "Gemini app (Pro)"
+  },
+  {
+   "id": "GS-L-0114-SHid",
+   "ch": "local",
+   "title": "Sale giữa tháng tính sắm xe đẩy gỗ mà lăn tăn giữa 2 tone màu: Nhà bạn thuộc team Trắng gỗ hiện đại hay Xanh rêu vintage?",
+   "aspect": "4:5",
+   "kind": "video",
+   "prompt": "A bright, photorealistic lifestyle shot of two identical three-tier wooden rolling carts standing side-by-side in a cozy, sunlit modern apartment. The cart measures 43x30x81 cm with a smooth light natural pine wood frame and 360-degree caster wheels. The left cart features crisp matte white scratch-resistant MDF trays, styled as a minimalist mobile coffee station with a sleek unbranded kettle, ceramic mugs, and coffee beans jars. The right cart features deep moss green scratch-resistant MDF trays, styled with vintage hardback books, a small potted indoor plant, and a ceramic scented candle. Warm morning sunlight casting soft shadows on light oak herringbone floors, neutral Scandinavian background, crisp details, 8k resolution, authentic interior photography.",
+   "refs": [
+    "media/ref/vestra-green-angle.jpg"
    ],
    "status": "todo",
    "tool": "Gemini app (Pro)"
@@ -8485,7 +8581,8 @@
    "format": "Value post (seeding)",
    "theme": "Styling 3 ways",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "G-0114-RE8p"
   },
   {
    "id": "S-L-2027-01-14",
@@ -8495,7 +8592,8 @@
    "format": "Shopee Video",
    "theme": "Sale giữa tháng — Chọn màu trắng/xanh",
    "sku": "VESTRA",
-   "event": null
+   "event": null,
+   "post": "L-0114-SHid"
   },
   {
    "id": "S-G-2027-01-15",
