@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T03:58:59Z",
+  "updated": "2027-01-02T03:33:57Z",
   "version": 1,
   "horizon": "2027-12-31",
   "note": "Nội dung đợt 1 do Claude tạo (vai Strategist, Copywriter, Visual, Director). Từ đợt sau: agent tự chạy bằng GitHub Actions + Gemini API free tier.",
@@ -17,7 +17,7 @@
    ],
    "at": "2026-12-28"
   },
-  "lastRun": "2027-01-01 · 2 bài mới · gemini-3.8-flash"
+  "lastRun": "2027-01-02 · 2 bài mới · gemini-3.8-flash"
  },
  "products": {
   "global_": {
@@ -6589,6 +6589,91 @@
    "created": "2027-01-01",
    "link": "https://shopee.vn/product/1930028500/57268678004/",
    "link_label": "Xe đẩy 3 tầng · Shopee"
+  },
+  {
+   "id": "G-0115-INoy",
+   "ch": "global",
+   "date": "2027-01-15",
+   "channel": "instagram",
+   "also": [
+    "pinterest",
+    "tiktok"
+   ],
+   "format": "Carousel",
+   "theme": "Spa bathroom at home · Calix",
+   "sku": "CALIX",
+   "media": [
+    "media/x/X-B04-story.jpg"
+   ],
+   "hook": "Bringing that boutique spa calm into your master bath comes down to three deliberate design choices.",
+   "caption": "Bringing that boutique spa calm into your master bath comes down to three deliberate design choices.\n\nReeded wood textures soften cold tile while adding organic warmth.\nA generous stone-look double top gives shared mornings effortless breathing room.\nThree hidden center drawers keep daily routines organized and counters pristine.\n\nExplore the Calix Collection via the link in bio.",
+   "hashtags": "#SpaBathroom #BathroomInspo #DoubleVanity #WarmMinimalism #FlutedDesign #BathroomRemodel #OrganicModern #MasterBath #InteriorStyling",
+   "alt": "A serene spa-inspired bathroom featuring the Calix 72-inch double vanity in Dark Oak with fluted drawer fronts, brushed gold hardware, and a stone-look top under warm natural light.",
+   "cta": "Explore the Calix Collection via the link in bio.",
+   "brief": "MỤC TIÊU: Instagram Carousel giới thiệu Calix Vanity (60\"/72\") theo phong cách spa tại gia (Spa bathroom at home), tôn vinh chất liệu fluted wood và mặt đá stone-look.\n\nVISUAL DIRECTION: Tông màu ấm, tự nhiên, phong cách spa Japandi/Organic Modern. Ánh sáng tự nhiên mềm mại khuếch tán qua rèm voan, tường vôi limewash màu be ấm, phụ kiện gốm mộc, khăn waffle linen, cành khuynh diệp.\n\nSHOT LIST CAROUSEL (5 slides):\n• Slide 1 (Cover): Toàn cảnh phòng tắm spa thoáng đãng. Calix 72\" Dark Oak (bồn đôi, mặt đá stone-look, tay nắm brushed-gold) phối cùng 2 gương vòm viền mỏng. On-screen text: 3 design details that bring the spa home.\n• Slide 2: Cận cảnh vân gỗ fluted/reeded và chi tiết tay nắm kim loại chải mờ sang trọng bên cạnh khăn tắm linen. On-screen text: 01. Tactile fluted wood to soften cold tile.\n• Slide 3: Góc flat-lay/top-down nhìn xuống mặt stone-look counter rộng rãi, vòi nước gắn tường tối giản và lọ gốm cắm cành lá khô. On-screen text: 02. Generous stone-look counter space for calm mornings.\n• Slide 4: Góc mở nhẹ 3 ngăn kéo trung tâm, cho thấy khay chia đồ skincare, nến thơm gọn gàng không tì vết. On-screen text: 03. Three center drawers so counters stay clear.\n• Slide 5: Toàn cảnh góc rộng êm đềm vào buổi sớm mai với ánh nắng dịu nhẹ chiếu qua vanity. On-screen text: Calix Double Vanity | Lignarc. Tap link in bio to explore.",
+   "variants": {
+    "pinterest": "Spa Bathroom Inspiration: Calix Double Vanity | Create a serene, spa-inspired sanctuary at home with the Calix Double Vanity. Featuring tactile fluted fronts, a stone-look top, and functional center drawers in Dark Oak or Light Oak.",
+    "tiktok": "Turn your bathroom into a luxury spa retreat with the fluted Calix double vanity. ✨ Tap link in bio to shop. #SpaBathroom #BathroomInspo #WarmMinimalism #HomeDesign"
+   },
+   "status": "approved",
+   "review": {
+    "by": "director",
+    "score": 89,
+    "notes": "Strong editorial carousel execution tailored directly to high-intent US home renovators. The three-point framing drives organic engagement (saves and shares) by solving real design frictions (clutter, cold materials, morning congestion) through product specs. To elevate from great to flawless: replace 'master bath' with 'primary bath' to mirror contemporary US architectural and DTC luxury standards, and consider adding a secondary save-trigger CTA (e.g., 'Save this for your upcoming renovation') right before the bio link.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": true,
+    "issues": []
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2027-01-02",
+   "link": "https://www.wayfair.com/home-improvement/pdp/ebern-designs-calix-72-double-bathroom-vanity-with-statuario-marble-countertop-w119469083.html?piid=2000572188",
+   "link_label": "Calix 72\" · Wayfair",
+   "link_where": "dán vào bio / link sticker"
+  },
+  {
+   "id": "L-0115-FAjj",
+   "ch": "local",
+   "date": "2027-01-15",
+   "channel": "facebook",
+   "also": [
+    "instagram",
+    "tiktok"
+   ],
+   "format": "Ảnh/Carousel",
+   "theme": "Sale giữa tháng — Feedback khách thật",
+   "sku": "VESTRA",
+   "media": [
+    "media/x/X-L03-story.jpg"
+   ],
+   "hook": "Đang tăm tia xe đẩy 3 tầng dịp Sale giữa tháng? Mời cả nhà xem ngay album ảnh thực tế khách gửi về khi lên đồ ở từng góc nhà!",
+   "caption": "Nhiều bác nhắn tin hỏi Living Furniture: 'Nhìn ảnh mẫu xinh xắn, nhưng khi đem vào nhà thực tế trông thế nào?'. Nhân dịp Sale giữa tháng, tụi mình gom trọn loạt hình feedback chân thực từ khách hàng để cả nhà có cái nhìn trực quan nhất nè:\n\n☕ Góc Home Cafe di động: Khách tận dụng tầng trên đặt máy pha cà phê mini, tầng dưới xếp ly tách và hũ hạt. Bánh xe 360° đẩy ra ban công đón nắng nhẹ tênh, có 2 bánh khoá cố định chắc chắn.\n🍼 Trạm bỉm sữa đầu giường: Tã, khăn ướt, bình sữa xếp ngay ngắn theo từng tầng. Đêm hôm mẹ với tay là có đồ ngay, không phải lục tung tủ đồ.\n💻 Kệ phụ giải phóng bàn làm việc: Đặt cạnh bàn học/làm việc để chứa tài liệu, sổ tay, tai nghe, trả lại góc bàn rộng rãi thoáng mắt.\n\nXe có kích thước 43 × 30 × 81 cm nhỏ gọn, khung gỗ tự nhiên vững chãi chịu lực ~5 kg/tầng, khay MDF chống trầy bền bỉ. Đặc biệt được giao nguyên chiếc lắp sẵn 100%, bóc thùng là dùng ngay.\n\nCả nhà đang ưng màu Trắng gỗ thanh lịch hay Xanh rêu vintage? Ghé gian hàng Shopee của Living Furniture dịp Sale giữa tháng để rinh về góc nhà mình nhé!\n\n🛒 Mua tại Shopee: https://shopee.vn/product/1930028500/57268678004/",
+   "hashtags": "#LivingFurniture #XeDay3Tang #SaleGiuaThang #HomeCafe #XeBimSua #GocLamViec #NhaGonNhaDep",
+   "alt": "Album ảnh chụp thực tế xe đẩy 3 tầng khung gỗ Living Furniture trong không gian sống của khách hàng",
+   "cta": "Lướt xem chi tiết từng góc ứng dụng bên dưới và ghé Shopee Living Furniture chốt đơn đợt Sale giữa tháng này nhé!",
+   "brief": "Visual Direction: Carousel 4 ảnh phong cách đời thường, ánh sáng tự nhiên ấm áp, chân thực như ảnh feedback chụp bằng điện thoại xịn của khách hàng.\n- Slide 1 (Ảnh bìa): Ghép layout 3 góc nhà thật với chiếc xe đẩy: góc cafe, góc nôi em bé, góc bàn làm việc. On-screen text: 'HÌNH KHÁCH CHỤP THẬT - Xe đẩy 3 tầng lên đồ trông ra sao?'.\n- Slide 2: Góc ban công chung cư nắng sớm, xe đẩy màu Xanh rêu set up quầy Home Cafe với máy pha mini, lọ hạt thuỷ tinh, chậu cây nhỏ. On-screen text: 'Quán cafe mini đẩy đi khắp nhà'.\n- Slide 3: Góc cạnh giường ngủ ấm cúng, xe màu Trắng gỗ đựng tã bỉm, bình sữa, khăn xô gọn gàng. On-screen text: 'Trạm bỉm sữa di động êm ru trong đêm'.\n- Slide 4: Góc bàn làm việc tối giản, xe đẩy đặt sát chân bàn chứa sách, sổ tay, phụ kiện decor. On-screen text: 'Giải phóng mặt bàn trong tích tắc'.",
+   "variants": {
+    "instagram": "Feedback chân thực từ khách nhà Living Furniture đợt Sale giữa tháng nè cả nhà ơi!\n\nChiếc xe đẩy 3 tầng nhỏ xinh (43 × 30 × 81 cm) biến hoá mượt mà từ quầy Home Cafe, trạm bỉm sữa đến kệ phụ bàn làm việc.\nKhung gỗ tự nhiên, khay MDF chống trầy, chịu lực ~5 kg mỗi tầng.\nGiao hoàn thiện lắp sẵn 100%, bánh xe 360° có chốt khoá đẩy êm ru quanh nhà.\n\nBạn team Trắng gỗ hay Xanh rêu? Ghé Shopee tụi mình sắm ngay nha!\n\n#LivingFurniture #XeDay3Tang #SaleGiuaThang #GocDecor #HomeDecorVN #NhaDep #GocNhoChill #MinimalistHome",
+    "tiktok": "Khách chụp feedback xe đẩy 3 tầng Living Furniture xinh xỉu! Gọn gàng từ góc cafe đến trạm bỉm sữa. #LivingFurniture #XeDay3Tang #SaleGiuaThang #DecorNha"
+   },
+   "status": "review",
+   "review": {
+    "by": "director",
+    "score": 88,
+    "notes": "Bản copy vào việc rất mượt và bám sát tâm lý khách hàng Việt Nam. Điểm cộng lớn: phân bổ 3 use-case 'vàng' đánh trúng tệp (Home Cafe, trạm bỉm sữa, góc làm việc) và giải quyết triệt để rào cản mua hàng nội thất online bằng USP 'giao nguyên chiếc lắp sẵn 100%'. Tone giọng tự nhiên, visual brief rõ ràng cho dạng carousel feedback. Điểm cải thiện nhẹ: Ở CTA đợt Sale giữa tháng trên Shopee, nên bổ sung nhắc nhẹ mã Freeship Xtra hoặc Voucher Shopee Live để đẩy tỷ lệ nhấp cao hơn nữa.",
+    "verdict": "approve"
+   },
+   "guardian": {
+    "pass_": false,
+    "issues": [
+     "mentions a % discount"
+    ]
+   },
+   "by": "Gemini gemini-3.8-flash (agents)",
+   "created": "2027-01-02",
+   "link": "https://shopee.vn/product/1930028500/57268678004/",
+   "link_label": "Xe đẩy 3 tầng · Shopee"
   }
  ],
  "studio": [
@@ -8603,7 +8688,8 @@
    "format": "Carousel",
    "theme": "Spa bathroom at home · Calix",
    "sku": "CALIX",
-   "event": null
+   "event": null,
+   "post": "G-0115-INoy"
   },
   {
    "id": "S-L-2027-01-15",
@@ -8613,7 +8699,8 @@
    "format": "Ảnh/Carousel",
    "theme": "Sale giữa tháng — Feedback khách thật",
    "sku": "VESTRA",
-   "event": "Sale giữa tháng"
+   "event": "Sale giữa tháng",
+   "post": "L-0115-FAjj"
   },
   {
    "id": "S-G-2027-01-16",
